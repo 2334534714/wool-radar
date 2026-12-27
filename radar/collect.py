@@ -4,7 +4,7 @@
 
 来源（对应推文 10 个）：
   zhao-yang-mao  -> 直接运行其纯标准库 smzdm / v2ex / iqnew 采集脚本（MIT）
-  freebie-radar  -> 自托管 Node 聚合器，Actions 无常驻：记录更新状态与原因
+  freebie-radar  -> 采用其开源采集源清单的免登录公开源（GamerPower / V2EX free / 福利吧 RSS / Steam 100%）
   xianbao        -> 线报酷公开 MCP（/api/mcp，daily_digest + latest_deals）
   changedetection-> 自托管变化检测，Actions 无常驻：记录原因，本雷达以轮询+hash 替代
   price-monitor  -> 自托管价格监控，需关注清单+买手邀请码：未配置，记录原因
@@ -59,16 +59,10 @@ BAD_WORDS = ("已结束", "已失效", "已抢光", "已下架", "活动结束",
 STRONG_WORDS = ("免费领", "免费送", "0元", "0.01", "零元", "抽奖", "兑换码", "立减金",
                 "红包", "限时", "限量", "秒杀", "白嫖", "免单", "一分钱", "学生认证",
                 "免费试用", "免费额度", "会员", "年卡", "月卡", "免费")
-TRUST_ORDER = {"epic": 0, "xianbao": 1, "zym": 2, "linuxdo": 3, "openrouter": 4, "free_for_dev": 5}
+TRUST_ORDER = {"epic": 0, "xianbao": 1, "zym": 2, "freebie-radar": 3, "linuxdo": 4,
+               "openrouter": 5, "free_for_dev": 6}
 
 TOOL_REPOS = {
-    "freebie-radar": {
-        "repo": "ZiChuanLan/freebie-radar",
-        "name": "Freebie Radar 资源雷达",
-        "url": "https://github.com/ZiChuanLan/freebie-radar",
-        "note": ("自托管 Node 聚合器（116 源 + AI 定级 + 数据库 + 推送）；Actions 无常驻，"
-                 "在线演示需管理密码。未部署，仅监控仓库更新；其多源思路由本雷达覆盖。"),
-    },
     "changedetection": {
         "repo": "dgtlmoon/changedetection.io",
         "name": "ChangeDetection.io",
@@ -602,6 +596,143 @@ def fetch_epic(now):
                              status="error", note=str(exc)[:160])
 
 
+def fetch_freebie_radar(now):
+    """Freebie Radar 开源采集源（免登录公开源）：GamerPower / V2EX free / 福利吧 RSS / Steam 100%。"""
+    items, errors, submeta = [], [], {}
+
+    def gamer_dt(s):
+        if not s:
+            return None
+        try:
+            return parse_iso(str(s).strip().replace(" ", "T") + "+00:00")
+        except Exception:
+            return None
+
+    # 1) GamerPower：当前有效 PC 游戏赠送
+    try:
+        arr = curl_json("https://www.gamerpower.com/api/giveaways?platform=pc&type=game", timeout=35)
+        arr = arr if isinstance(arr, list) else []
+        kept = 0
+        for g in arr:
+            title = g.get("title") or ""
+            if not title or is_bad(title):
+                continue
+            if (g.get("status") or "").lower() != "active":
+                continue
+            end = gamer_dt(g.get("end_date"))
+            if end and end < now:
+                continue
+            link = g.get("open_giveaway_url") or g.get("gamerpower_url") or ""
+            if not link:
+                continue
+            # 去掉 GamerPower 的平台后缀，便于与 Epic 等官方源按标题去重
+            title = re.sub(r"\s*\([^)]*\)\s*Giveaway$", "", title).strip() or title
+            items.append(make_item(
+                "freebie-radar", title, link, uid="freebie:gamerpower:%s" % g.get("id"),
+                summary=g.get("description", ""), price=g.get("worth"),
+                published=gamer_dt(g.get("published_date")), expires=end,
+                tags=["GamerPower", (g.get("platforms") or "PC").split(",")[0].strip()],
+                notify=True, reason="GamerPower 限时免费"))
+            kept += 1
+        submeta["gamerpower"] = {"count": len(arr), "kept": kept}
+    except Exception as exc:  # noqa: BLE001
+        errors.append("gamerpower: %s" % str(exc)[:100])
+        submeta["gamerpower"] = {"error": str(exc)[:140]}
+
+    # 2) V2EX 免费赠送节点（与 zhao-yang-mao 的 deals 节点不同）
+    try:
+        arr = curl_json("https://www.v2ex.com/api/topics/show.json?node_name=free", timeout=35)
+        arr = arr if isinstance(arr, list) else []
+        kept = 0
+        for t in arr:
+            title = t.get("title") or ""
+            if not title or is_bad(title):
+                continue
+            created = epoch(t.get("created"))
+            if created and (now.timestamp() - created) > 30 * 86400:
+                continue
+            items.append(make_item(
+                "freebie-radar", title, t.get("url"), uid="freebie:v2ex:%s" % t.get("id"),
+                summary=t.get("content", ""), published=created,
+                tags=["V2EX", "free"], notify=bool(strong_keyword(title)),
+                reason="V2EX 免费赠送"))
+            kept += 1
+        submeta["v2ex_free"] = {"count": len(arr), "kept": kept}
+    except Exception as exc:  # noqa: BLE001
+        errors.append("v2ex_free: %s" % str(exc)[:100])
+        submeta["v2ex_free"] = {"error": str(exc)[:140]}
+
+    # 3) 福利吧 RSS：只保留优惠/福利关键词条目
+    try:
+        raw = curl_text("https://fuliba.net/feed", timeout=35)
+        kw = ("免费", "福利", "会员", "优惠", "券", "红包", "领", "0元", "折扣",
+              "限时", "抽奖", "降价", "好价", "特价", "秒杀")
+        total, kept = 0, 0
+        for block in re.findall(r"<item[^>]*>(.*?)</item>", raw, re.S):
+            total += 1
+            t = re.search(r"<title>(.*?)</title>", block, re.S)
+            l = re.search(r"<link>(.*?)</link>", block, re.S)
+            d = re.search(r"<pubDate>(.*?)</pubDate>", block, re.S)
+            desc = re.search(r"<description>(.*?)</description>", block, re.S)
+            title = html.unescape((t.group(1) if t else "").strip())
+            title = re.sub(r"^<!\[CDATA\[|\]\]>$", "", title).strip()
+            link = (l.group(1).strip() if l else "")
+            if not title or not link or is_bad(title):
+                continue
+            if not any(k in title for k in kw):
+                continue
+            pub = None
+            if d:
+                try:
+                    pub = parsedate_to_datetime(d.group(1).strip())
+                except Exception:
+                    pub = None
+            if pub and (now - pub).total_seconds() > 7 * 86400:
+                continue
+            items.append(make_item(
+                "freebie-radar", title, link,
+                uid="freebie:fuliba:%s" % hashlib.sha1(link.encode()).hexdigest()[:12],
+                summary=strip_html(desc.group(1)) if desc else "", published=pub,
+                tags=["福利吧"], notify=True, reason="福利吧优惠"))
+            kept += 1
+        submeta["fuliba"] = {"count": total, "kept": kept}
+    except Exception as exc:  # noqa: BLE001
+        errors.append("fuliba: %s" % str(exc)[:100])
+        submeta["fuliba"] = {"error": str(exc)[:140]}
+
+    # 4) Steam 商店 100% 折扣（限时免费入库）
+    try:
+        d = curl_json("https://store.steampowered.com/api/featuredcategories?cc=cn&l=schinese",
+                      timeout=35)
+        specs = ((d.get("specials") or {}).get("items") or [])
+        kept = 0
+        for g in specs:
+            if g.get("discount_percent") != 100:
+                continue
+            name = g.get("name") or ""
+            if not name or is_bad(name):
+                continue
+            link = "https://store.steampowered.com/app/%s/" % g.get("id")
+            items.append(make_item(
+                "freebie-radar", name + "（Steam 限免）", link,
+                uid="freebie:steam:%s" % g.get("id"), tags=["Steam", "100% off"],
+                notify=True, reason="Steam 限时免费"))
+            kept += 1
+        submeta["steam"] = {"count": len(specs), "kept": kept}
+    except Exception as exc:  # noqa: BLE001
+        errors.append("steam: %s" % str(exc)[:100])
+        submeta["steam"] = {"error": str(exc)[:140]}
+
+    ok = len(errors) < 4
+    note = ("GamerPower / V2EX free / 福利吧 / Steam 公开源" if not errors
+            else "子源错误: " + "; ".join(errors))
+    return source_result(
+        "freebie-radar", "Freebie Radar 开源采集源", "feed",
+        "https://github.com/ZiChuanLan/freebie-radar", items,
+        ok=ok, status="ok" if ok else "error", note=note,
+        meta={"subs": submeta})
+
+
 def fetch_tool_repos(now, state):
     """自托管工具类来源：Actions 不部署，记录原因；每天最多查一次 release。"""
     out = []
@@ -652,6 +783,7 @@ def main():
         lambda: fetch_xianbao(now),
         lambda: fetch_zhao_yang_mao(now),
         lambda: fetch_linuxdo(now),
+        lambda: fetch_freebie_radar(now),
         lambda: fetch_openrouter(now, or_state),
         lambda: fetch_free_for_dev(now, ffd_state),
     ):
