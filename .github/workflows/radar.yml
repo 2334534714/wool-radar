@@ -2,8 +2,8 @@ name: wool-radar
 
 on:
   schedule:
-    # 每 30 分钟巡检（GitHub Actions 可能有数分钟排队延迟）
-    - cron: "*/30 * * * *"
+    # 每 30 分钟巡检；避开整点/半点高负载（GitHub 建议错开分钟，降低 schedule 延迟）
+    - cron: "7,37 * * * *"
   workflow_dispatch:
 
 permissions:
