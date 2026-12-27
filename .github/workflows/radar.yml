@@ -1,0 +1,42 @@
+name: wool-radar
+
+on:
+  schedule:
+    # 每 30 分钟巡检（GitHub Actions 可能有数分钟排队延迟）
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wool-radar
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Collect wool sources
+        run: python3 radar/collect.py
+
+      - name: Commit data
+        run: |
+          set -e
+          git config user.name "wool-radar bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data state alerts
+          if git diff --cached --quiet; then
+            echo "no changes"
+            exit 0
+          fi
+          git commit -m "chore(radar): $(TZ=Asia/Shanghai date +%FT%T%z)"
+          for i in 1 2 3; do
+            if git push; then break; fi
+            sleep $((i * 5))
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME:-main}" || true
+          done
+          git push
