@@ -10184,6 +10184,39 @@
    "expires_at": null,
    "first_seen": "2026-12-31T12:07:58+08:00",
    "date": "2026-12-31"
+  },
+  {
+   "id": "xianbao:7936394",
+   "uid": "xianbao:7936394",
+   "source": "xianbao",
+   "title": "13-15点三个整点红包分组 13-15整点分组分组",
+   "url": "https://new.xianbao.fun/weibo/7936394.html",
+   "reason": "线报酷最新（红包）",
+   "expires_at": null,
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xianbao:7936393",
+   "uid": "xianbao:7936393",
+   "source": "xianbao",
+   "title": "16-18点三个整点红包分组 16-18整点分组分组",
+   "url": "https://new.xianbao.fun/weibo/7936393.html",
+   "reason": "线报酷最新（红包）",
+   "expires_at": null,
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "xianbao:7936382",
+   "uid": "xianbao:7936382",
+   "source": "xianbao",
+   "title": "77微博红包72出",
+   "url": "https://new.xianbao.fun/kanong/7936382.html",
+   "reason": "线报酷最新线报（红包）",
+   "expires_at": null,
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "date": "2026-12-31"
   }
  ],
  "runs": [
@@ -10382,9 +10415,16 @@
    "alerts": 8,
    "ok_sources": 10,
    "total": 154
+  },
+  {
+   "at": "2026-12-31T12:38:02+08:00",
+   "new": 29,
+   "alerts": 8,
+   "ok_sources": 10,
+   "total": 152
   }
  ],
- "generated_at": "2026-12-31T12:07:58+08:00",
+ "generated_at": "2026-12-31T12:38:02+08:00",
  "sources": [
   {
    "id": "epic",
@@ -10437,7 +10477,7 @@
    "meta": {
     "elements": 2
    },
-   "fetched_at": "2026-12-31T12:07:59+08:00",
+   "fetched_at": "2026-12-31T12:38:02+08:00",
    "count": 2
   },
   {
@@ -10466,7 +10506,7 @@
      "reason": "线报酷低位(best)",
      "confidence": "high",
      "first_seen": "2026-12-31T12:07:58+08:00",
-     "is_new": true
+     "is_new": false
     },
     {
      "uid": "xianbao:7935856",
@@ -10485,16 +10525,16 @@
      "reason": "线报酷低位(best)",
      "confidence": "high",
      "first_seen": "2026-12-31T12:07:58+08:00",
-     "is_new": true
+     "is_new": false
     },
     {
-     "uid": "xianbao:7935319",
+     "uid": "xianbao:7935838",
      "source": "xianbao",
-     "title": "畔边秋田晶玉丝苗米10斤 19.98元",
-     "url": "https://new.xianbao.fun/haodan/7935319.html",
+     "title": "十月稻田山西黄小米5斤 8.32元",
+     "url": "https://new.xianbao.fun/haodan/7935838.html",
      "summary": "",
-     "price": 19.98,
-     "published_at": "2026-12-31T10:56:08+08:00",
+     "price": 8.32,
+     "published_at": "2026-12-31T11:37:10+08:00",
      "expires_at": null,
      "tags": [
       "低位",
@@ -10503,8 +10543,27 @@
      "notify": true,
      "reason": "线报酷低位(best)",
      "confidence": "high",
-     "first_seen": "2026-12-31T11:08:02+08:00",
-     "is_new": false
+     "first_seen": "2026-12-31T12:38:02+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7936243",
+     "source": "xianbao",
+     "title": "名流超薄玻尿酸避孕套26只 9.2元",
+     "url": "https://new.xianbao.fun/haodan/7936243.html",
+     "summary": "",
+     "price": 9.2,
+     "published_at": "2026-12-31T12:17:00+08:00",
+     "expires_at": null,
+     "tags": [
+      "低位",
+      "near"
+     ],
+     "notify": true,
+     "reason": "线报酷低位(near)",
+     "confidence": "high",
+     "first_seen": "2026-12-31T12:38:02+08:00",
+     "is_new": true
     },
     {
      "uid": "xianbao:7935724",
@@ -10523,45 +10582,64 @@
      "reason": "线报酷低位(near)",
      "confidence": "high",
      "first_seen": "2026-12-31T12:07:58+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "xianbao:7935591",
+     "source": "xianbao",
+     "title": "蒙牛酸酸乳草莓味250ml*24盒 16.3元",
+     "url": "https://new.xianbao.fun/haodan/7935591.html",
+     "summary": "",
+     "price": 16.3,
+     "published_at": "2026-12-31T11:19:00+08:00",
+     "expires_at": null,
+     "tags": [
+      "低位",
+      "near"
+     ],
+     "notify": true,
+     "reason": "线报酷低位(near)",
+     "confidence": "high",
+     "first_seen": "2026-12-31T11:36:06+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "xianbao:7936076",
+     "source": "xianbao",
+     "title": "巴拉巴拉儿童羽绒裤 52元",
+     "url": "https://new.xianbao.fun/haodan/7936076.html",
+     "summary": "",
+     "price": 52,
+     "published_at": "2026-12-31T12:04:00+08:00",
+     "expires_at": null,
+     "tags": [
+      "低位",
+      "good"
+     ],
+     "notify": true,
+     "reason": "线报酷低位(good)",
+     "confidence": "high",
+     "first_seen": "2026-12-31T12:07:58+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "xianbao:7936043",
+     "source": "xianbao",
+     "title": "清风家用悬挂式抽纸250抽*10提 24元",
+     "url": "https://new.xianbao.fun/haodan/7936043.html",
+     "summary": "",
+     "price": 24,
+     "published_at": "2026-12-31T12:01:00+08:00",
+     "expires_at": null,
+     "tags": [
+      "低位",
+      "good"
+     ],
+     "notify": true,
+     "reason": "线报酷低位(good)",
+     "confidence": "high",
+     "first_seen": "2026-12-31T12:38:02+08:00",
      "is_new": true
-    },
-    {
-     "uid": "xianbao:7935406",
-     "source": "xianbao",
-     "title": "食物链小仙豆成犬湿粮80g*4 18.5元",
-     "url": "https://new.xianbao.fun/haodan/7935406.html",
-     "summary": "",
-     "price": 18.5,
-     "published_at": "2026-12-31T11:03:25+08:00",
-     "expires_at": null,
-     "tags": [
-      "低位",
-      "near"
-     ],
-     "notify": true,
-     "reason": "线报酷低位(near)",
-     "confidence": "high",
-     "first_seen": "2026-12-31T11:36:06+08:00",
-     "is_new": false
-    },
-    {
-     "uid": "xianbao:7935328",
-     "source": "xianbao",
-     "title": "奥妙除菌除螨酵素洗衣液11斤 25.47元",
-     "url": "https://new.xianbao.fun/haodan/7935328.html",
-     "summary": "",
-     "price": 25.47,
-     "published_at": "2026-12-31T10:55:09+08:00",
-     "expires_at": null,
-     "tags": [
-      "低位",
-      "near"
-     ],
-     "notify": true,
-     "reason": "线报酷低位(near)",
-     "confidence": "high",
-     "first_seen": "2026-12-31T11:36:06+08:00",
-     "is_new": false
     },
     {
      "uid": "xianbao:7935980",
@@ -10580,26 +10658,7 @@
      "reason": "线报酷低位(good)",
      "confidence": "high",
      "first_seen": "2026-12-31T12:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7935866",
-     "source": "xianbao",
-     "title": "京鲜生山东奶油富士苹果5斤 19.9元",
-     "url": "https://new.xianbao.fun/haodan/7935866.html",
-     "summary": "",
-     "price": 19.9,
-     "published_at": "2026-12-31T11:43:52+08:00",
-     "expires_at": null,
-     "tags": [
-      "低位",
-      "good"
-     ],
-     "notify": true,
-     "reason": "线报酷低位(good)",
-     "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
-     "is_new": true
+     "is_new": false
     },
     {
      "uid": "xianbao:7935881",
@@ -10618,16 +10677,35 @@
      "reason": "线报酷低位(good)",
      "confidence": "high",
      "first_seen": "2026-12-31T12:07:58+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "xianbao:7936126",
+     "source": "xianbao",
+     "title": "妮维雅男士润肤霜75mL 16.91元",
+     "url": "https://new.xianbao.fun/haodan/7936126.html",
+     "summary": "",
+     "price": 16.91,
+     "published_at": "2026-12-31T11:42:27+08:00",
+     "expires_at": null,
+     "tags": [
+      "低位",
+      "good"
+     ],
+     "notify": true,
+     "reason": "线报酷低位(good)",
+     "confidence": "high",
+     "first_seen": "2026-12-31T12:38:02+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7935659",
+     "uid": "xianbao:7936067",
      "source": "xianbao",
-     "title": "1号会员店A2β-酪蛋白鲜牛奶900ml×2瓶 19.9元",
-     "url": "https://new.xianbao.fun/haodan/7935659.html",
+     "title": "韩束金蛮腰胶原面霜50g 2件 22.5元",
+     "url": "https://new.xianbao.fun/haodan/7936067.html",
      "summary": "",
-     "price": 19.9,
-     "published_at": "2026-12-31T11:23:04+08:00",
+     "price": 22.5,
+     "published_at": "2026-12-31T11:31:35+08:00",
      "expires_at": null,
      "tags": [
       "低位",
@@ -10636,46 +10714,8 @@
      "notify": true,
      "reason": "线报酷低位(good)",
      "confidence": "high",
-     "first_seen": "2026-12-31T11:36:06+08:00",
-     "is_new": false
-    },
-    {
-     "uid": "xianbao:7935611",
-     "source": "xianbao",
-     "title": "安踏儿童加绒运动鞋 77.7元",
-     "url": "https://new.xianbao.fun/haodan/7935611.html",
-     "summary": "",
-     "price": 77.7,
-     "published_at": "2026-12-31T11:21:14+08:00",
-     "expires_at": null,
-     "tags": [
-      "低位",
-      "good"
-     ],
-     "notify": true,
-     "reason": "线报酷低位(good)",
-     "confidence": "high",
-     "first_seen": "2026-12-31T11:36:06+08:00",
-     "is_new": false
-    },
-    {
-     "uid": "xianbao:7935591",
-     "source": "xianbao",
-     "title": "蒙牛酸酸乳草莓味250ml*24盒 16.3元",
-     "url": "https://new.xianbao.fun/haodan/7935591.html",
-     "summary": "",
-     "price": 16.3,
-     "published_at": "2026-12-31T11:19:00+08:00",
-     "expires_at": null,
-     "tags": [
-      "低位",
-      "good"
-     ],
-     "notify": true,
-     "reason": "线报酷低位(good)",
-     "confidence": "high",
-     "first_seen": "2026-12-31T11:36:06+08:00",
-     "is_new": false
+     "first_seen": "2026-12-31T12:38:02+08:00",
+     "is_new": true
     },
     {
      "uid": "xianbao:7932949",
@@ -10697,25 +10737,6 @@
      "is_new": false
     },
     {
-     "uid": "xianbao:7932789",
-     "source": "xianbao",
-     "title": "🚗走的太快了，斐乐跳跳鞋244左右",
-     "url": "https://new.xianbao.fun/douban-maizu/7932789.html",
-     "summary": "评论 7",
-     "price": null,
-     "published_at": "2026-12-31T01:07:26+08:00",
-     "expires_at": null,
-     "tags": [
-      "热榜",
-      "豆瓣线报-买组"
-     ],
-     "notify": true,
-     "reason": "线报酷热榜",
-     "confidence": "high",
-     "first_seen": "2026-12-31T01:08:02+08:00",
-     "is_new": false
-    },
-    {
      "uid": "xianbao:7934913",
      "source": "xianbao",
      "title": "美的3L电煮锅20块钱超便宜（叠金币会更便宜）",
@@ -10732,6 +10753,25 @@
      "reason": "线报酷热榜",
      "confidence": "high",
      "first_seen": "2026-12-31T11:08:02+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "xianbao:7932789",
+     "source": "xianbao",
+     "title": "🚗走的太快了，斐乐跳跳鞋244左右",
+     "url": "https://new.xianbao.fun/douban-maizu/7932789.html",
+     "summary": "评论 7",
+     "price": null,
+     "published_at": "2026-12-31T01:07:26+08:00",
+     "expires_at": null,
+     "tags": [
+      "热榜",
+      "豆瓣线报-买组"
+     ],
+     "notify": true,
+     "reason": "线报酷热榜",
+     "confidence": "high",
+     "first_seen": "2026-12-31T01:08:02+08:00",
      "is_new": false
     },
     {
@@ -10773,25 +10813,6 @@
      "is_new": false
     },
     {
-     "uid": "xianbao:7932513",
-     "source": "xianbao",
-     "title": "刷券反薅高光",
-     "url": "https://new.xianbao.fun/douban-pinzu/7932513.html",
-     "summary": "评论 1",
-     "price": null,
-     "published_at": "2026-12-31T00:34:58+08:00",
-     "expires_at": null,
-     "tags": [
-      "热榜",
-      "豆瓣线报-拼组"
-     ],
-     "notify": true,
-     "reason": "线报酷热榜",
-     "confidence": "high",
-     "first_seen": "2026-12-31T00:38:04+08:00",
-     "is_new": false
-    },
-    {
      "uid": "xianbao:7933477",
      "source": "xianbao",
      "title": "中国移动流量领取",
@@ -10811,6 +10832,25 @@
      "is_new": false
     },
     {
+     "uid": "xianbao:7932513",
+     "source": "xianbao",
+     "title": "刷券反薅高光",
+     "url": "https://new.xianbao.fun/douban-pinzu/7932513.html",
+     "summary": "评论 2",
+     "price": null,
+     "published_at": "2026-12-31T00:34:58+08:00",
+     "expires_at": null,
+     "tags": [
+      "热榜",
+      "豆瓣线报-拼组"
+     ],
+     "notify": true,
+     "reason": "线报酷热榜",
+     "confidence": "high",
+     "first_seen": "2026-12-31T00:38:04+08:00",
+     "is_new": false
+    },
+    {
      "uid": "xianbao:7934448",
      "source": "xianbao",
      "title": "摩可纳200g咖啡美貌礼盒+小赠品💰50左右刚需价",
@@ -10822,6 +10862,25 @@
      "tags": [
       "热榜",
       "豆瓣线报-买组"
+     ],
+     "notify": true,
+     "reason": "线报酷热榜",
+     "confidence": "high",
+     "first_seen": "2026-12-31T11:08:02+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "xianbao:7935422",
+     "source": "xianbao",
+     "title": "等白嫖移动话费的可以上了",
+     "url": "https://new.xianbao.fun/zuankeba/7935422.html",
+     "summary": "评论 0",
+     "price": null,
+     "published_at": "2026-12-31T11:05:00+08:00",
+     "expires_at": null,
+     "tags": [
+      "热榜",
+      "赚客吧"
      ],
      "notify": true,
      "reason": "线报酷热榜",
@@ -10849,127 +10908,51 @@
      "is_new": false
     },
     {
-     "uid": "xianbao:7932975",
+     "uid": "xianbao:7936403",
      "source": "xianbao",
-     "title": "Serta/舒达自在枕AIR 39左右",
-     "url": "https://new.xianbao.fun/douban-pinzu/7932975.html",
-     "summary": "评论 4",
-     "price": null,
-     "published_at": "2026-12-31T01:58:24+08:00",
-     "expires_at": null,
-     "tags": [
-      "热榜",
-      "豆瓣线报-拼组"
-     ],
-     "notify": true,
-     "reason": "线报酷热榜",
-     "confidence": "high",
-     "first_seen": "2026-12-31T02:08:04+08:00",
-     "is_new": false
-    },
-    {
-     "uid": "xianbao:7936109",
-     "source": "xianbao",
-     "title": "吉香居腌菜泡菜榨菜海带丝野山椒味48g×10袋 6.59元",
-     "url": "https://new.xianbao.fun/haodan/7936109.html",
-     "summary": "天猫超市吉香居腌菜泡菜榨菜海带丝野山椒味48g×10袋，点击右上角使用金币抵扣后实付6.59元，折合6.59元/袋。下单：",
-     "price": 6.59,
-     "published_at": "2026-12-31T11:44:25+08:00",
+     "title": "语文期末热点阅读预测真题训练 13.8元",
+     "url": "https://new.xianbao.fun/haodan/7936403.html",
+     "summary": "13.8元 一本图书官方旗舰店语文期末热点阅读预测真题训练",
+     "price": 13.8,
+     "published_at": "2026-12-31T12:37:47+08:00",
      "expires_at": null,
      "tags": [
       "最新",
-      "好单线报-食品饮料-淘宝|猫超"
+      "好单线报-图书办公-淘宝"
      ],
      "notify": true,
      "reason": "线报酷最新",
      "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
+     "first_seen": "2026-12-31T12:38:02+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7936108",
+     "uid": "xianbao:7936402",
      "source": "xianbao",
-     "title": "派赛沃主食餐盒40g*6盒 8.9元",
-     "url": "https://new.xianbao.fun/haodan/7936108.html",
-     "summary": "豪车❗❗派赛沃主食餐盒40g*6盒💰8.9，折💰1.4/盒",
-     "price": 8.9,
-     "published_at": "2026-12-31T12:05:35+08:00",
+     "title": "发财树盆栽水培桌面绿植单杆早安盆 6.7元",
+     "url": "https://new.xianbao.fun/haodan/7936402.html",
+     "summary": "购买方案4 步1店铺花卉绿植源头直发京东自营专区，商品面价14.9元2领券京东如何获取商品的试用价格（截图指示）国补：若有首购、政府补贴、Plus会员优惠到手价更低3加购购买 1 件4实付6.7元（单件6.7元） 去购买",
+     "price": 6.7,
+     "published_at": "2026-12-31T12:37:19+08:00",
      "expires_at": null,
      "tags": [
       "最新",
-      "好单线报-宠物用品-淘宝"
+      "好单线报-家居日用-京东"
      ],
      "notify": true,
      "reason": "线报酷最新",
      "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
+     "first_seen": "2026-12-31T12:38:02+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7936107",
+     "uid": "xianbao:7936401",
      "source": "xianbao",
-     "title": "泰兰胶原抗皱精华30ml*2瓶 47元",
-     "url": "https://new.xianbao.fun/haodan/7936107.html",
-     "summary": "到手价 47元清仓❗️𝟐𝟑💵泰兰胶原抗皱精华史低正装❗️𝟑𝟎𝐦𝐥𝐱𝟐瓶才💰𝟒𝟕…抓紧平时一瓶就上百了啊啊啊啊",
-     "price": 47,
-     "published_at": "2026-12-31T12:04:59+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "好单线报-美妆个护-淘宝"
-     ],
-     "notify": true,
-     "reason": "线报酷最新",
-     "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7936106",
-     "source": "xianbao",
-     "title": "仓鼠妈妈清洁剂一瓶 6.9元",
-     "url": "https://new.xianbao.fun/haodan/7936106.html",
-     "summary": "油污净、除臭喷雾、纱窗清洁任选！！年底大扫除很需要仓鼠妈妈.清洁剂一瓶💰6.9拍：╭┈┈┈┄┈┈┈┈┈╮ 🍑上午好物精选🍑╰┈┈┈┈┈┈┈┈┈╯①2027羊年硅藻泥地垫💰5.9②金士达.外科口罩100只💰12.9③唐狮. 微压发热裤2条💰39.9④小龙坎官旗.火锅底料4袋💰19.8⑤好时.巧克力排块500g💰37.9⑥泸州老窖.纪念酒2瓶💰199⑦Mistine.花房唇釉拍2件💰16.2⑧大窑.汽水1.3升×2瓶 💰9.9⑨当当网官旗. 晨诵暮读💰4.8⑩稻香村厚乳咸黄油吐司",
-     "price": 6.9,
-     "published_at": "2026-12-31T12:04:29+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "好单线报-家居日用-淘宝"
-     ],
-     "notify": true,
-     "reason": "线报酷最新",
-     "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7936105",
-     "source": "xianbao",
-     "title": "坦博尔男士加厚高充绒羽绒服 254.38元",
-     "url": "https://new.xianbao.fun/weibo/7936105.html",
-     "summary": "坦博尔 男士加厚高充绒羽绒服 直弹118.62礼金和限时114红包 天猫快乐购不停领取199-10红包 天猫app猫福气红包会场买抵扣50 叠加102首单礼金，到手【254.38】 这个好划算啊，还是高充绒的！！ 坦博尔运动秋季羽绒服男士款短款连帽户外保暖高充绒休闲外套潮",
-     "price": 254.38,
-     "published_at": "2026-12-31T12:06:09+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "微博线报-服饰鞋包-淘宝|猫超"
-     ],
-     "notify": true,
-     "reason": "线报酷最新",
-     "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7936104",
-     "source": "xianbao",
-     "title": "悠茗山明前春茶碧螺春组合50g×4罐 44.72元",
-     "url": "https://new.xianbao.fun/haodan/7936104.html",
-     "summary": "东 悠茗山2026四大绿茶小罐装新茶明前春茶碧螺春绿茶组合实惠装茶叶自己喝 爆款罐装四大绿组合装 50g*4罐 44.72​​​",
-     "price": 44.72,
-     "published_at": "2026-12-31T11:44:24+08:00",
+     "title": "信仲号金骏眉礼盒250g 59.9元",
+     "url": "https://new.xianbao.fun/haodan/7936401.html",
+     "summary": "已验货 快快‼金骏眉礼盒超值价💗59.9💰信仲号 金骏眉礼盒250g拍 *一级金骏眉 礼盒装*茶香清甜 自饮送礼皆宜",
+     "price": 59.9,
+     "published_at": "2026-12-31T12:37:02+08:00",
      "expires_at": null,
      "tags": [
       "最新",
@@ -10978,245 +10961,188 @@
      "notify": true,
      "reason": "线报酷最新",
      "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
+     "first_seen": "2026-12-31T12:38:02+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7936103",
+     "uid": "xianbao:7936400",
      "source": "xianbao",
-     "title": "pidan混合豆腐猫砂2.4kg×4 39.1元",
-     "url": "https://new.xianbao.fun/haodan/7936103.html",
-     "summary": "pidan 混合豆腐猫砂 经典款 2.4kg×4包39.1元，下单下单自动领取首购礼金2元京东首页-百亿补贴频道-超级补贴享41.9元补贴专享价 购买 1 件，实付39.1元 ( 实付单件39.1元 )",
-     "price": 39.1,
-     "published_at": "2026-12-31T11:42:12+08:00",
+     "title": "盒马车厘子进口单J5斤 68元",
+     "url": "https://new.xianbao.fun/weibo/7936400.html",
+     "summary": "好像今天又降了 部分低价50r 淘宝闪购 盒马车厘子好价❗️ - 68-78💰进口单J车厘子5斤 82-89💰进口JJ級车厘子5斤 -- 需先领卷 复制到淘宝打开 👉 进入附近的盒马搜【车厘子】 不同呺红包不一样 今天下単马上就能收到 或👉mp://5Z9vbgiwYnZAJZF",
+     "price": 68,
+     "published_at": "2026-12-31T12:37:06+08:00",
      "expires_at": null,
      "tags": [
       "最新",
-      "好单线报-宠物用品-京东"
+      "微博线报-食品饮料-淘宝"
      ],
      "notify": true,
      "reason": "线报酷最新",
      "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
+     "first_seen": "2026-12-31T12:38:02+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7936102",
+     "uid": "xianbao:7936399",
      "source": "xianbao",
-     "title": "蒙牛真果粒蓝莓味牛奶饮品250ml×12盒 13.41元",
-     "url": "https://new.xianbao.fun/haodan/7936102.html",
-     "summary": "限地区、PLUS：蒙牛 真果粒蓝莓味牛奶饮品 250g×12盒13.41元（实测上海广东地区有货其他地区自测 价格不对加购物车查看已售罄），下单满25减12PLUS专享立减1.49元店铺新客优惠减3元 购买 1 件，实付13.41元 ( 实付单件13.41元 )",
-     "price": 13.41,
-     "published_at": "2026-12-31T11:42:11+08:00",
+     "title": "周十五益生菌蜂蜜露10支装 17.9元",
+     "url": "https://new.xianbao.fun/haodan/7936399.html",
+     "summary": "拼多多周十五益生菌蜂蜜露孕期产妇待产包便携装，10支装，实付17.9元，折合1.7元/支。下单：",
+     "price": 17.9,
+     "published_at": "2026-12-31T12:30:43+08:00",
      "expires_at": null,
      "tags": [
       "最新",
-      "好单线报-食品饮料-京东"
+      "好单线报-健康保健-拼多多"
      ],
      "notify": true,
      "reason": "线报酷最新",
      "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
+     "first_seen": "2026-12-31T12:38:02+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7936101",
+     "uid": "xianbao:7936398",
      "source": "xianbao",
-     "title": "雪中飞男士羽绒背心90%绒子V领XL 1件 89元",
-     "url": "https://new.xianbao.fun/haodan/7936101.html",
-     "summary": "雪中飞 男士羽绒背心 90%绒子 V领89元，下单 购买 1 件，实付89元 ( 实付单件89元 )",
-     "price": 89,
-     "published_at": "2026-12-31T11:42:10+08:00",
+     "title": "美的手持挂烫机 108元",
+     "url": "https://new.xianbao.fun/haodan/7936398.html",
+     "summary": "🍑 【108】美的 手持挂烫机衬衫领子挂起来推两下就平，衣服皱皱巴巴的真的巨影响气质！同样的衣服熨烫之后非常挺括有型 ​​​",
+     "price": 108,
+     "published_at": "2026-12-31T12:27:40+08:00",
      "expires_at": null,
      "tags": [
       "最新",
-      "好单线报-服饰鞋包-京东"
+      "好单线报-家用电器-淘宝"
      ],
      "notify": true,
      "reason": "线报酷最新",
      "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
+     "first_seen": "2026-12-31T12:38:02+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7936100",
+     "uid": "xianbao:7936397",
      "source": "xianbao",
-     "title": "西凤酒陶藏30年52度500ml*2瓶 418元",
-     "url": "https://new.xianbao.fun/haodan/7936100.html",
-     "summary": "——大牌西凤酒发车🚀——30年四季如春52度500ml*2瓶领拍💰自营 内赠酒具 陶藏30年晒图赠5元豆 足年窖龄 凤香四溢 高挡手提礼盒 自饮年货送礼首选",
-     "price": 418,
-     "published_at": "2026-12-31T12:07:04+08:00",
+     "title": "thyseed世喜新生儿防胀气奶瓶玻璃+PPSU（0-6月）套装 334.4元",
+     "url": "https://new.xianbao.fun/haodan/7936397.html",
+     "summary": "京东世喜官方旗舰店世喜新生儿防胀气奶瓶玻璃+PPSU（0-6月）套装，领券后实付334.4元。⃣️160ml配奶.嘴💰106.6⃣️240ml配奶嘴💰139.6️⃣玻璃+ppsu+手柄💰334.4下单：⚠️一键加🛒下单，凑单🉑退⚠️到app随机掉限时折扣9.6折8点卷结束！需要的入",
+     "price": 334.4,
+     "published_at": "2026-12-31T12:26:50+08:00",
      "expires_at": null,
      "tags": [
       "最新",
-      "好单线报-食品饮料-京东"
+      "好单线报-母婴玩具-京东|整点"
      ],
      "notify": true,
      "reason": "线报酷最新",
      "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
+     "first_seen": "2026-12-31T12:38:02+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7936099",
+     "uid": "xianbao:7936396",
      "source": "xianbao",
-     "title": "百度地图 搜想想红包 猜灯谜领红包 每天玩一次",
-     "url": "https://new.xianbao.fun/kuan/7936099.html",
-     "summary": "百度地图，搜想想红包，猜灯谜领红包，每天玩一次，附答案",
-     "price": null,
-     "published_at": "2026-12-31T12:06:24+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "酷安"
-     ],
-     "notify": true,
-     "reason": "线报酷最新",
-     "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7936098",
-     "source": "xianbao",
-     "title": "悦芙媞油橄榄面膜3盒 100.1元",
-     "url": "https://new.xianbao.fun/haodan/7936098.html",
-     "summary": "【7折】悦芙媞（Hapsode）油橄榄面膜补水保湿舒缓屏障退红敏感肌面膜 油橄榄3盒 3片普遍有货 | 下3件最优到手单价：130.5 -> 【100.1】",
-     "price": 100.1,
-     "published_at": "2026-12-31T12:06:45+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "好单线报-美妆个护-京东"
-     ],
-     "notify": true,
-     "reason": "线报酷最新",
-     "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7936110",
-     "source": "xianbao",
-     "title": "安踏儿童加绒防泼水冲锋衣 143元",
-     "url": "https://new.xianbao.fun/haodan/7936110.html",
-     "summary": "",
-     "price": 143,
-     "published_at": "2026-12-31T12:07:00+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "好单线报-运动户外-淘宝"
-     ],
-     "notify": true,
-     "reason": "线报酷最新线报",
-     "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7936097",
-     "source": "xianbao",
-     "title": "小熊驾到儿童番茄肉酱意面140g*3盒任选2件 23.8元",
-     "url": "https://new.xianbao.fun/haodan/7936097.html",
-     "summary": "",
-     "price": 23.8,
-     "published_at": "2026-12-31T12:06:21+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "好单线报-食品饮料-京东"
-     ],
-     "notify": true,
-     "reason": "线报酷最新线报",
-     "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7936095",
-     "source": "xianbao",
-     "title": "李宁火锅立领羽绒服 317元",
-     "url": "https://new.xianbao.fun/weibo/7936095.html",
-     "summary": "",
-     "price": 317,
-     "published_at": "2026-12-31T12:06:06+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "微博线报-服饰鞋包-其他活动"
-     ],
-     "notify": true,
-     "reason": "线报酷最新线报",
-     "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7936094",
-     "source": "xianbao",
-     "title": "小天鹅小乌梅3.0 10KG洗烘套装 5320.83元",
-     "url": "https://new.xianbao.fun/haodan/7936094.html",
-     "summary": "",
-     "price": 5320.83,
-     "published_at": "2026-12-31T12:05:41+08:00",
+     "title": "奥克斯自营空调 4599元，美的空调 6099元",
+     "url": "https://new.xianbao.fun/haodan/7936396.html",
+     "summary": "4599元 奥克斯（AUX）自营空调元 美的（Midea）旗舰店空调以旧换新",
+     "price": 4599,
+     "published_at": "2026-12-31T12:36:11+08:00",
      "expires_at": null,
      "tags": [
       "最新",
       "好单线报-家用电器-京东"
      ],
      "notify": true,
-     "reason": "线报酷最新线报",
+     "reason": "线报酷最新",
      "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
+     "first_seen": "2026-12-31T12:38:02+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7936096",
+     "uid": "xianbao:7936395",
      "source": "xianbao",
-     "title": "看时间对标 实测都是很遗憾",
-     "url": "https://new.xianbao.fun/xiaodigu/7936096.html",
-     "summary": "",
-     "price": null,
-     "published_at": "2026-12-31T12:05:39+08:00",
+     "title": "Oishi上好佳薯片零食42包 13.9元",
+     "url": "https://new.xianbao.fun/haodan/7936395.html",
+     "summary": "3毛一包上好佳！速度囤啊上好佳.薯片零食42包💰13.9---Oishi上好佳零食膨化42包①如图点右上角3个点选淘金币②再点足迹-找到商品加车1件下单:☀️叠1.96淘金币+1元首单+2🧧",
+     "price": 13.9,
+     "published_at": "2026-12-31T12:36:00+08:00",
      "expires_at": null,
      "tags": [
       "最新",
-      "小嘀咕"
+      "好单线报-食品饮料-淘宝"
      ],
      "notify": true,
-     "reason": "线报酷最新线报",
+     "reason": "线报酷最新",
      "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
+     "first_seen": "2026-12-31T12:38:02+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7936083",
+     "uid": "xianbao:7936394",
      "source": "xianbao",
-     "title": "明星跨年红包 分组比官方链接一个个点方便多了 这组都是整点的 也不用特意记时间",
-     "url": "https://new.xianbao.fun/weibo/7936083.html",
-     "summary": "",
+     "title": "13-15点三个整点红包分组 13-15整点分组分组",
+     "url": "https://new.xianbao.fun/weibo/7936394.html",
+     "summary": "13-15点三个整点红包分组 13-15整点分组分组",
      "price": null,
-     "published_at": "2026-12-31T12:05:14+08:00",
+     "published_at": "2026-12-31T12:36:28+08:00",
      "expires_at": null,
      "tags": [
       "最新",
-      "微博线报-线报活动-其他活动"
+      "微博线报-线报活动-其他活动|整点"
      ],
      "notify": true,
-     "reason": "线报酷最新线报",
+     "reason": "线报酷最新",
      "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
+     "first_seen": "2026-12-31T12:38:02+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7936088",
+     "uid": "xianbao:7936393",
      "source": "xianbao",
-     "title": "沃隆巴旦木仁扁桃仁300gx2罐 41.3元",
-     "url": "https://new.xianbao.fun/haodan/7936088.html",
+     "title": "16-18点三个整点红包分组 16-18整点分组分组",
+     "url": "https://new.xianbao.fun/weibo/7936393.html",
+     "summary": "16-18点三个整点红包分组 16-18整点分组分组",
+     "price": null,
+     "published_at": "2026-12-31T12:36:11+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "微博线报-线报活动-其他活动|整点"
+     ],
+     "notify": true,
+     "reason": "线报酷最新",
+     "confidence": "high",
+     "first_seen": "2026-12-31T12:38:02+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7936392",
+     "source": "xianbao",
+     "title": "洁成椰壳丝锅刷2只装 6.6元",
+     "url": "https://new.xianbao.fun/haodan/7936392.html",
+     "summary": "6.6元 洁成 椰壳丝锅刷 2只装领 拍",
+     "price": 6.6,
+     "published_at": "2026-12-31T12:36:04+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "好单线报-家居日用-京东"
+     ],
+     "notify": true,
+     "reason": "线报酷最新",
+     "confidence": "high",
+     "first_seen": "2026-12-31T12:38:02+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7936391",
+     "source": "xianbao",
+     "title": "康大可生食鸡蛋30枚 28.2元",
+     "url": "https://new.xianbao.fun/haodan/7936391.html",
      "summary": "",
-     "price": 41.3,
-     "published_at": "2026-12-31T12:05:00+08:00",
+     "price": 28.2,
+     "published_at": "2026-12-31T12:35:00+08:00",
      "expires_at": null,
      "tags": [
       "最新",
@@ -11225,36 +11151,36 @@
      "notify": true,
      "reason": "线报酷最新线报",
      "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
+     "first_seen": "2026-12-31T12:38:02+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7936084",
+     "uid": "xianbao:7936390",
      "source": "xianbao",
-     "title": "杨先生茶酥拍5件 27元",
-     "url": "https://new.xianbao.fun/haodan/7936084.html",
+     "title": "北极绒双层纱棉四件套 54元",
+     "url": "https://new.xianbao.fun/haodan/7936390.html",
      "summary": "",
-     "price": 27,
-     "published_at": "2026-12-31T12:05:00+08:00",
+     "price": 54,
+     "published_at": "2026-12-31T12:35:00+08:00",
      "expires_at": null,
      "tags": [
       "最新",
-      "好单线报-食品饮料-淘宝"
+      "好单线报-家居日用-淘宝"
      ],
      "notify": true,
      "reason": "线报酷最新线报",
      "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
+     "first_seen": "2026-12-31T12:38:02+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7936082",
+     "uid": "xianbao:7936388",
      "source": "xianbao",
-     "title": "多芬蓝风铃洗发水470ml+200g 28.9元",
-     "url": "https://new.xianbao.fun/haodan/7936082.html",
+     "title": "蔻斯汀洗发水沐浴露精华油任选2件 13.7元/件",
+     "url": "https://new.xianbao.fun/haodan/7936388.html",
      "summary": "",
-     "price": 28.9,
-     "published_at": "2026-12-31T12:05:00+08:00",
+     "price": 13.7,
+     "published_at": "2026-12-31T12:35:00+08:00",
      "expires_at": null,
      "tags": [
       "最新",
@@ -11263,17 +11189,112 @@
      "notify": true,
      "reason": "线报酷最新线报",
      "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
+     "first_seen": "2026-12-31T12:38:02+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7936085",
+     "uid": "xianbao:7936387",
      "source": "xianbao",
-     "title": "抖音最后一天两个号 登录老不好碰瓷成功 40毛 明年再见",
-     "url": "https://new.xianbao.fun/kanong/7936085.html",
+     "title": "达利园又一餐八宝粥280g*12罐 25元",
+     "url": "https://new.xianbao.fun/haodan/7936387.html",
+     "summary": "",
+     "price": 25,
+     "published_at": "2026-12-31T12:35:00+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "好单线报-更多-淘宝"
+     ],
+     "notify": true,
+     "reason": "线报酷最新线报",
+     "confidence": "high",
+     "first_seen": "2026-12-31T12:38:02+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7936386",
+     "source": "xianbao",
+     "title": "JJ规格5斤75 单J有货的看看多少钱 可能就50多",
+     "url": "https://new.xianbao.fun/weibo/7936386.html",
      "summary": "",
      "price": null,
-     "published_at": "2026-12-31T12:04:00+08:00",
+     "published_at": "2026-12-31T12:34:11+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "微博线报-食品饮料-其他活动"
+     ],
+     "notify": true,
+     "reason": "线报酷最新线报",
+     "confidence": "high",
+     "first_seen": "2026-12-31T12:38:02+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7936379",
+     "source": "xianbao",
+     "title": "四川耙耙柑净重8斤单果150g 23.7元",
+     "url": "https://new.xianbao.fun/haodan/7936379.html",
+     "summary": "",
+     "price": 23.7,
+     "published_at": "2026-12-31T12:33:44+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "好单线报-食品饮料-淘宝"
+     ],
+     "notify": true,
+     "reason": "线报酷最新线报",
+     "confidence": "high",
+     "first_seen": "2026-12-31T12:38:02+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7936376",
+     "source": "xianbao",
+     "title": "随州香菇干货250g/袋 8.5元",
+     "url": "https://new.xianbao.fun/haodan/7936376.html",
+     "summary": "",
+     "price": 8.5,
+     "published_at": "2026-12-31T12:33:29+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "好单线报-食品饮料-淘宝"
+     ],
+     "notify": true,
+     "reason": "线报酷最新线报",
+     "confidence": "high",
+     "first_seen": "2026-12-31T12:38:02+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7936375",
+     "source": "xianbao",
+     "title": "京东京造F1抓绒衣 169元",
+     "url": "https://new.xianbao.fun/haodan/7936375.html",
+     "summary": "",
+     "price": 169,
+     "published_at": "2026-12-31T12:33:13+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "好单线报-运动户外-京东"
+     ],
+     "notify": true,
+     "reason": "线报酷最新线报",
+     "confidence": "high",
+     "first_seen": "2026-12-31T12:38:02+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7936382",
+     "source": "xianbao",
+     "title": "77微博红包72出",
+     "url": "https://new.xianbao.fun/kanong/7936382.html",
+     "summary": "",
+     "price": null,
+     "published_at": "2026-12-31T12:33:00+08:00",
      "expires_at": null,
      "tags": [
       "最新",
@@ -11282,55 +11303,17 @@
      "notify": true,
      "reason": "线报酷最新线报",
      "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
+     "first_seen": "2026-12-31T12:38:02+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7936076",
+     "uid": "xianbao:7936380",
      "source": "xianbao",
-     "title": "巴拉巴拉儿童羽绒裤 52元",
-     "url": "https://new.xianbao.fun/haodan/7936076.html",
+     "title": "金典4.0鲜奶组合235ml*8瓶+小黄瓶*2 36.9元",
+     "url": "https://new.xianbao.fun/haodan/7936380.html",
      "summary": "",
-     "price": 52,
-     "published_at": "2026-12-31T12:04:00+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "好单线报-服饰鞋包-淘宝"
-     ],
-     "notify": true,
-     "reason": "线报酷最新线报",
-     "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7936075",
-     "source": "xianbao",
-     "title": "朗科480GB SSD固态硬盘N530S 213.75元",
-     "url": "https://new.xianbao.fun/haodan/7936075.html",
-     "summary": "",
-     "price": 213.75,
-     "published_at": "2026-12-31T12:03:18+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "好单线报-电脑数码-京东"
-     ],
-     "notify": true,
-     "reason": "线报酷最新线报",
-     "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7936079",
-     "source": "xianbao",
-     "title": "亚菲儿栀子花茶香水100ml 49元",
-     "url": "https://new.xianbao.fun/haodan/7936079.html",
-     "summary": "",
-     "price": 49,
-     "published_at": "2026-12-31T12:03:13+08:00",
+     "price": 36.9,
+     "published_at": "2026-12-31T12:33:00+08:00",
      "expires_at": null,
      "tags": [
       "最新",
@@ -11339,7 +11322,26 @@
      "notify": true,
      "reason": "线报酷最新线报",
      "confidence": "high",
-     "first_seen": "2026-12-31T12:07:58+08:00",
+     "first_seen": "2026-12-31T12:38:02+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7936369",
+     "source": "xianbao",
+     "title": "冈本SKIN超薄避孕套15片装 18元",
+     "url": "https://new.xianbao.fun/haodan/7936369.html",
+     "summary": "",
+     "price": 18,
+     "published_at": "2026-12-31T12:32:44+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "好单线报-健康保健-淘宝"
+     ],
+     "notify": true,
+     "reason": "线报酷最新线报",
+     "confidence": "high",
+     "first_seen": "2026-12-31T12:38:02+08:00",
      "is_new": true
     }
    ],
@@ -11352,8 +11354,8 @@
     },
     "latest_deals": 20
    },
-   "fetched_at": "2026-12-31T12:08:01+08:00",
-   "count": 47
+   "fetched_at": "2026-12-31T12:38:05+08:00",
+   "count": 45
   },
   {
    "id": "zhao-yang-mao",
@@ -11441,7 +11443,7 @@
      "reason": "爱Q生活网",
      "confidence": "high",
      "first_seen": "2026-12-31T12:07:58+08:00",
-     "is_new": true
+     "is_new": false
     },
     {
      "uid": "zym:iqnew:217140",
@@ -11920,7 +11922,7 @@
     },
     "license": "MIT"
    },
-   "fetched_at": "2026-12-31T12:08:06+08:00",
+   "fetched_at": "2026-12-31T12:38:09+08:00",
    "count": 27
   },
   {
@@ -11933,11 +11935,30 @@
    "note": "RSS（Cloudflare，curl 抓取）",
    "items": [
     {
+     "uid": "linuxdo:ea58eff530f4a663",
+     "source": "linuxdo",
+     "title": "【富可敌国】【最后50席｜2026最后一天】昨晚150份¥100跨年国补已发完，但87%的佬友还没开蹬！48h清零前赶紧去蹬完（用完再自动送¥30）｜纯官方一手 Seedance 2.6 满血",
+     "url": "https://linux.do/t/topic/3459155",
+     "summary": "各位佬友，2026 年最后一天啦，祝大家跨年开心、2027 元旦快乐！ 昨晚我们在 L 站发了首波元旦跨年福利（主帖见： 【富可敌国】【元旦前最后24h】天府词元正式登录L站！送100元体验额度！用完再送！｜纯官方一手 Seedance 2.6 满血｜越充越便宜最高+80%（5.55折）｜正规企业开票 ），没想到大家热情直接拉满—— 首批 150 席 × ¥100 体验包已于今早 06:53 全部核发完毕 ，主帖浏览 1,388+ ，L 站累计注册已经突破 259 人 ！ 先",
+     "price": null,
+     "published_at": "2026-12-31T12:15:56+08:00",
+     "expires_at": null,
+     "tags": [
+      "linux.do",
+      "福利"
+     ],
+     "notify": true,
+     "reason": "LINUX DO 福利区",
+     "confidence": "high",
+     "first_seen": "2026-12-31T12:38:02+08:00",
+     "is_new": true
+    },
+    {
      "uid": "linuxdo:2fc3503b152d7a4d",
      "source": "linuxdo",
      "title": "豆姐给大家发鸡腿了",
      "url": "https://linux.do/t/topic/3459115",
-     "summary": "PC豆包 工作模式 发送 “年终总结” 1 个帖子 - 1 位参与者 阅读完整话题 ]]>",
+     "summary": "PC豆包 工作模式 发送 “年终总结” 5 个帖子 - 5 位参与者 阅读完整话题 ]]>",
      "price": null,
      "published_at": "2026-12-31T12:07:46+08:00",
      "expires_at": null,
@@ -11949,14 +11970,14 @@
      "reason": "LINUX DO 福利区",
      "confidence": "high",
      "first_seen": "2026-12-31T12:07:58+08:00",
-     "is_new": true
+     "is_new": false
     },
     {
      "uid": "linuxdo:cb36cdc3200f098f",
      "source": "linuxdo",
      "title": "workbuddy新年免费flash",
      "url": "https://linux.do/t/topic/3459079",
-     "summary": "似乎没人说这个事，感觉我是最后知道的 2 个帖子 - 2 位参与者 阅读完整话题 ]]>",
+     "summary": "似乎没人说这个事，感觉我是最后知道的 4 个帖子 - 4 位参与者 阅读完整话题 ]]>",
      "price": null,
      "published_at": "2026-12-31T11:58:23+08:00",
      "expires_at": null,
@@ -11968,14 +11989,14 @@
      "reason": "LINUX DO 福利区",
      "confidence": "high",
      "first_seen": "2026-12-31T12:07:58+08:00",
-     "is_new": true
+     "is_new": false
     },
     {
      "uid": "linuxdo:58cb4cc5e03cc2e0",
      "source": "linuxdo",
      "title": "霸王茶姬抽 1 万份 0.01 [2026.12.31 11:00-2027.1.2 11:00]",
      "url": "https://linux.do/t/topic/3458930",
-     "summary": "霸王茶姬1w杯0.01 #公众号 ：霸王茶姬CHAGEE 发送:和Snoopy一起甜甜过新年 号多的拉满 上次中了 1杯。 2 个帖子 - 2 位参与者 阅读完整话题 ]]>",
+     "summary": "霸王茶姬1w杯0.01 #公众号 ：霸王茶姬CHAGEE 发送:和Snoopy一起甜甜过新年 号多的拉满 上次中了 1杯。 3 个帖子 - 3 位参与者 阅读完整话题 ]]>",
      "price": null,
      "published_at": "2026-12-31T11:31:25+08:00",
      "expires_at": null,
@@ -11994,7 +12015,7 @@
      "source": "linuxdo",
      "title": "电话积分要到期了，佬们不要浪费",
      "url": "https://linux.do/t/topic/3458921",
-     "summary": "之前写了个小程序， 给自己用的，但是全国范围内不一定生效， 今年兑换了 70 块话费， 可用： 武汉电信，安徽联通 不可用：浙江电信（需要登录电信 app 自行兑换） 原理就是把短信兑换话费的途径 做成了一个快捷方式， 试用过后，佬们可以把信息留一下，哪些地方可用，哪些地区不可用。 9 个帖子 - 4 位参与者 阅读完整话题 ]]>",
+     "summary": "之前写了个小程序， 给自己用的，但是全国范围内不一定生效， 今年兑换了 70 块话费， 可用： 武汉电信，安徽联通 不可用：浙江电信（需要登录电信 app 自行兑换） 原理就是把短信兑换话费的途径 做成了一个快捷方式， 试用过后，佬们可以把信息留一下，哪些地方可用，哪些地区不可用。 11 个帖子 - 5 位参与者 阅读完整话题 ]]>",
      "price": null,
      "published_at": "2026-12-31T11:29:56+08:00",
      "expires_at": null,
@@ -12051,7 +12072,7 @@
      "source": "linuxdo",
      "title": "【富可敌国】Xoras AI聚合：注册回帖就送＄5丨GPT6.3满血：0.31x丨Wan全系官Key：0.15元/秒起丨Seedance2.6系列现已上线：0.6元/秒",
      "url": "https://linux.do/t/topic/3458761",
-     "summary": "佬友们注册后回帖留下UID或用户名即可领取 每位注册用户限领一次，感谢理解与支持 多模型、全模态覆盖：稳定、快速、并发 我们致力打造企业级API聚合一站调用平台 订阅套餐可享此价格9折优惠 查阅官网获取更多模型信息 aixoras.com Xoras AI Unified AI API gateway and admin dashboard. 企业/大额用户试用/接入请在官网或官群与我们联系 QQ交流群： https://qm.qq.com/q/9E3vqQ2eNq 13 个",
+     "summary": "佬友们注册后回帖留下UID或用户名即可领取 每位注册用户限领一次，感谢理解与支持 多模型、全模态覆盖：稳定、快速、并发 我们致力打造企业级API聚合一站调用平台 订阅套餐可享此价格9折优惠 查阅官网获取更多模型信息 aixoras.com Xoras AI Unified AI API gateway and admin dashboard. 企业/大额用户试用/接入请在官网或官群与我们联系 QQ交流群： https://qm.qq.com/q/9E3vqQ2eNq 19 个",
      "price": null,
      "published_at": "2026-12-31T11:10:54+08:00",
      "expires_at": null,
@@ -12241,7 +12262,7 @@
      "source": "linuxdo",
      "title": "12.31 今日必薅合集",
      "url": "https://linux.do/t/topic/3458228",
-     "summary": "今天好像没有特别给力的，大家查缺补漏按需来吧 另外微信小程序的开发者羊毛出3期了，明天生效，不着急薅哈 可以装skill 自取： https://hbradar.ran9lab.com/skills/ 详细介绍请见： https://linux.do/t/topic/3454512 10 个帖子 - 10 位参与者 阅读完整话题 ]]>",
+     "summary": "今天好像没有特别给力的，大家查缺补漏按需来吧 另外微信小程序的开发者羊毛出3期了，明天生效，不着急薅哈 可以装skill 自取： https://hbradar.ran9lab.com/skills/ 详细介绍请见： https://linux.do/t/topic/3454512 12 个帖子 - 12 位参与者 阅读完整话题 ]]>",
      "price": null,
      "published_at": "2026-12-31T09:58:23+08:00",
      "expires_at": null,
@@ -12368,31 +12389,12 @@
      "confidence": "high",
      "first_seen": "2026-12-31T07:08:04+08:00",
      "is_new": false
-    },
-    {
-     "uid": "linuxdo:d292cd5ad7e8968f",
-     "source": "linuxdo",
-     "title": "Gemini Pro 新人优惠0 元",
-     "url": "https://linux.do/t/topic/3457740",
-     "summary": "之前老号三个月 4.99 刀，今天被刷新后变成了9.99 刀两个月 换了个小号，结果刷出来了0 元试用一个月。其他七八个号都是 9.99 刀两个月 33 个帖子 - 27 位参与者 阅读完整话题 ]]>",
-     "price": null,
-     "published_at": "2026-12-31T03:22:03+08:00",
-     "expires_at": null,
-     "tags": [
-      "linux.do",
-      "福利"
-     ],
-     "notify": true,
-     "reason": "LINUX DO 福利区",
-     "confidence": "high",
-     "first_seen": "2026-12-31T03:38:03+08:00",
-     "is_new": false
     }
    ],
    "meta": {
     "rss_items": 24
    },
-   "fetched_at": "2026-12-31T12:08:06+08:00",
+   "fetched_at": "2026-12-31T12:38:09+08:00",
    "count": 24
   },
   {
@@ -13160,7 +13162,7 @@
      }
     }
    },
-   "fetched_at": "2026-12-31T12:08:07+08:00",
+   "fetched_at": "2026-12-31T12:38:10+08:00",
    "count": 39
   },
   {
@@ -13450,7 +13452,7 @@
     "removed": [],
     "baseline": false
    },
-   "fetched_at": "2026-12-31T12:08:07+08:00",
+   "fetched_at": "2026-12-31T12:38:10+08:00",
    "count": 15
   },
   {
@@ -13510,7 +13512,7 @@
     "new": 0,
     "baseline": false
    },
-   "fetched_at": "2026-12-31T12:08:07+08:00",
+   "fetched_at": "2026-12-31T12:38:10+08:00",
    "count": 0
   },
   {
@@ -13528,7 +13530,7 @@
     "published_at": "2026-12-22T16:03:38Z",
     "html_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.5"
    },
-   "fetched_at": "2026-12-31T12:08:07+08:00",
+   "fetched_at": "2026-12-31T12:38:10+08:00",
    "count": 0
   },
   {
@@ -13546,7 +13548,7 @@
     "note": "no release",
     "html_url": "https://github.com/Kumagt/price-monitor"
    },
-   "fetched_at": "2026-12-31T12:08:07+08:00",
+   "fetched_at": "2026-12-31T12:38:10+08:00",
    "count": 0
   },
   {
@@ -13564,7 +13566,7 @@
     "note": "no release",
     "html_url": "https://github.com/biheto/ValuSee"
    },
-   "fetched_at": "2026-12-31T12:08:07+08:00",
+   "fetched_at": "2026-12-31T12:38:10+08:00",
    "count": 0
   }
  ],
@@ -13608,11 +13610,486 @@
    "is_new": false
   },
   {
+   "uid": "xianbao:7936403",
+   "source": "xianbao",
+   "title": "语文期末热点阅读预测真题训练 13.8元",
+   "url": "https://new.xianbao.fun/haodan/7936403.html",
+   "summary": "13.8元 一本图书官方旗舰店语文期末热点阅读预测真题训练",
+   "price": 13.8,
+   "published_at": "2026-12-31T12:37:47+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-图书办公-淘宝"
+   ],
+   "notify": true,
+   "reason": "线报酷最新",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936402",
+   "source": "xianbao",
+   "title": "发财树盆栽水培桌面绿植单杆早安盆 6.7元",
+   "url": "https://new.xianbao.fun/haodan/7936402.html",
+   "summary": "购买方案4 步1店铺花卉绿植源头直发京东自营专区，商品面价14.9元2领券京东如何获取商品的试用价格（截图指示）国补：若有首购、政府补贴、Plus会员优惠到手价更低3加购购买 1 件4实付6.7元（单件6.7元） 去购买",
+   "price": 6.7,
+   "published_at": "2026-12-31T12:37:19+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-家居日用-京东"
+   ],
+   "notify": true,
+   "reason": "线报酷最新",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936400",
+   "source": "xianbao",
+   "title": "盒马车厘子进口单J5斤 68元",
+   "url": "https://new.xianbao.fun/weibo/7936400.html",
+   "summary": "好像今天又降了 部分低价50r 淘宝闪购 盒马车厘子好价❗️ - 68-78💰进口单J车厘子5斤 82-89💰进口JJ級车厘子5斤 -- 需先领卷 复制到淘宝打开 👉 进入附近的盒马搜【车厘子】 不同呺红包不一样 今天下単马上就能收到 或👉mp://5Z9vbgiwYnZAJZF",
+   "price": 68,
+   "published_at": "2026-12-31T12:37:06+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "微博线报-食品饮料-淘宝"
+   ],
+   "notify": true,
+   "reason": "线报酷最新",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936401",
+   "source": "xianbao",
+   "title": "信仲号金骏眉礼盒250g 59.9元",
+   "url": "https://new.xianbao.fun/haodan/7936401.html",
+   "summary": "已验货 快快‼金骏眉礼盒超值价💗59.9💰信仲号 金骏眉礼盒250g拍 *一级金骏眉 礼盒装*茶香清甜 自饮送礼皆宜",
+   "price": 59.9,
+   "published_at": "2026-12-31T12:37:02+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-食品饮料-京东"
+   ],
+   "notify": true,
+   "reason": "线报酷最新",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936394",
+   "source": "xianbao",
+   "title": "13-15点三个整点红包分组 13-15整点分组分组",
+   "url": "https://new.xianbao.fun/weibo/7936394.html",
+   "summary": "13-15点三个整点红包分组 13-15整点分组分组",
+   "price": null,
+   "published_at": "2026-12-31T12:36:28+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "微博线报-线报活动-其他活动|整点"
+   ],
+   "notify": true,
+   "reason": "线报酷最新",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936396",
+   "source": "xianbao",
+   "title": "奥克斯自营空调 4599元，美的空调 6099元",
+   "url": "https://new.xianbao.fun/haodan/7936396.html",
+   "summary": "4599元 奥克斯（AUX）自营空调元 美的（Midea）旗舰店空调以旧换新",
+   "price": 4599,
+   "published_at": "2026-12-31T12:36:11+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-家用电器-京东"
+   ],
+   "notify": true,
+   "reason": "线报酷最新",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936393",
+   "source": "xianbao",
+   "title": "16-18点三个整点红包分组 16-18整点分组分组",
+   "url": "https://new.xianbao.fun/weibo/7936393.html",
+   "summary": "16-18点三个整点红包分组 16-18整点分组分组",
+   "price": null,
+   "published_at": "2026-12-31T12:36:11+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "微博线报-线报活动-其他活动|整点"
+   ],
+   "notify": true,
+   "reason": "线报酷最新",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936392",
+   "source": "xianbao",
+   "title": "洁成椰壳丝锅刷2只装 6.6元",
+   "url": "https://new.xianbao.fun/haodan/7936392.html",
+   "summary": "6.6元 洁成 椰壳丝锅刷 2只装领 拍",
+   "price": 6.6,
+   "published_at": "2026-12-31T12:36:04+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-家居日用-京东"
+   ],
+   "notify": true,
+   "reason": "线报酷最新",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936395",
+   "source": "xianbao",
+   "title": "Oishi上好佳薯片零食42包 13.9元",
+   "url": "https://new.xianbao.fun/haodan/7936395.html",
+   "summary": "3毛一包上好佳！速度囤啊上好佳.薯片零食42包💰13.9---Oishi上好佳零食膨化42包①如图点右上角3个点选淘金币②再点足迹-找到商品加车1件下单:☀️叠1.96淘金币+1元首单+2🧧",
+   "price": 13.9,
+   "published_at": "2026-12-31T12:36:00+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-食品饮料-淘宝"
+   ],
+   "notify": true,
+   "reason": "线报酷最新",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936391",
+   "source": "xianbao",
+   "title": "康大可生食鸡蛋30枚 28.2元",
+   "url": "https://new.xianbao.fun/haodan/7936391.html",
+   "summary": "",
+   "price": 28.2,
+   "published_at": "2026-12-31T12:35:00+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-食品饮料-淘宝"
+   ],
+   "notify": true,
+   "reason": "线报酷最新线报",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936390",
+   "source": "xianbao",
+   "title": "北极绒双层纱棉四件套 54元",
+   "url": "https://new.xianbao.fun/haodan/7936390.html",
+   "summary": "",
+   "price": 54,
+   "published_at": "2026-12-31T12:35:00+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-家居日用-淘宝"
+   ],
+   "notify": true,
+   "reason": "线报酷最新线报",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936388",
+   "source": "xianbao",
+   "title": "蔻斯汀洗发水沐浴露精华油任选2件 13.7元/件",
+   "url": "https://new.xianbao.fun/haodan/7936388.html",
+   "summary": "",
+   "price": 13.7,
+   "published_at": "2026-12-31T12:35:00+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-美妆个护-淘宝"
+   ],
+   "notify": true,
+   "reason": "线报酷最新线报",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936387",
+   "source": "xianbao",
+   "title": "达利园又一餐八宝粥280g*12罐 25元",
+   "url": "https://new.xianbao.fun/haodan/7936387.html",
+   "summary": "",
+   "price": 25,
+   "published_at": "2026-12-31T12:35:00+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-更多-淘宝"
+   ],
+   "notify": true,
+   "reason": "线报酷最新线报",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936386",
+   "source": "xianbao",
+   "title": "JJ规格5斤75 单J有货的看看多少钱 可能就50多",
+   "url": "https://new.xianbao.fun/weibo/7936386.html",
+   "summary": "",
+   "price": null,
+   "published_at": "2026-12-31T12:34:11+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "微博线报-食品饮料-其他活动"
+   ],
+   "notify": true,
+   "reason": "线报酷最新线报",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936379",
+   "source": "xianbao",
+   "title": "四川耙耙柑净重8斤单果150g 23.7元",
+   "url": "https://new.xianbao.fun/haodan/7936379.html",
+   "summary": "",
+   "price": 23.7,
+   "published_at": "2026-12-31T12:33:44+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-食品饮料-淘宝"
+   ],
+   "notify": true,
+   "reason": "线报酷最新线报",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936376",
+   "source": "xianbao",
+   "title": "随州香菇干货250g/袋 8.5元",
+   "url": "https://new.xianbao.fun/haodan/7936376.html",
+   "summary": "",
+   "price": 8.5,
+   "published_at": "2026-12-31T12:33:29+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-食品饮料-淘宝"
+   ],
+   "notify": true,
+   "reason": "线报酷最新线报",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936375",
+   "source": "xianbao",
+   "title": "京东京造F1抓绒衣 169元",
+   "url": "https://new.xianbao.fun/haodan/7936375.html",
+   "summary": "",
+   "price": 169,
+   "published_at": "2026-12-31T12:33:13+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-运动户外-京东"
+   ],
+   "notify": true,
+   "reason": "线报酷最新线报",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936382",
+   "source": "xianbao",
+   "title": "77微博红包72出",
+   "url": "https://new.xianbao.fun/kanong/7936382.html",
+   "summary": "",
+   "price": null,
+   "published_at": "2026-12-31T12:33:00+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "卡农社区"
+   ],
+   "notify": true,
+   "reason": "线报酷最新线报",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936380",
+   "source": "xianbao",
+   "title": "金典4.0鲜奶组合235ml*8瓶+小黄瓶*2 36.9元",
+   "url": "https://new.xianbao.fun/haodan/7936380.html",
+   "summary": "",
+   "price": 36.9,
+   "published_at": "2026-12-31T12:33:00+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-食品饮料-淘宝"
+   ],
+   "notify": true,
+   "reason": "线报酷最新线报",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936369",
+   "source": "xianbao",
+   "title": "冈本SKIN超薄避孕套15片装 18元",
+   "url": "https://new.xianbao.fun/haodan/7936369.html",
+   "summary": "",
+   "price": 18,
+   "published_at": "2026-12-31T12:32:44+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-健康保健-淘宝"
+   ],
+   "notify": true,
+   "reason": "线报酷最新线报",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936399",
+   "source": "xianbao",
+   "title": "周十五益生菌蜂蜜露10支装 17.9元",
+   "url": "https://new.xianbao.fun/haodan/7936399.html",
+   "summary": "拼多多周十五益生菌蜂蜜露孕期产妇待产包便携装，10支装，实付17.9元，折合1.7元/支。下单：",
+   "price": 17.9,
+   "published_at": "2026-12-31T12:30:43+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-健康保健-拼多多"
+   ],
+   "notify": true,
+   "reason": "线报酷最新",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936398",
+   "source": "xianbao",
+   "title": "美的手持挂烫机 108元",
+   "url": "https://new.xianbao.fun/haodan/7936398.html",
+   "summary": "🍑 【108】美的 手持挂烫机衬衫领子挂起来推两下就平，衣服皱皱巴巴的真的巨影响气质！同样的衣服熨烫之后非常挺括有型 ​​​",
+   "price": 108,
+   "published_at": "2026-12-31T12:27:40+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-家用电器-淘宝"
+   ],
+   "notify": true,
+   "reason": "线报酷最新",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936397",
+   "source": "xianbao",
+   "title": "thyseed世喜新生儿防胀气奶瓶玻璃+PPSU（0-6月）套装 334.4元",
+   "url": "https://new.xianbao.fun/haodan/7936397.html",
+   "summary": "京东世喜官方旗舰店世喜新生儿防胀气奶瓶玻璃+PPSU（0-6月）套装，领券后实付334.4元。⃣️160ml配奶.嘴💰106.6⃣️240ml配奶嘴💰139.6️⃣玻璃+ppsu+手柄💰334.4下单：⚠️一键加🛒下单，凑单🉑退⚠️到app随机掉限时折扣9.6折8点卷结束！需要的入",
+   "price": 334.4,
+   "published_at": "2026-12-31T12:26:50+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-母婴玩具-京东|整点"
+   ],
+   "notify": true,
+   "reason": "线报酷最新",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936243",
+   "source": "xianbao",
+   "title": "名流超薄玻尿酸避孕套26只 9.2元",
+   "url": "https://new.xianbao.fun/haodan/7936243.html",
+   "summary": "",
+   "price": 9.2,
+   "published_at": "2026-12-31T12:17:00+08:00",
+   "expires_at": null,
+   "tags": [
+    "低位",
+    "near"
+   ],
+   "notify": true,
+   "reason": "线报酷低位(near)",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "linuxdo:ea58eff530f4a663",
+   "source": "linuxdo",
+   "title": "【富可敌国】【最后50席｜2026最后一天】昨晚150份¥100跨年国补已发完，但87%的佬友还没开蹬！48h清零前赶紧去蹬完（用完再自动送¥30）｜纯官方一手 Seedance 2.6 满血",
+   "url": "https://linux.do/t/topic/3459155",
+   "summary": "各位佬友，2026 年最后一天啦，祝大家跨年开心、2027 元旦快乐！ 昨晚我们在 L 站发了首波元旦跨年福利（主帖见： 【富可敌国】【元旦前最后24h】天府词元正式登录L站！送100元体验额度！用完再送！｜纯官方一手 Seedance 2.6 满血｜越充越便宜最高+80%（5.55折）｜正规企业开票 ），没想到大家热情直接拉满—— 首批 150 席 × ¥100 体验包已于今早 06:53 全部核发完毕 ，主帖浏览 1,388+ ，L 站累计注册已经突破 259 人 ！ 先",
+   "price": null,
+   "published_at": "2026-12-31T12:15:56+08:00",
+   "expires_at": null,
+   "tags": [
+    "linux.do",
+    "福利"
+   ],
+   "notify": true,
+   "reason": "LINUX DO 福利区",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
    "uid": "linuxdo:2fc3503b152d7a4d",
    "source": "linuxdo",
    "title": "豆姐给大家发鸡腿了",
    "url": "https://linux.do/t/topic/3459115",
-   "summary": "PC豆包 工作模式 发送 “年终总结” 1 个帖子 - 1 位参与者 阅读完整话题 ]]>",
+   "summary": "PC豆包 工作模式 发送 “年终总结” 5 个帖子 - 5 位参与者 阅读完整话题 ]]>",
    "price": null,
    "published_at": "2026-12-31T12:07:46+08:00",
    "expires_at": null,
@@ -13624,330 +14101,7 @@
    "reason": "LINUX DO 福利区",
    "confidence": "high",
    "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936100",
-   "source": "xianbao",
-   "title": "西凤酒陶藏30年52度500ml*2瓶 418元",
-   "url": "https://new.xianbao.fun/haodan/7936100.html",
-   "summary": "——大牌西凤酒发车🚀——30年四季如春52度500ml*2瓶领拍💰自营 内赠酒具 陶藏30年晒图赠5元豆 足年窖龄 凤香四溢 高挡手提礼盒 自饮年货送礼首选",
-   "price": 418,
-   "published_at": "2026-12-31T12:07:04+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-食品饮料-京东"
-   ],
-   "notify": true,
-   "reason": "线报酷最新",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936110",
-   "source": "xianbao",
-   "title": "安踏儿童加绒防泼水冲锋衣 143元",
-   "url": "https://new.xianbao.fun/haodan/7936110.html",
-   "summary": "",
-   "price": 143,
-   "published_at": "2026-12-31T12:07:00+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-运动户外-淘宝"
-   ],
-   "notify": true,
-   "reason": "线报酷最新线报",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936098",
-   "source": "xianbao",
-   "title": "悦芙媞油橄榄面膜3盒 100.1元",
-   "url": "https://new.xianbao.fun/haodan/7936098.html",
-   "summary": "【7折】悦芙媞（Hapsode）油橄榄面膜补水保湿舒缓屏障退红敏感肌面膜 油橄榄3盒 3片普遍有货 | 下3件最优到手单价：130.5 -> 【100.1】",
-   "price": 100.1,
-   "published_at": "2026-12-31T12:06:45+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-美妆个护-京东"
-   ],
-   "notify": true,
-   "reason": "线报酷最新",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936099",
-   "source": "xianbao",
-   "title": "百度地图 搜想想红包 猜灯谜领红包 每天玩一次",
-   "url": "https://new.xianbao.fun/kuan/7936099.html",
-   "summary": "百度地图，搜想想红包，猜灯谜领红包，每天玩一次，附答案",
-   "price": null,
-   "published_at": "2026-12-31T12:06:24+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "酷安"
-   ],
-   "notify": true,
-   "reason": "线报酷最新",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936097",
-   "source": "xianbao",
-   "title": "小熊驾到儿童番茄肉酱意面140g*3盒任选2件 23.8元",
-   "url": "https://new.xianbao.fun/haodan/7936097.html",
-   "summary": "",
-   "price": 23.8,
-   "published_at": "2026-12-31T12:06:21+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-食品饮料-京东"
-   ],
-   "notify": true,
-   "reason": "线报酷最新线报",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936105",
-   "source": "xianbao",
-   "title": "坦博尔男士加厚高充绒羽绒服 254.38元",
-   "url": "https://new.xianbao.fun/weibo/7936105.html",
-   "summary": "坦博尔 男士加厚高充绒羽绒服 直弹118.62礼金和限时114红包 天猫快乐购不停领取199-10红包 天猫app猫福气红包会场买抵扣50 叠加102首单礼金，到手【254.38】 这个好划算啊，还是高充绒的！！ 坦博尔运动秋季羽绒服男士款短款连帽户外保暖高充绒休闲外套潮",
-   "price": 254.38,
-   "published_at": "2026-12-31T12:06:09+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "微博线报-服饰鞋包-淘宝|猫超"
-   ],
-   "notify": true,
-   "reason": "线报酷最新",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936095",
-   "source": "xianbao",
-   "title": "李宁火锅立领羽绒服 317元",
-   "url": "https://new.xianbao.fun/weibo/7936095.html",
-   "summary": "",
-   "price": 317,
-   "published_at": "2026-12-31T12:06:06+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "微博线报-服饰鞋包-其他活动"
-   ],
-   "notify": true,
-   "reason": "线报酷最新线报",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936094",
-   "source": "xianbao",
-   "title": "小天鹅小乌梅3.0 10KG洗烘套装 5320.83元",
-   "url": "https://new.xianbao.fun/haodan/7936094.html",
-   "summary": "",
-   "price": 5320.83,
-   "published_at": "2026-12-31T12:05:41+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-家用电器-京东"
-   ],
-   "notify": true,
-   "reason": "线报酷最新线报",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936096",
-   "source": "xianbao",
-   "title": "看时间对标 实测都是很遗憾",
-   "url": "https://new.xianbao.fun/xiaodigu/7936096.html",
-   "summary": "",
-   "price": null,
-   "published_at": "2026-12-31T12:05:39+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "小嘀咕"
-   ],
-   "notify": true,
-   "reason": "线报酷最新线报",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936108",
-   "source": "xianbao",
-   "title": "派赛沃主食餐盒40g*6盒 8.9元",
-   "url": "https://new.xianbao.fun/haodan/7936108.html",
-   "summary": "豪车❗❗派赛沃主食餐盒40g*6盒💰8.9，折💰1.4/盒",
-   "price": 8.9,
-   "published_at": "2026-12-31T12:05:35+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-宠物用品-淘宝"
-   ],
-   "notify": true,
-   "reason": "线报酷最新",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936083",
-   "source": "xianbao",
-   "title": "明星跨年红包 分组比官方链接一个个点方便多了 这组都是整点的 也不用特意记时间",
-   "url": "https://new.xianbao.fun/weibo/7936083.html",
-   "summary": "",
-   "price": null,
-   "published_at": "2026-12-31T12:05:14+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "微博线报-线报活动-其他活动"
-   ],
-   "notify": true,
-   "reason": "线报酷最新线报",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936088",
-   "source": "xianbao",
-   "title": "沃隆巴旦木仁扁桃仁300gx2罐 41.3元",
-   "url": "https://new.xianbao.fun/haodan/7936088.html",
-   "summary": "",
-   "price": 41.3,
-   "published_at": "2026-12-31T12:05:00+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-食品饮料-淘宝"
-   ],
-   "notify": true,
-   "reason": "线报酷最新线报",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936084",
-   "source": "xianbao",
-   "title": "杨先生茶酥拍5件 27元",
-   "url": "https://new.xianbao.fun/haodan/7936084.html",
-   "summary": "",
-   "price": 27,
-   "published_at": "2026-12-31T12:05:00+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-食品饮料-淘宝"
-   ],
-   "notify": true,
-   "reason": "线报酷最新线报",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936082",
-   "source": "xianbao",
-   "title": "多芬蓝风铃洗发水470ml+200g 28.9元",
-   "url": "https://new.xianbao.fun/haodan/7936082.html",
-   "summary": "",
-   "price": 28.9,
-   "published_at": "2026-12-31T12:05:00+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-美妆个护-淘宝"
-   ],
-   "notify": true,
-   "reason": "线报酷最新线报",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936107",
-   "source": "xianbao",
-   "title": "泰兰胶原抗皱精华30ml*2瓶 47元",
-   "url": "https://new.xianbao.fun/haodan/7936107.html",
-   "summary": "到手价 47元清仓❗️𝟐𝟑💵泰兰胶原抗皱精华史低正装❗️𝟑𝟎𝐦𝐥𝐱𝟐瓶才💰𝟒𝟕…抓紧平时一瓶就上百了啊啊啊啊",
-   "price": 47,
-   "published_at": "2026-12-31T12:04:59+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-美妆个护-淘宝"
-   ],
-   "notify": true,
-   "reason": "线报酷最新",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936106",
-   "source": "xianbao",
-   "title": "仓鼠妈妈清洁剂一瓶 6.9元",
-   "url": "https://new.xianbao.fun/haodan/7936106.html",
-   "summary": "油污净、除臭喷雾、纱窗清洁任选！！年底大扫除很需要仓鼠妈妈.清洁剂一瓶💰6.9拍：╭┈┈┈┄┈┈┈┈┈╮ 🍑上午好物精选🍑╰┈┈┈┈┈┈┈┈┈╯①2027羊年硅藻泥地垫💰5.9②金士达.外科口罩100只💰12.9③唐狮. 微压发热裤2条💰39.9④小龙坎官旗.火锅底料4袋💰19.8⑤好时.巧克力排块500g💰37.9⑥泸州老窖.纪念酒2瓶💰199⑦Mistine.花房唇釉拍2件💰16.2⑧大窑.汽水1.3升×2瓶 💰9.9⑨当当网官旗. 晨诵暮读💰4.8⑩稻香村厚乳咸黄油吐司",
-   "price": 6.9,
-   "published_at": "2026-12-31T12:04:29+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-家居日用-淘宝"
-   ],
-   "notify": true,
-   "reason": "线报酷最新",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936085",
-   "source": "xianbao",
-   "title": "抖音最后一天两个号 登录老不好碰瓷成功 40毛 明年再见",
-   "url": "https://new.xianbao.fun/kanong/7936085.html",
-   "summary": "",
-   "price": null,
-   "published_at": "2026-12-31T12:04:00+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "卡农社区"
-   ],
-   "notify": true,
-   "reason": "线报酷最新线报",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "xianbao:7936076",
@@ -13959,51 +14113,32 @@
    "published_at": "2026-12-31T12:04:00+08:00",
    "expires_at": null,
    "tags": [
-    "最新",
-    "好单线报-服饰鞋包-淘宝"
+    "低位",
+    "good"
    ],
    "notify": true,
-   "reason": "线报酷最新线报",
+   "reason": "线报酷低位(good)",
    "confidence": "high",
    "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
-   "uid": "xianbao:7936075",
+   "uid": "xianbao:7936043",
    "source": "xianbao",
-   "title": "朗科480GB SSD固态硬盘N530S 213.75元",
-   "url": "https://new.xianbao.fun/haodan/7936075.html",
+   "title": "清风家用悬挂式抽纸250抽*10提 24元",
+   "url": "https://new.xianbao.fun/haodan/7936043.html",
    "summary": "",
-   "price": 213.75,
-   "published_at": "2026-12-31T12:03:18+08:00",
+   "price": 24,
+   "published_at": "2026-12-31T12:01:00+08:00",
    "expires_at": null,
    "tags": [
-    "最新",
-    "好单线报-电脑数码-京东"
+    "低位",
+    "good"
    ],
    "notify": true,
-   "reason": "线报酷最新线报",
+   "reason": "线报酷低位(good)",
    "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936079",
-   "source": "xianbao",
-   "title": "亚菲儿栀子花茶香水100ml 49元",
-   "url": "https://new.xianbao.fun/haodan/7936079.html",
-   "summary": "",
-   "price": 49,
-   "published_at": "2026-12-31T12:03:13+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-食品饮料-淘宝"
-   ],
-   "notify": true,
-   "reason": "线报酷最新线报",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
+   "first_seen": "2026-12-31T12:38:02+08:00",
    "is_new": true
   },
   {
@@ -14011,7 +14146,7 @@
    "source": "linuxdo",
    "title": "workbuddy新年免费flash",
    "url": "https://linux.do/t/topic/3459079",
-   "summary": "似乎没人说这个事，感觉我是最后知道的 2 个帖子 - 2 位参与者 阅读完整话题 ]]>",
+   "summary": "似乎没人说这个事，感觉我是最后知道的 4 个帖子 - 4 位参与者 阅读完整话题 ]]>",
    "price": null,
    "published_at": "2026-12-31T11:58:23+08:00",
    "expires_at": null,
@@ -14023,7 +14158,7 @@
    "reason": "LINUX DO 福利区",
    "confidence": "high",
    "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "xianbao:7935980",
@@ -14042,64 +14177,7 @@
    "reason": "线报酷低位(good)",
    "confidence": "high",
    "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936109",
-   "source": "xianbao",
-   "title": "吉香居腌菜泡菜榨菜海带丝野山椒味48g×10袋 6.59元",
-   "url": "https://new.xianbao.fun/haodan/7936109.html",
-   "summary": "天猫超市吉香居腌菜泡菜榨菜海带丝野山椒味48g×10袋，点击右上角使用金币抵扣后实付6.59元，折合6.59元/袋。下单：",
-   "price": 6.59,
-   "published_at": "2026-12-31T11:44:25+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-食品饮料-淘宝|猫超"
-   ],
-   "notify": true,
-   "reason": "线报酷最新",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936104",
-   "source": "xianbao",
-   "title": "悠茗山明前春茶碧螺春组合50g×4罐 44.72元",
-   "url": "https://new.xianbao.fun/haodan/7936104.html",
-   "summary": "东 悠茗山2026四大绿茶小罐装新茶明前春茶碧螺春绿茶组合实惠装茶叶自己喝 爆款罐装四大绿组合装 50g*4罐 44.72​​​",
-   "price": 44.72,
-   "published_at": "2026-12-31T11:44:24+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-食品饮料-京东"
-   ],
-   "notify": true,
-   "reason": "线报酷最新",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7935866",
-   "source": "xianbao",
-   "title": "京鲜生山东奶油富士苹果5斤 19.9元",
-   "url": "https://new.xianbao.fun/haodan/7935866.html",
-   "summary": "",
-   "price": 19.9,
-   "published_at": "2026-12-31T11:43:52+08:00",
-   "expires_at": null,
-   "tags": [
-    "低位",
-    "good"
-   ],
-   "notify": true,
-   "reason": "线报酷低位(good)",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "xianbao:7935860",
@@ -14118,7 +14196,7 @@
    "reason": "线报酷低位(best)",
    "confidence": "high",
    "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "xianbao:7935881",
@@ -14137,63 +14215,25 @@
    "reason": "线报酷低位(good)",
    "confidence": "high",
    "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
-   "uid": "xianbao:7936103",
+   "uid": "xianbao:7936126",
    "source": "xianbao",
-   "title": "pidan混合豆腐猫砂2.4kg×4 39.1元",
-   "url": "https://new.xianbao.fun/haodan/7936103.html",
-   "summary": "pidan 混合豆腐猫砂 经典款 2.4kg×4包39.1元，下单下单自动领取首购礼金2元京东首页-百亿补贴频道-超级补贴享41.9元补贴专享价 购买 1 件，实付39.1元 ( 实付单件39.1元 )",
-   "price": 39.1,
-   "published_at": "2026-12-31T11:42:12+08:00",
+   "title": "妮维雅男士润肤霜75mL 16.91元",
+   "url": "https://new.xianbao.fun/haodan/7936126.html",
+   "summary": "",
+   "price": 16.91,
+   "published_at": "2026-12-31T11:42:27+08:00",
    "expires_at": null,
    "tags": [
-    "最新",
-    "好单线报-宠物用品-京东"
+    "低位",
+    "good"
    ],
    "notify": true,
-   "reason": "线报酷最新",
+   "reason": "线报酷低位(good)",
    "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936102",
-   "source": "xianbao",
-   "title": "蒙牛真果粒蓝莓味牛奶饮品250ml×12盒 13.41元",
-   "url": "https://new.xianbao.fun/haodan/7936102.html",
-   "summary": "限地区、PLUS：蒙牛 真果粒蓝莓味牛奶饮品 250g×12盒13.41元（实测上海广东地区有货其他地区自测 价格不对加购物车查看已售罄），下单满25减12PLUS专享立减1.49元店铺新客优惠减3元 购买 1 件，实付13.41元 ( 实付单件13.41元 )",
-   "price": 13.41,
-   "published_at": "2026-12-31T11:42:11+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-食品饮料-京东"
-   ],
-   "notify": true,
-   "reason": "线报酷最新",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7936101",
-   "source": "xianbao",
-   "title": "雪中飞男士羽绒背心90%绒子V领XL 1件 89元",
-   "url": "https://new.xianbao.fun/haodan/7936101.html",
-   "summary": "雪中飞 男士羽绒背心 90%绒子 V领89元，下单 购买 1 件，实付89元 ( 实付单件89元 )",
-   "price": 89,
-   "published_at": "2026-12-31T11:42:10+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-服饰鞋包-京东"
-   ],
-   "notify": true,
-   "reason": "线报酷最新",
-   "confidence": "high",
-   "first_seen": "2026-12-31T12:07:58+08:00",
+   "first_seen": "2026-12-31T12:38:02+08:00",
    "is_new": true
   },
   {
@@ -14213,6 +14253,44 @@
    "reason": "线报酷低位(best)",
    "confidence": "high",
    "first_seen": "2026-12-31T12:07:58+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "xianbao:7935838",
+   "source": "xianbao",
+   "title": "十月稻田山西黄小米5斤 8.32元",
+   "url": "https://new.xianbao.fun/haodan/7935838.html",
+   "summary": "",
+   "price": 8.32,
+   "published_at": "2026-12-31T11:37:10+08:00",
+   "expires_at": null,
+   "tags": [
+    "低位",
+    "best"
+   ],
+   "notify": true,
+   "reason": "线报酷低位(best)",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7936067",
+   "source": "xianbao",
+   "title": "韩束金蛮腰胶原面霜50g 2件 22.5元",
+   "url": "https://new.xianbao.fun/haodan/7936067.html",
+   "summary": "",
+   "price": 22.5,
+   "published_at": "2026-12-31T11:31:35+08:00",
+   "expires_at": null,
+   "tags": [
+    "低位",
+    "good"
+   ],
+   "notify": true,
+   "reason": "线报酷低位(good)",
+   "confidence": "high",
+   "first_seen": "2026-12-31T12:38:02+08:00",
    "is_new": true
   },
   {
@@ -14220,7 +14298,7 @@
    "source": "linuxdo",
    "title": "霸王茶姬抽 1 万份 0.01 [2026.12.31 11:00-2027.1.2 11:00]",
    "url": "https://linux.do/t/topic/3458930",
-   "summary": "霸王茶姬1w杯0.01 #公众号 ：霸王茶姬CHAGEE 发送:和Snoopy一起甜甜过新年 号多的拉满 上次中了 1杯。 2 个帖子 - 2 位参与者 阅读完整话题 ]]>",
+   "summary": "霸王茶姬1w杯0.01 #公众号 ：霸王茶姬CHAGEE 发送:和Snoopy一起甜甜过新年 号多的拉满 上次中了 1杯。 3 个帖子 - 3 位参与者 阅读完整话题 ]]>",
    "price": null,
    "published_at": "2026-12-31T11:31:25+08:00",
    "expires_at": null,
@@ -14239,7 +14317,7 @@
    "source": "linuxdo",
    "title": "电话积分要到期了，佬们不要浪费",
    "url": "https://linux.do/t/topic/3458921",
-   "summary": "之前写了个小程序， 给自己用的，但是全国范围内不一定生效， 今年兑换了 70 块话费， 可用： 武汉电信，安徽联通 不可用：浙江电信（需要登录电信 app 自行兑换） 原理就是把短信兑换话费的途径 做成了一个快捷方式， 试用过后，佬们可以把信息留一下，哪些地方可用，哪些地区不可用。 9 个帖子 - 4 位参与者 阅读完整话题 ]]>",
+   "summary": "之前写了个小程序， 给自己用的，但是全国范围内不一定生效， 今年兑换了 70 块话费， 可用： 武汉电信，安徽联通 不可用：浙江电信（需要登录电信 app 自行兑换） 原理就是把短信兑换话费的途径 做成了一个快捷方式， 试用过后，佬们可以把信息留一下，哪些地方可用，哪些地区不可用。 11 个帖子 - 5 位参与者 阅读完整话题 ]]>",
    "price": null,
    "published_at": "2026-12-31T11:29:56+08:00",
    "expires_at": null,
@@ -14270,44 +14348,6 @@
    "reason": "线报酷低位(near)",
    "confidence": "high",
    "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7935659",
-   "source": "xianbao",
-   "title": "1号会员店A2β-酪蛋白鲜牛奶900ml×2瓶 19.9元",
-   "url": "https://new.xianbao.fun/haodan/7935659.html",
-   "summary": "",
-   "price": 19.9,
-   "published_at": "2026-12-31T11:23:04+08:00",
-   "expires_at": null,
-   "tags": [
-    "低位",
-    "good"
-   ],
-   "notify": true,
-   "reason": "线报酷低位(good)",
-   "confidence": "high",
-   "first_seen": "2026-12-31T11:36:06+08:00",
-   "is_new": false
-  },
-  {
-   "uid": "xianbao:7935611",
-   "source": "xianbao",
-   "title": "安踏儿童加绒运动鞋 77.7元",
-   "url": "https://new.xianbao.fun/haodan/7935611.html",
-   "summary": "",
-   "price": 77.7,
-   "published_at": "2026-12-31T11:21:14+08:00",
-   "expires_at": null,
-   "tags": [
-    "低位",
-    "good"
-   ],
-   "notify": true,
-   "reason": "线报酷低位(good)",
-   "confidence": "high",
-   "first_seen": "2026-12-31T11:36:06+08:00",
    "is_new": false
   },
   {
@@ -14321,10 +14361,10 @@
    "expires_at": null,
    "tags": [
     "低位",
-    "good"
+    "near"
    ],
    "notify": true,
-   "reason": "线报酷低位(good)",
+   "reason": "线报酷低位(near)",
    "confidence": "high",
    "first_seen": "2026-12-31T11:36:06+08:00",
    "is_new": false
@@ -14372,7 +14412,7 @@
    "source": "linuxdo",
    "title": "【富可敌国】Xoras AI聚合：注册回帖就送＄5丨GPT6.3满血：0.31x丨Wan全系官Key：0.15元/秒起丨Seedance2.6系列现已上线：0.6元/秒",
    "url": "https://linux.do/t/topic/3458761",
-   "summary": "佬友们注册后回帖留下UID或用户名即可领取 每位注册用户限领一次，感谢理解与支持 多模型、全模态覆盖：稳定、快速、并发 我们致力打造企业级API聚合一站调用平台 订阅套餐可享此价格9折优惠 查阅官网获取更多模型信息 aixoras.com Xoras AI Unified AI API gateway and admin dashboard. 企业/大额用户试用/接入请在官网或官群与我们联系 QQ交流群： https://qm.qq.com/q/9E3vqQ2eNq 13 个",
+   "summary": "佬友们注册后回帖留下UID或用户名即可领取 每位注册用户限领一次，感谢理解与支持 多模型、全模态覆盖：稳定、快速、并发 我们致力打造企业级API聚合一站调用平台 订阅套餐可享此价格9折优惠 查阅官网获取更多模型信息 aixoras.com Xoras AI Unified AI API gateway and admin dashboard. 企业/大额用户试用/接入请在官网或官群与我们联系 QQ交流群： https://qm.qq.com/q/9E3vqQ2eNq 19 个",
    "price": null,
    "published_at": "2026-12-31T11:10:54+08:00",
    "expires_at": null,
@@ -14406,22 +14446,22 @@
    "is_new": false
   },
   {
-   "uid": "xianbao:7935406",
+   "uid": "xianbao:7935422",
    "source": "xianbao",
-   "title": "食物链小仙豆成犬湿粮80g*4 18.5元",
-   "url": "https://new.xianbao.fun/haodan/7935406.html",
-   "summary": "",
-   "price": 18.5,
-   "published_at": "2026-12-31T11:03:25+08:00",
+   "title": "等白嫖移动话费的可以上了",
+   "url": "https://new.xianbao.fun/zuankeba/7935422.html",
+   "summary": "评论 0",
+   "price": null,
+   "published_at": "2026-12-31T11:05:00+08:00",
    "expires_at": null,
    "tags": [
-    "低位",
-    "near"
+    "热榜",
+    "赚客吧"
    ],
    "notify": true,
-   "reason": "线报酷低位(near)",
+   "reason": "线报酷热榜",
    "confidence": "high",
-   "first_seen": "2026-12-31T11:36:06+08:00",
+   "first_seen": "2026-12-31T11:08:02+08:00",
    "is_new": false
   },
   {
@@ -14441,44 +14481,6 @@
    "reason": "LINUX DO 福利区",
    "confidence": "high",
    "first_seen": "2026-12-31T11:08:02+08:00",
-   "is_new": false
-  },
-  {
-   "uid": "xianbao:7935319",
-   "source": "xianbao",
-   "title": "畔边秋田晶玉丝苗米10斤 19.98元",
-   "url": "https://new.xianbao.fun/haodan/7935319.html",
-   "summary": "",
-   "price": 19.98,
-   "published_at": "2026-12-31T10:56:08+08:00",
-   "expires_at": null,
-   "tags": [
-    "低位",
-    "best"
-   ],
-   "notify": true,
-   "reason": "线报酷低位(best)",
-   "confidence": "high",
-   "first_seen": "2026-12-31T11:08:02+08:00",
-   "is_new": false
-  },
-  {
-   "uid": "xianbao:7935328",
-   "source": "xianbao",
-   "title": "奥妙除菌除螨酵素洗衣液11斤 25.47元",
-   "url": "https://new.xianbao.fun/haodan/7935328.html",
-   "summary": "",
-   "price": 25.47,
-   "published_at": "2026-12-31T10:55:09+08:00",
-   "expires_at": null,
-   "tags": [
-    "低位",
-    "near"
-   ],
-   "notify": true,
-   "reason": "线报酷低位(near)",
-   "confidence": "high",
-   "first_seen": "2026-12-31T11:36:06+08:00",
    "is_new": false
   },
   {
@@ -14638,7 +14640,7 @@
    "source": "linuxdo",
    "title": "12.31 今日必薅合集",
    "url": "https://linux.do/t/topic/3458228",
-   "summary": "今天好像没有特别给力的，大家查缺补漏按需来吧 另外微信小程序的开发者羊毛出3期了，明天生效，不着急薅哈 可以装skill 自取： https://hbradar.ran9lab.com/skills/ 详细介绍请见： https://linux.do/t/topic/3454512 10 个帖子 - 10 位参与者 阅读完整话题 ]]>",
+   "summary": "今天好像没有特别给力的，大家查缺补漏按需来吧 另外微信小程序的开发者羊毛出3期了，明天生效，不着急薅哈 可以装skill 自取： https://hbradar.ran9lab.com/skills/ 详细介绍请见： https://linux.do/t/topic/3454512 12 个帖子 - 12 位参与者 阅读完整话题 ]]>",
    "price": null,
    "published_at": "2026-12-31T09:58:23+08:00",
    "expires_at": null,
@@ -14861,25 +14863,6 @@
    "is_new": false
   },
   {
-   "uid": "linuxdo:d292cd5ad7e8968f",
-   "source": "linuxdo",
-   "title": "Gemini Pro 新人优惠0 元",
-   "url": "https://linux.do/t/topic/3457740",
-   "summary": "之前老号三个月 4.99 刀，今天被刷新后变成了9.99 刀两个月 换了个小号，结果刷出来了0 元试用一个月。其他七八个号都是 9.99 刀两个月 33 个帖子 - 27 位参与者 阅读完整话题 ]]>",
-   "price": null,
-   "published_at": "2026-12-31T03:22:03+08:00",
-   "expires_at": null,
-   "tags": [
-    "linux.do",
-    "福利"
-   ],
-   "notify": true,
-   "reason": "LINUX DO 福利区",
-   "confidence": "high",
-   "first_seen": "2026-12-31T03:38:03+08:00",
-   "is_new": false
-  },
-  {
    "uid": "xianbao:7933064",
    "source": "xianbao",
    "title": "中老年奶粉 9元左右一罐",
@@ -14933,25 +14916,6 @@
    "reason": "V2EX 优惠节点",
    "confidence": "high",
    "first_seen": "2026-12-31T10:08:04+08:00",
-   "is_new": false
-  },
-  {
-   "uid": "xianbao:7932975",
-   "source": "xianbao",
-   "title": "Serta/舒达自在枕AIR 39左右",
-   "url": "https://new.xianbao.fun/douban-pinzu/7932975.html",
-   "summary": "评论 4",
-   "price": null,
-   "published_at": "2026-12-31T01:58:24+08:00",
-   "expires_at": null,
-   "tags": [
-    "热榜",
-    "豆瓣线报-拼组"
-   ],
-   "notify": true,
-   "reason": "线报酷热榜",
-   "confidence": "high",
-   "first_seen": "2026-12-31T02:08:04+08:00",
    "is_new": false
   },
   {
@@ -15016,7 +14980,7 @@
    "source": "xianbao",
    "title": "刷券反薅高光",
    "url": "https://new.xianbao.fun/douban-pinzu/7932513.html",
-   "summary": "评论 1",
+   "summary": "评论 2",
    "price": null,
    "published_at": "2026-12-31T00:34:58+08:00",
    "expires_at": null,
@@ -15069,7 +15033,7 @@
    "reason": "爱Q生活网",
    "confidence": "high",
    "first_seen": "2026-12-31T12:07:58+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "zym:iqnew:217140",
@@ -16502,14 +16466,14 @@
   }
  ],
  "stats": {
-  "total": 154,
-  "new": 34,
+  "total": 152,
+  "new": 29,
   "alerts": 8,
   "ok_sources": 10,
   "sources": 10,
   "by_source": {
    "epic": 2,
-   "xianbao": 47,
+   "xianbao": 45,
    "zhao-yang-mao": 27,
    "linuxdo": 24,
    "freebie-radar": 39,
