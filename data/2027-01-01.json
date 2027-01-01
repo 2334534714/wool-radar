@@ -10824,9 +10824,16 @@
    "alerts": 8,
    "ok_sources": 9,
    "total": 95
+  },
+  {
+   "at": "2027-01-01T20:37:58+08:00",
+   "new": 30,
+   "alerts": 8,
+   "ok_sources": 9,
+   "total": 123
   }
  ],
- "generated_at": "2027-01-01T20:07:58+08:00",
+ "generated_at": "2027-01-01T20:37:58+08:00",
  "sources": [
   {
    "id": "epic",
@@ -10860,7 +10867,7 @@
    "meta": {
     "elements": 1
    },
-   "fetched_at": "2027-01-01T20:07:58+08:00",
+   "fetched_at": "2027-01-01T20:37:58+08:00",
    "count": 1
   },
   {
@@ -10872,6 +10879,44 @@
    "status": "ok",
    "note": "MCP /api/mcp（公开只读，120 次/分）",
    "items": [
+    {
+     "uid": "xianbao:7952511",
+     "source": "xianbao",
+     "title": "旺旺零食大礼包298g 6元",
+     "url": "https://new.xianbao.fun/weibo/7952511.html",
+     "summary": "",
+     "price": 6,
+     "published_at": "2027-01-01T20:27:57+08:00",
+     "expires_at": null,
+     "tags": [
+      "低位",
+      "best"
+     ],
+     "notify": true,
+     "reason": "线报酷低位(best)",
+     "confidence": "high",
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7952349",
+     "source": "xianbao",
+     "title": "盼盼云朵沙琪玛原味500g 7.9元",
+     "url": "https://new.xianbao.fun/haodan/7952349.html",
+     "summary": "",
+     "price": 7.9,
+     "published_at": "2027-01-01T20:12:11+08:00",
+     "expires_at": null,
+     "tags": [
+      "低位",
+      "best"
+     ],
+     "notify": true,
+     "reason": "线报酷低位(best)",
+     "confidence": "high",
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
+    },
     {
      "uid": "xianbao:7952194",
      "source": "xianbao",
@@ -10889,44 +10934,6 @@
      "reason": "线报酷低位(best)",
      "confidence": "high",
      "first_seen": "2027-01-01T20:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7951726",
-     "source": "xianbao",
-     "title": "剑南春水晶剑52度浓香型白酒558ml×2瓶 716元",
-     "url": "https://new.xianbao.fun/haodan/7951726.html",
-     "summary": "",
-     "price": 716,
-     "published_at": "2027-01-01T18:56:12+08:00",
-     "expires_at": null,
-     "tags": [
-      "低位",
-      "best"
-     ],
-     "notify": true,
-     "reason": "线报酷低位(best)",
-     "confidence": "high",
-     "first_seen": "2027-01-01T19:07:59+08:00",
-     "is_new": false
-    },
-    {
-     "uid": "xianbao:7951614",
-     "source": "xianbao",
-     "title": "京觅四川大凉山草莓300g×2盒 19.9元",
-     "url": "https://new.xianbao.fun/haodan/7951614.html",
-     "summary": "",
-     "price": 19.9,
-     "published_at": "2027-01-01T18:44:16+08:00",
-     "expires_at": null,
-     "tags": [
-      "低位",
-      "best"
-     ],
-     "notify": true,
-     "reason": "线报酷低位(best)",
-     "confidence": "high",
-     "first_seen": "2027-01-01T19:07:59+08:00",
      "is_new": false
     },
     {
@@ -10946,7 +10953,7 @@
      "reason": "线报酷低位(near)",
      "confidence": "high",
      "first_seen": "2027-01-01T20:07:58+08:00",
-     "is_new": true
+     "is_new": false
     },
     {
      "uid": "xianbao:7952125",
@@ -10965,7 +10972,7 @@
      "reason": "线报酷低位(near)",
      "confidence": "high",
      "first_seen": "2027-01-01T20:07:58+08:00",
-     "is_new": true
+     "is_new": false
     },
     {
      "uid": "xianbao:7951911",
@@ -10987,23 +10994,99 @@
      "is_new": false
     },
     {
-     "uid": "xianbao:7951671",
+     "uid": "xianbao:7952484",
      "source": "xianbao",
-     "title": "宛禾麻酱米线 拍5件 19.9元",
-     "url": "https://new.xianbao.fun/haodan/7951671.html",
+     "title": "白象汤好喝老母鸡汤面116g*12桶 34.9元",
+     "url": "https://new.xianbao.fun/haodan/7952484.html",
      "summary": "",
-     "price": 19.9,
-     "published_at": "2027-01-01T18:51:02+08:00",
+     "price": 34.9,
+     "published_at": "2027-01-01T20:25:26+08:00",
      "expires_at": null,
      "tags": [
       "低位",
-      "near"
+      "good"
      ],
      "notify": true,
-     "reason": "线报酷低位(near)",
+     "reason": "线报酷低位(good)",
      "confidence": "high",
-     "first_seen": "2027-01-01T19:07:59+08:00",
-     "is_new": false
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7952444",
+     "source": "xianbao",
+     "title": "脱骨侠无骨鸡爪330g*2罐 22.7元",
+     "url": "https://new.xianbao.fun/haodan/7952444.html",
+     "summary": "",
+     "price": 22.7,
+     "published_at": "2027-01-01T20:21:44+08:00",
+     "expires_at": null,
+     "tags": [
+      "低位",
+      "good"
+     ],
+     "notify": true,
+     "reason": "线报酷低位(good)",
+     "confidence": "high",
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7952341",
+     "source": "xianbao",
+     "title": "金龙鱼臻选软香稻大米5kg 19.44元",
+     "url": "https://new.xianbao.fun/haodan/7952341.html",
+     "summary": "",
+     "price": 19.44,
+     "published_at": "2027-01-01T20:11:09+08:00",
+     "expires_at": null,
+     "tags": [
+      "低位",
+      "good"
+     ],
+     "notify": true,
+     "reason": "线报酷低位(good)",
+     "confidence": "high",
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7952240",
+     "source": "xianbao",
+     "title": "养生堂天然维生素C200片 75元",
+     "url": "https://new.xianbao.fun/haodan/7952240.html",
+     "summary": "",
+     "price": 75,
+     "published_at": "2027-01-01T20:02:06+08:00",
+     "expires_at": null,
+     "tags": [
+      "低位",
+      "good"
+     ],
+     "notify": true,
+     "reason": "线报酷低位(good)",
+     "confidence": "high",
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7952223",
+     "source": "xianbao",
+     "title": "冷酸灵贝乐乐儿童牙膏60g*1支 2元",
+     "url": "https://new.xianbao.fun/haodan/7952223.html",
+     "summary": "",
+     "price": 2,
+     "published_at": "2027-01-01T20:00:00+08:00",
+     "expires_at": null,
+     "tags": [
+      "低位",
+      "good"
+     ],
+     "notify": true,
+     "reason": "线报酷低位(good)",
+     "confidence": "high",
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
     },
     {
      "uid": "xianbao:7952065",
@@ -11022,82 +11105,6 @@
      "reason": "线报酷低位(good)",
      "confidence": "high",
      "first_seen": "2027-01-01T20:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7952111",
-     "source": "xianbao",
-     "title": "护舒宝液体卫生巾270mm*16片*3盒 69.71元",
-     "url": "https://new.xianbao.fun/haodan/7952111.html",
-     "summary": "",
-     "price": 69.71,
-     "published_at": "2027-01-01T19:41:26+08:00",
-     "expires_at": null,
-     "tags": [
-      "低位",
-      "good"
-     ],
-     "notify": true,
-     "reason": "线报酷低位(good)",
-     "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7952061",
-     "source": "xianbao",
-     "title": "高洁丝阳光烘烘纯棉卫生巾64片 28元",
-     "url": "https://new.xianbao.fun/haodan/7952061.html",
-     "summary": "",
-     "price": 28,
-     "published_at": "2027-01-01T19:39:23+08:00",
-     "expires_at": null,
-     "tags": [
-      "低位",
-      "good"
-     ],
-     "notify": true,
-     "reason": "线报酷低位(good)",
-     "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7951927",
-     "source": "xianbao",
-     "title": "水卫士浴室清洁剂480g*3瓶 18.9元",
-     "url": "https://new.xianbao.fun/weibo/7951927.html",
-     "summary": "",
-     "price": 18.9,
-     "published_at": "2027-01-01T19:22:34+08:00",
-     "expires_at": null,
-     "tags": [
-      "低位",
-      "good"
-     ],
-     "notify": true,
-     "reason": "线报酷低位(good)",
-     "confidence": "high",
-     "first_seen": "2027-01-01T19:37:58+08:00",
-     "is_new": false
-    },
-    {
-     "uid": "xianbao:7951737",
-     "source": "xianbao",
-     "title": "君乐宝简醇酸奶组合22袋 22.8元",
-     "url": "https://new.xianbao.fun/haodan/7951737.html",
-     "summary": "",
-     "price": 22.8,
-     "published_at": "2027-01-01T18:59:54+08:00",
-     "expires_at": null,
-     "tags": [
-      "低位",
-      "good"
-     ],
-     "notify": true,
-     "reason": "线报酷低位(good)",
-     "confidence": "high",
-     "first_seen": "2027-01-01T19:37:58+08:00",
      "is_new": false
     },
     {
@@ -11105,7 +11112,7 @@
      "source": "xianbao",
      "title": "美宜佳15买70可囤年货",
      "url": "https://new.xianbao.fun/douban-fazu/7945206.html",
-     "summary": "评论 1",
+     "summary": "评论 3",
      "price": null,
      "published_at": "2027-01-01T08:14:19+08:00",
      "expires_at": null,
@@ -11215,6 +11222,25 @@
      "is_new": false
     },
     {
+     "uid": "xianbao:7950176",
+     "source": "xianbao",
+     "title": "果壳冬季睡袍56r",
+     "url": "https://new.xianbao.fun/douban-pinzu/7950176.html",
+     "summary": "评论 7",
+     "price": null,
+     "published_at": "2027-01-01T15:59:11+08:00",
+     "expires_at": null,
+     "tags": [
+      "热榜",
+      "豆瓣线报-拼组"
+     ],
+     "notify": true,
+     "reason": "线报酷热榜",
+     "confidence": "high",
+     "first_seen": "2027-01-01T19:37:58+08:00",
+     "is_new": false
+    },
+    {
      "uid": "xianbao:7943058",
      "source": "xianbao",
      "title": "速度！支付宝银行卡全是立减金",
@@ -11250,25 +11276,6 @@
      "reason": "线报酷热榜",
      "confidence": "high",
      "first_seen": "2027-01-01T00:08:13+08:00",
-     "is_new": false
-    },
-    {
-     "uid": "xianbao:7950176",
-     "source": "xianbao",
-     "title": "果壳冬季睡袍56r",
-     "url": "https://new.xianbao.fun/douban-pinzu/7950176.html",
-     "summary": "评论 7",
-     "price": null,
-     "published_at": "2027-01-01T15:59:11+08:00",
-     "expires_at": null,
-     "tags": [
-      "热榜",
-      "豆瓣线报-拼组"
-     ],
-     "notify": true,
-     "reason": "线报酷热榜",
-     "confidence": "high",
-     "first_seen": "2027-01-01T19:37:58+08:00",
      "is_new": false
     },
     {
@@ -11329,222 +11336,108 @@
      "is_new": false
     },
     {
-     "uid": "xianbao:7952304",
+     "uid": "xianbao:7952591",
      "source": "xianbao",
-     "title": "达利园糕点团圆礼遇礼盒1999g 18.6元",
-     "url": "https://new.xianbao.fun/haodan/7952304.html",
-     "summary": "速‼️达利园糕点团圆礼遇礼盒❶天🐱超市搜🔍999/发发发/百里挑一 领猫卡❷1999g如图叠金币拍💰18.6‼️下单:",
-     "price": 18.6,
-     "published_at": "2027-01-01T20:07:00+08:00",
+     "title": "麦养友椰咖麦饮小麦糊粉层谷物280ml 6元",
+     "url": "https://new.xianbao.fun/haodan/7952591.html",
+     "summary": "返2元红包！麦养友椰咖麦饮小麦糊粉层谷物到手价：6元下单：（用户下单，系统返2元红包，下单补贴礼金4-14%）椰咖麦饮/小麦饮品早餐饮品280ml。生椰拿铁风味+70%谷物含量，轻卡饱腹提神！咖啡香×椰香×麦香三重融合，顺滑不腻",
+     "price": 6,
+     "published_at": "2027-01-01T20:37:00+08:00",
      "expires_at": null,
      "tags": [
       "最新",
-      "好单线报-食品饮料-天猫超市|淘宝"
+      "好单线报-食品饮料-淘宝"
      ],
      "notify": true,
      "reason": "线报酷最新",
      "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
+     "first_seen": "2027-01-01T20:37:58+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7952303",
+     "uid": "xianbao:7952590",
      "source": "xianbao",
-     "title": "皇家成猫通用粮F32 1-7岁4.5KG 225.04元",
-     "url": "https://new.xianbao.fun/haodan/7952303.html",
-     "summary": "“理想体态”个性化营养配方，L.I.P.高易消化蛋白+左旋肉碱，有效控制猫咪体重 京东此款目前活动售价289.99元，下单领取满200减20元优惠券，参与plus立减44.95优惠活动，下单1件，实付低至225.04元。 领券： 活动：PLUS会员立减44.95元 加购： 下单：实付225.04元 订单截图（点击放大）： 去购买：",
-     "price": 225.04,
-     "published_at": "2027-01-01T20:04:12+08:00",
+     "title": "Orijen原始猎食渴望六种鱼猫粮5.4kg 518元",
+     "url": "https://new.xianbao.fun/haodan/7952590.html",
+     "summary": "Orijen原始猎食渴望六种鱼猫粮5.4kg到手价：518元下单：叠加淘金币，88会员到手518！原始猎食渴望进口天然无谷成猫干粮，源自美版六种鱼配方，适合所有成长阶段。",
+     "price": 518,
+     "published_at": "2027-01-01T20:37:00+08:00",
      "expires_at": null,
      "tags": [
       "最新",
-      "好单线报-宠物用品-京东"
+      "好单线报-宠物用品-淘宝"
      ],
      "notify": true,
      "reason": "线报酷最新",
      "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
+     "first_seen": "2027-01-01T20:37:58+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7952302",
+     "uid": "xianbao:7952589",
      "source": "xianbao",
-     "title": "皇家室内成猫粮I27通用粮4.5KG 251.08元",
-     "url": "https://new.xianbao.fun/haodan/7952302.html",
-     "summary": "LIP高易消蛋白+低脂，减少粪便及异味，有效维持猫咪健康体态，适用1-7岁龄猫。 京东此款目前活动售价321.19元，下单领取满200减20元优惠券，参与plus立减50.11优惠活动，下单1件，实付低至251.08元。 领券： 活动：PLUS会员立减50.11元 加购： 下单：实付251.08元 订单截图（点击放大）： 去购买：",
-     "price": 251.08,
-     "published_at": "2027-01-01T20:04:12+08:00",
+     "title": "水卫士植物除菌洗衣液5斤 17.9元",
+     "url": "https://new.xianbao.fun/weibo/7952589.html",
+     "summary": "JD【17.9】水卫士 植物除菌洗衣液5斤，折3.5/斤，母婴可用，有效除菌除螨[点赞]",
+     "price": 17.9,
+     "published_at": "2027-01-01T20:36:07+08:00",
      "expires_at": null,
      "tags": [
       "最新",
-      "好单线报-宠物用品-京东"
+      "微博线报-家居日用-京东"
      ],
      "notify": true,
      "reason": "线报酷最新",
      "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
+     "first_seen": "2027-01-01T20:37:58+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7952301",
+     "uid": "xianbao:7952588",
      "source": "xianbao",
-     "title": "南方黑芝麻谷物膳食芝养礼盒1440g 46.9元",
-     "url": "https://new.xianbao.fun/haodan/7952301.html",
-     "summary": "南方黑芝麻礼盒好物车🚗46.9💰谷物膳食芝养礼 1440g拍 *芝麻糊+核桃黑豆粉+玉米糊组合*食养健康礼 大克重 礼赠很体面🎁",
-     "price": 46.9,
-     "published_at": "2027-01-01T20:07:07+08:00",
+     "title": "大家瓜分了多少超市卡 京东 跨年对暗号抽超市卡试试 第一轮 羊 第二轮 广州",
+     "url": "https://new.xianbao.fun/weibo/7952588.html",
+     "summary": "大家瓜分了多少超市卡[锦鲤附体] 京东 跨年对暗号抽超市卡试试第一轮：羊 第二轮：广州 第三轮：轮船 第四轮：王楚然 第五轮：直升机 第六轮：黄景瑜",
+     "price": null,
+     "published_at": "2027-01-01T20:36:38+08:00",
      "expires_at": null,
      "tags": [
       "最新",
-      "好单线报-食品饮料-京东"
+      "微博线报-线报活动-京东"
      ],
      "notify": true,
      "reason": "线报酷最新",
      "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
+     "first_seen": "2027-01-01T20:37:58+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7952300",
+     "uid": "xianbao:7952587",
      "source": "xianbao",
-     "title": "比比赞原味拌饭海苔500元/罐 20元",
-     "url": "https://new.xianbao.fun/haodan/7952300.html",
-     "summary": "比比赞 原味拌饭海苔 500/罐元自营包邮 返4元超.市卡富含膳食纤维 高铁高钙高蛋白",
-     "price": 500,
-     "published_at": "2027-01-01T20:07:17+08:00",
+     "title": "几个月前错过 107 25se 的朋友别错过最后几波了",
+     "url": "https://new.xianbao.fun/kuan/7952587.html",
+     "summary": "几个月前错过 107 的 25se 的朋友别错过最后几波了，算是我最近刷到的不看脸不看号的普惠好价了，黑号估计也能有",
+     "price": null,
+     "published_at": "2027-01-01T20:36:03+08:00",
      "expires_at": null,
      "tags": [
       "最新",
-      "好单线报-食品饮料|生活服务-京东"
+      "酷安"
      ],
      "notify": true,
      "reason": "线报酷最新",
      "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
+     "first_seen": "2027-01-01T20:37:58+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7952299",
+     "uid": "xianbao:7952586",
      "source": "xianbao",
-     "title": "匡威长袖T恤 62元",
-     "url": "https://new.xianbao.fun/haodan/7952299.html",
-     "summary": "5折‼️匡威童装合集好'价领⃣️长袖T恤💰62⃣️加绒卫裤💰72⃣️轻薄羽绒服💰199⃣️泡芙羽绒服💰226⃣️长款羽绒服💰326",
-     "price": 62,
-     "published_at": "2027-01-01T20:06:00+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "好单线报-服饰鞋包-京东"
-     ],
-     "notify": true,
-     "reason": "线报酷最新",
-     "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7952298",
-     "source": "xianbao",
-     "title": "顾家家居KUKA电动单人沙发A092 2744元",
-     "url": "https://new.xianbao.fun/haodan/7952298.html",
-     "summary": "【8折】顾家家居（KUKA）智能家居电动单椅多功能单人沙发客厅懒人沙发A092 咖电动带摆转普遍有货 | 下1件最优到手单价：3175.08 -> 【2744】",
-     "price": 2744,
-     "published_at": "2027-01-01T20:07:15+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "好单线报-家居日用-京东"
-     ],
-     "notify": true,
-     "reason": "线报酷最新",
-     "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7952297",
-     "source": "xianbao",
-     "title": "十月稻田金银水果玉米段2斤 10.5元",
-     "url": "https://new.xianbao.fun/weibo/7952297.html",
-     "summary": "JD【18.50/返8】十月稻田.金银水果玉米段2斤，返8元超市卡后到手10.5元，非Plus不包邮",
-     "price": 10.5,
-     "published_at": "2027-01-01T20:05:59+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "微博线报-食品饮料-京东"
-     ],
-     "notify": true,
-     "reason": "线报酷最新",
-     "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7952296",
-     "source": "xianbao",
-     "title": "斑马牌中性笔5支装红色 8.8元",
-     "url": "https://new.xianbao.fun/haodan/7952296.html",
-     "summary": "京东此款目前活动售价15.9元，下单满10减7元优惠券.实付低至8.8元。刚需可入 领券： 加购： 下单：实付8.9元 去购买：",
-     "price": 8.8,
-     "published_at": "2027-01-01T20:06:08+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "好单线报-图书办公-京东"
-     ],
-     "notify": true,
-     "reason": "线报酷最新",
-     "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7952295",
-     "source": "xianbao",
-     "title": "伊利金典纯牛奶200ml×24盒 49.9元",
-     "url": "https://new.xianbao.fun/haodan/7952295.html",
-     "summary": "京东此款目前活动售价60.9元，下单领取满59减11元优惠券，下单1件，实付低至49.9元。 领券： 加购： 下单：实付49.9元 去购买：",
-     "price": 49.9,
-     "published_at": "2027-01-01T20:06:08+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "好单线报-食品饮料-京东"
-     ],
-     "notify": true,
-     "reason": "线报酷最新",
-     "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7952294",
-     "source": "xianbao",
-     "title": "顾家家居KUKA床头柜深胡桃木色8052 453.6元",
-     "url": "https://new.xianbao.fun/haodan/7952294.html",
-     "summary": "【8折】顾家家居（KUKA）中古风大气床头柜自营卧室床头柜复古床头柜【深胡桃木色】8052普遍有货 | 下1件最优到手单价：536 -> 【453.6】",
-     "price": 453.6,
-     "published_at": "2027-01-01T20:06:57+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "好单线报-家居日用-京东"
-     ],
-     "notify": true,
-     "reason": "线报酷最新",
-     "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7952293",
-     "source": "xianbao",
-     "title": "宜婴水果裤拉拉裤拍4包 131.4元",
-     "url": "https://new.xianbao.fun/haodan/7952293.html",
-     "summary": "⭕️自'营宜婴水果裤系列💰折32.8/包‼️好价🔹需拍4包，plus符131.4🔹叠plus荟员+7首单澧金🔹领黑五200-20券领纸拉",
-     "price": 131.4,
-     "published_at": "2027-01-01T20:06:37+08:00",
+     "title": "爱他美卓傲3段幼儿配方奶粉800克 214元",
+     "url": "https://new.xianbao.fun/haodan/7952586.html",
+     "summary": "京东此款目前活动售价272.63元，加购专属价256.84，下单领取新客优惠券30元优惠券，参与满1件打9.5折优惠活动，下单1件，实付低至214元。 30元新客优惠券领取如图，下拉详情页也可以看到，按图示领取 领券：新客优惠券30（下拉详情页按提示领取） 活动：加购专属价256.84元，满1件打9.5折 加购： 下单：实付214元 订单截图（点击放大）： 去购买：",
+     "price": 214,
+     "published_at": "2027-01-01T20:35:03+08:00",
      "expires_at": null,
      "tags": [
       "最新",
@@ -11553,17 +11446,131 @@
      "notify": true,
      "reason": "线报酷最新",
      "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
+     "first_seen": "2027-01-01T20:37:58+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7952292",
+     "uid": "xianbao:7952585",
      "source": "xianbao",
-     "title": "卫龙魔芋爽拍2件 16.9元",
-     "url": "https://new.xianbao.fun/haodan/7952292.html",
+     "title": "鄱阳湖丝苗软香大米4斤 7.9元",
+     "url": "https://new.xianbao.fun/weibo/7952585.html",
+     "summary": "京东 消灭超市卡摇优惠10-2全品券微博正文 鄱阳湖丝苗软香大米4斤，1首单【7.9】 鄱阳湖丝苗软香大米2kg 南方长粒籼米新米4斤 南方猫牙米小包装非真空",
+     "price": 7.9,
+     "published_at": "2027-01-01T20:36:38+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "微博线报-食品饮料-京东"
+     ],
+     "notify": true,
+     "reason": "线报酷最新",
+     "confidence": "high",
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7952584",
+     "source": "xianbao",
+     "title": "旺旺大礼包 6元",
+     "url": "https://new.xianbao.fun/haodan/7952584.html",
+     "summary": "🔸小Bug‼️‼️旺旺大礼'包💰6😱😱囤年货的抓紧上🚗‼️手慢不叠🎀𝑩𝒖𝒈‼️这是10条💰2.9一条🔸黛尔佳人10A无菌纯棉内'裤",
+     "price": 6,
+     "published_at": "2027-01-01T20:35:25+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "好单线报-服饰鞋包-淘宝"
+     ],
+     "notify": true,
+     "reason": "线报酷最新",
+     "confidence": "high",
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7952583",
+     "source": "xianbao",
+     "title": "雪中飞女士90绒短款羽绒服 399元",
+     "url": "https://new.xianbao.fun/haodan/7952583.html",
+     "summary": "399元 雪中飞 女士90绒短款羽绒服领 拍",
+     "price": 399,
+     "published_at": "2027-01-01T20:36:07+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "好单线报-服饰鞋包-京东"
+     ],
+     "notify": true,
+     "reason": "线报酷最新",
+     "confidence": "high",
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7952582",
+     "source": "xianbao",
+     "title": "卫龙魔芋爽辣条混合口味100包 25.9元",
+     "url": "https://new.xianbao.fun/haodan/7952582.html",
+     "summary": "淘宝卫龙官方旗舰店卫龙魔芋爽辣条混合口味100包，约2斤，实付25.9元。下单：魔芋爽折一包才两毛多！！！速度‼️贝德美儿童沐浴油🚗100ml/瓶➕赠护手霜💰29一瓶油=沐浴露+润肤露✅给宝宝洗澡，直接实现“洗个澡就把身体护肤做了”‼✅以油养肤！洗的干净又温和~新生儿！大人都可用啊👍",
+     "price": 25.9,
+     "published_at": "2027-01-01T20:27:45+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "好单线报-食品饮料-淘宝"
+     ],
+     "notify": true,
+     "reason": "线报酷最新",
+     "confidence": "high",
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7952581",
+     "source": "xianbao",
+     "title": "贝肽斯婴儿床围栏可升降床护栏200cm 146.9元",
+     "url": "https://new.xianbao.fun/haodan/7952581.html",
+     "summary": "⭕贝肽斯婴儿围栏合集🚗领⃣免打孔安装💰146.9领拍⃣床围栏1.5m+2m💰204.9领拍⃣床挡板 1.5米（1片装）💰84.9领拍️⃣游戏围栏+篮球框+大礼'包💰229.9领拍宝宝会翻身之前就赶紧安排床围栏，防坠不晃、安装省心，给宝宝满满安全感‼",
+     "price": 146.9,
+     "published_at": "2027-01-01T20:27:43+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "好单线报-母婴玩具-京东"
+     ],
+     "notify": true,
+     "reason": "线报酷最新",
+     "confidence": "high",
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7952580",
+     "source": "xianbao",
+     "title": "宝派保暖内衣男士无痕套装含羊绒桑蚕丝加绒情侣 44.9元",
+     "url": "https://new.xianbao.fun/haodan/7952580.html",
+     "summary": "京东Bopie宝派官方旗舰店宝派保暖内衣男士无痕套装含羊绒桑蚕丝发热情侣加绒女式秋衣秋裤秋冬，男款黑灰L码，羊绒暖护贴设计，男女同款。下单：实付44.9元/套。",
+     "price": 44.9,
+     "published_at": "2027-01-01T20:27:42+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "好单线报-服饰鞋包-京东"
+     ],
+     "notify": true,
+     "reason": "线报酷最新",
+     "confidence": "high",
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7952592",
+     "source": "xianbao",
+     "title": "怡口莲太妃糖132g4袋 8.82元",
+     "url": "https://new.xianbao.fun/haodan/7952592.html",
      "summary": "",
-     "price": 16.9,
-     "published_at": "2027-01-01T20:06:49+08:00",
+     "price": 8.82,
+     "published_at": "2027-01-01T20:37:25+08:00",
      "expires_at": null,
      "tags": [
       "最新",
@@ -11572,150 +11579,36 @@
      "notify": true,
      "reason": "线报酷最新线报",
      "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
+     "first_seen": "2027-01-01T20:37:58+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7952290",
+     "uid": "xianbao:7952579",
      "source": "xianbao",
-     "title": "智米智能马桶泡沫盾2PRO手动翻盖400mm 1180元",
-     "url": "https://new.xianbao.fun/haodan/7952290.html",
+     "title": "乐事薯片休闲零食任选15件 29.9元",
+     "url": "https://new.xianbao.fun/haodan/7952579.html",
      "summary": "",
-     "price": 1180,
-     "published_at": "2027-01-01T20:06:27+08:00",
+     "price": 29.9,
+     "published_at": "2027-01-01T20:35:56+08:00",
      "expires_at": null,
      "tags": [
       "最新",
-      "好单线报-家用电器-京东"
+      "好单线报-食品饮料-淘宝"
      ],
      "notify": true,
      "reason": "线报酷最新线报",
      "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
+     "first_seen": "2027-01-01T20:37:58+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7952289",
+     "uid": "xianbao:7952575",
      "source": "xianbao",
-     "title": "顾家家居餐桌椅组合DS7307Y-S实木鹿鹿棕椅2把 849.6元",
-     "url": "https://new.xianbao.fun/haodan/7952289.html",
-     "summary": "",
-     "price": 849.6,
-     "published_at": "2027-01-01T20:06:14+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "好单线报-家居日用-京东"
-     ],
-     "notify": true,
-     "reason": "线报酷最新线报",
-     "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7952288",
-     "source": "xianbao",
-     "title": "得力中性笔 25.03元",
-     "url": "https://new.xianbao.fun/haodan/7952288.html",
-     "summary": "",
-     "price": 25.03,
-     "published_at": "2027-01-01T20:06:10+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "好单线报-图书办公-京东"
-     ],
-     "notify": true,
-     "reason": "线报酷最新线报",
-     "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7952284",
-     "source": "xianbao",
-     "title": "智米智能马桶座圈加热即热水洗自动冲水坐便器 1319.3元",
-     "url": "https://new.xianbao.fun/haodan/7952284.html",
-     "summary": "",
-     "price": 1319.3,
-     "published_at": "2027-01-01T20:05:56+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "好单线报-家用电器-京东"
-     ],
-     "notify": true,
-     "reason": "线报酷最新线报",
-     "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7952285",
-     "source": "xianbao",
-     "title": "厨邦蘸酱底料任选3件 11.9元",
-     "url": "https://new.xianbao.fun/weibo/7952285.html",
-     "summary": "",
-     "price": 11.9,
-     "published_at": "2027-01-01T20:05:54+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "微博线报-更多-其他活动"
-     ],
-     "notify": true,
-     "reason": "线报酷最新线报",
-     "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7952283",
-     "source": "xianbao",
-     "title": "顾家家居电动升降桌胡桃色1M 626.9元",
-     "url": "https://new.xianbao.fun/haodan/7952283.html",
-     "summary": "",
-     "price": 626.9,
-     "published_at": "2027-01-01T20:05:36+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "好单线报-图书办公-京东"
-     ],
-     "notify": true,
-     "reason": "线报酷最新线报",
-     "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7952279",
-     "source": "xianbao",
-     "title": "好事来三口味香脆礼盒1002g 35.9元",
-     "url": "https://new.xianbao.fun/haodan/7952279.html",
-     "summary": "",
-     "price": 35.9,
-     "published_at": "2027-01-01T20:05:19+08:00",
-     "expires_at": null,
-     "tags": [
-      "最新",
-      "好单线报-更多-京东"
-     ],
-     "notify": true,
-     "reason": "线报酷最新线报",
-     "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
-     "is_new": true
-    },
-    {
-     "uid": "xianbao:7952277",
-     "source": "xianbao",
-     "title": "有反馈6.18今天还可以瓜分了",
-     "url": "https://new.xianbao.fun/weibo/7952277.html",
+     "title": "昨天参与答题的去瓜分 概率中27卡",
+     "url": "https://new.xianbao.fun/weibo/7952575.html",
      "summary": "",
      "price": null,
-     "published_at": "2027-01-01T20:05:12+08:00",
+     "published_at": "2027-01-01T20:35:41+08:00",
      "expires_at": null,
      "tags": [
       "最新",
@@ -11724,17 +11617,17 @@
      "notify": true,
      "reason": "线报酷最新线报",
      "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
+     "first_seen": "2027-01-01T20:37:58+08:00",
      "is_new": true
     },
     {
-     "uid": "xianbao:7952275",
+     "uid": "xianbao:7952576",
      "source": "xianbao",
-     "title": "诚实一口小金袋烘焙粮1.8kg*3 419元",
-     "url": "https://new.xianbao.fun/haodan/7952275.html",
+     "title": "雨森孕婴抽纸100抽拍1发18包 24.9元",
+     "url": "https://new.xianbao.fun/haodan/7952576.html",
      "summary": "",
-     "price": 419,
-     "published_at": "2027-01-01T20:05:02+08:00",
+     "price": 24.9,
+     "published_at": "2027-01-01T20:35:38+08:00",
      "expires_at": null,
      "tags": [
       "最新",
@@ -11743,7 +11636,140 @@
      "notify": true,
      "reason": "线报酷最新线报",
      "confidence": "high",
-     "first_seen": "2027-01-01T20:07:58+08:00",
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7952573",
+     "source": "xianbao",
+     "title": "认养一头牛低温益生菌A2酸牛奶原味90g*21杯 44.1元",
+     "url": "https://new.xianbao.fun/haodan/7952573.html",
+     "summary": "",
+     "price": 44.1,
+     "published_at": "2027-01-01T20:35:18+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "好单线报-食品饮料-京东"
+     ],
+     "notify": true,
+     "reason": "线报酷最新线报",
+     "confidence": "high",
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7952572",
+     "source": "xianbao",
+     "title": "苏泊尔辅食锅奶锅20cm 90.3元",
+     "url": "https://new.xianbao.fun/haodan/7952572.html",
+     "summary": "",
+     "price": 90.3,
+     "published_at": "2027-01-01T20:35:02+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "好单线报-家居日用-京东"
+     ],
+     "notify": true,
+     "reason": "线报酷最新线报",
+     "confidence": "high",
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7952568",
+     "source": "xianbao",
+     "title": "鲜京采三文鱼扒1kg 87.2元",
+     "url": "https://new.xianbao.fun/weibo/7952568.html",
+     "summary": "",
+     "price": 87.2,
+     "published_at": "2027-01-01T20:34:35+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "微博线报-食品饮料-京东"
+     ],
+     "notify": true,
+     "reason": "线报酷最新线报",
+     "confidence": "high",
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7952564",
+     "source": "xianbao",
+     "title": "江小白果立方果酒168ml*4拍4件 25元",
+     "url": "https://new.xianbao.fun/haodan/7952564.html",
+     "summary": "",
+     "price": 25,
+     "published_at": "2027-01-01T20:34:34+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "好单线报-食品饮料-淘宝"
+     ],
+     "notify": true,
+     "reason": "线报酷最新线报",
+     "confidence": "high",
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7952562",
+     "source": "xianbao",
+     "title": "泸州老窖纪念大熊猫白酒拍1得2瓶 151.2元",
+     "url": "https://new.xianbao.fun/haodan/7952562.html",
+     "summary": "",
+     "price": 151.2,
+     "published_at": "2027-01-01T20:33:56+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "好单线报-食品饮料-京东"
+     ],
+     "notify": true,
+     "reason": "线报酷最新线报",
+     "confidence": "high",
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7952574",
+     "source": "xianbao",
+     "title": "云南白药牙膏任选4件赠2支45g 46元",
+     "url": "https://new.xianbao.fun/haodan/7952574.html",
+     "summary": "",
+     "price": 46,
+     "published_at": "2027-01-01T20:33:43+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "好单线报-美妆个护-淘宝"
+     ],
+     "notify": true,
+     "reason": "线报酷最新线报",
+     "confidence": "high",
+     "first_seen": "2027-01-01T20:37:58+08:00",
+     "is_new": true
+    },
+    {
+     "uid": "xianbao:7952565",
+     "source": "xianbao",
+     "title": "法丽兹曲奇礼盒合集 59.9元",
+     "url": "https://new.xianbao.fun/weibo/7952565.html",
+     "summary": "",
+     "price": 59.9,
+     "published_at": "2027-01-01T20:33:30+08:00",
+     "expires_at": null,
+     "tags": [
+      "最新",
+      "微博线报-食品饮料-京东"
+     ],
+     "notify": true,
+     "reason": "线报酷最新线报",
+     "confidence": "high",
+     "first_seen": "2027-01-01T20:37:58+08:00",
      "is_new": true
     }
    ],
@@ -11756,8 +11782,8 @@
     },
     "latest_deals": 20
    },
-   "fetched_at": "2027-01-01T20:08:04+08:00",
-   "count": 46
+   "fetched_at": "2027-01-01T20:38:02+08:00",
+   "count": 47
   },
   {
    "id": "zhao-yang-mao",
@@ -12324,7 +12350,7 @@
     },
     "license": "MIT"
    },
-   "fetched_at": "2027-01-01T20:08:10+08:00",
+   "fetched_at": "2027-01-01T20:38:05+08:00",
    "count": 27
   },
   {
@@ -12337,7 +12363,7 @@
    "note": "curl rc=22 curl: (22) The requested URL returned error: 403",
    "items": [],
    "meta": {},
-   "fetched_at": "2027-01-01T20:08:10+08:00",
+   "fetched_at": "2027-01-01T20:38:05+08:00",
    "count": 0
   },
   {
@@ -12347,8 +12373,521 @@
    "url": "https://github.com/ZiChuanLan/freebie-radar",
    "ok": true,
    "status": "ok",
-   "note": "子源错误: gamerpower: curl rc=28 curl: (28) Operation timed out after 35002 milliseconds with 0 bytes received",
+   "note": "GamerPower / V2EX free / 福利吧 / Steam 公开源",
    "items": [
+    {
+     "uid": "freebie:gamerpower:3921",
+     "source": "freebie-radar",
+     "title": "Anna's Quest",
+     "url": "https://www.gamerpower.com/open/annas-quest-gog-giveaway",
+     "summary": "Anna's Quest is a hand-drawn point-and-click adventure, and it's free on GOG right now. Anna has a long journey home through a dark fairytale world full of puzzles. Claim it before January 2, 2027 and it's yours to keep, DRM-free.",
+     "price": "$19.99",
+     "published_at": "2026-12-30T17:12:17+08:00",
+     "expires_at": "2027-01-03T07:59:00+08:00",
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-30T23:08:13+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3919",
+     "source": "freebie-radar",
+     "title": "Two Skateboards Driving Simulator",
+     "url": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway",
+     "summary": "Two Skateboards Driving Simulator is free on the Epic Games Store right now. Yes, you drive two skateboards at once — a small little driving sim that's exactly as chaotic as it sounds. Claim it before January 10, 2027 and it's yours to keep",
+     "price": "$1.79",
+     "published_at": "2026-12-28T02:24:52+08:00",
+     "expires_at": "2027-01-11T07:59:00+08:00",
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-28T08:08:03+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3555",
+     "source": "freebie-radar",
+     "title": "Together After Dark",
+     "url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
+     "summary": "Who does not like to dive deep into a dark and dangerous forest? Together After Dark is free on Epic Games Store until January 2! Together After Dark is a co-op survival game for 1-4 players. Try it out!",
+     "price": "$2.99",
+     "published_at": "2026-12-26T05:16:39+08:00",
+     "expires_at": "2027-01-03T07:59:00+08:00",
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3913",
+     "source": "freebie-radar",
+     "title": "Hotdog Killer",
+     "url": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
+     "summary": "Hotdog Killer is exactly as silly as it sounds. It's free on itch.io right now, so grab the full game while the sale lasts. A weird little indie to add to the pile.",
+     "price": "$3.50",
+     "published_at": "2026-12-25T17:37:18+08:00",
+     "expires_at": "2027-01-02T07:59:00+08:00",
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3914",
+     "source": "freebie-radar",
+     "title": "Labyrinthine Dreams",
+     "url": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway",
+     "summary": "Labyrinthine Dreams is a puzzle adventure through Beth's dreams and nightmares. It's free on itch.io during the winter sale. Work through the mazes and figure out what's haunting her.",
+     "price": "$5.00",
+     "published_at": "2026-12-25T17:37:18+08:00",
+     "expires_at": "2027-01-06T07:59:00+08:00",
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3912",
+     "source": "freebie-radar",
+     "title": "What Happened to Squad 7",
+     "url": "https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway",
+     "summary": "What Happened to Squad 7 is a short indie horror mystery about a squad that vanished. It's free on itch.io during the winter sale. Dig into what happened to them — if you dare.",
+     "price": "$1.99",
+     "published_at": "2026-12-25T16:37:00+08:00",
+     "expires_at": "2027-01-06T07:59:00+08:00",
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:819",
+     "source": "freebie-radar",
+     "title": "Exit Limbo: Opening",
+     "url": "https://www.gamerpower.com/open/exit-limbo-opening-pc",
+     "summary": "Score Exit Limbo: Opening for free via IndieGala! Exit Limbo: Opening is a retro side-scrolling beat ’em up with great graphics! Check it out!",
+     "price": "$6.99",
+     "published_at": "2026-12-25T16:36:43+08:00",
+     "expires_at": null,
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3628",
+     "source": "freebie-radar",
+     "title": "Liminal Lane",
+     "url": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
+     "summary": "Ready for a short walk? Grab Liminal Lane for free on itch.io until January 1st. Liminal Lane is a very short 3d first person walking simulator.",
+     "price": "$1.99",
+     "published_at": "2026-12-23T22:20:40+08:00",
+     "expires_at": "2027-01-02T07:59:00+08:00",
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3911",
+     "source": "freebie-radar",
+     "title": "Easy as Pi",
+     "url": "https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway",
+     "summary": "Easy as Pi is a tiny puzzle game about... pi, obviously. It's free on itch.io during the winter sale, down from $3.14 because of course it is. A short, silly one to add to the library.",
+     "price": "$3.14",
+     "published_at": "2026-12-23T17:42:34+08:00",
+     "expires_at": "2027-01-06T07:59:00+08:00",
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:1669",
+     "source": "freebie-radar",
+     "title": "Assassin at Crimson Keep",
+     "url": "https://www.gamerpower.com/open/assassin-at-crimson-keep",
+     "summary": "Download Assassin at Crimson Keep for free via itch.io! Assassin at Crimson Keep is a short visual novel set in a dark world! Check it out!",
+     "price": "$4.99",
+     "published_at": "2026-12-23T17:20:43+08:00",
+     "expires_at": "2027-01-06T07:59:59+08:00",
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3771",
+     "source": "freebie-radar",
+     "title": "Liminal Space Holiday",
+     "url": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway",
+     "summary": "Enjoy a Liminal Space Holiday! Score Liminal Space Holiday for free via Itch.io! Liminal Space Holiday is a retro nostalgic adventure game with 3d graphics.",
+     "price": "$3.00",
+     "published_at": "2026-12-23T17:13:46+08:00",
+     "expires_at": "2027-01-02T07:59:00+08:00",
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3096",
+     "source": "freebie-radar",
+     "title": "Madness Inside",
+     "url": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
+     "summary": "Download Madness Inside for free on Itch.io! Madness Inside is an indie psychological walking simulator where you explore a psychiatric hospital.",
+     "price": "$6.99",
+     "published_at": "2026-12-23T17:03:43+08:00",
+     "expires_at": "2028-01-01T07:59:59+08:00",
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3595",
+     "source": "freebie-radar",
+     "title": "The Lost Painter",
+     "url": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
+     "summary": "Are you into liminal spaces? You can grab The Lost Painter for free on itch.io, it’s a single-player, first-person atmospheric walking sim.",
+     "price": "$2.99",
+     "published_at": "2026-12-23T16:07:10+08:00",
+     "expires_at": "2027-01-02T07:59:00+08:00",
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3386",
+     "source": "freebie-radar",
+     "title": "Maze Burrow",
+     "url": "https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway",
+     "summary": "It’s time to fight back against the moles! Grab Maze Burrow for free on itch.io. Maze Burrow is a indie Sokoban-inspired puzzle game that involves pushing and pulling blocks.",
+     "price": "$2.99",
+     "published_at": "2026-12-23T16:01:47+08:00",
+     "expires_at": "2027-01-06T07:59:00+08:00",
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3887",
+     "source": "freebie-radar",
+     "title": "Courier of the Dead",
+     "url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway",
+     "summary": "Some deliveries are heavier than others. Courier of the Dead is a slow-burn psychological adventure game where you carry messages from the dead so their souls can finally rest. It is free to keep on the Epic Games Store for a limited time, ",
+     "price": "$6.99",
+     "published_at": "2026-12-16T02:42:05+08:00",
+     "expires_at": "2027-01-04T07:59:00+08:00",
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:1482",
+     "source": "freebie-radar",
+     "title": "Will Glow the Wisp",
+     "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
+     "summary": "Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.",
+     "price": "$2.99",
+     "published_at": "2026-12-11T18:38:44+08:00",
+     "expires_at": "2027-01-06T07:59:59+08:00",
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3877",
+     "source": "freebie-radar",
+     "title": "PInlody Midnight Gold",
+     "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
+     "summary": "Claim PInlody Midnight Gold for free on Epic Games Store! PInlody Midnight Gold is a 2d pinball game.",
+     "price": "$4.99",
+     "published_at": "2026-12-10T04:59:19+08:00",
+     "expires_at": "2027-01-10T07:59:00+08:00",
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3876",
+     "source": "freebie-radar",
+     "title": "Wondering Heart",
+     "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
+     "summary": "Download Wondering Heart for free via Epic Games Store! Wondering Heart is a 2d casual picture puzzle game with 21 illustrated scenes, Check it out!",
+     "price": "$4.99",
+     "published_at": "2026-12-10T04:50:37+08:00",
+     "expires_at": "2027-01-10T07:59:00+08:00",
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3334",
+     "source": "freebie-radar",
+     "title": "Mysterious House",
+     "url": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway",
+     "summary": "Mysterious House is free this week on Indiegala! Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles.",
+     "price": "$0.99",
+     "published_at": "2026-11-27T16:53:52+08:00",
+     "expires_at": null,
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3346",
+     "source": "freebie-radar",
+     "title": "My Darkest Witch",
+     "url": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
+     "summary": "Score My Darkest Witch for free on IndieGala! My Darkest Witch is a 2d survival arena game with endless waves of enemies.",
+     "price": "$4.99",
+     "published_at": "2026-10-30T21:33:46+08:00",
+     "expires_at": null,
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3340",
+     "source": "freebie-radar",
+     "title": "ANCIENT EVIL",
+     "url": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway",
+     "summary": "Download ANCIENT EVIL for free via IndieGala! Ancient Evil is a 2d tactical RPG with puzzle elements. Don´t miss it!",
+     "price": "$4.99",
+     "published_at": "2026-10-26T19:04:23+08:00",
+     "expires_at": null,
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3331",
+     "source": "freebie-radar",
+     "title": "Last Room",
+     "url": "https://www.gamerpower.com/open/last-room-pc-giveaway",
+     "summary": "Dive into a world of puzzles today! Download Last Room for free on IndieGala! Last Room is a 3d puzzle game with interactive environments, medieval mysteries and secret levels.",
+     "price": "$29.99",
+     "published_at": "2026-10-19T19:58:10+08:00",
+     "expires_at": null,
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3328",
+     "source": "freebie-radar",
+     "title": "Best Plumber",
+     "url": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
+     "summary": "Ever dreamed of being a plumber? Probably not... but now’s your chance! Grab Best Plumber for free on IndieGala and step into the boots of a young plumber!",
+     "price": "$29.99",
+     "published_at": "2026-09-25T21:41:01+08:00",
+     "expires_at": null,
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3324",
+     "source": "freebie-radar",
+     "title": "Battle Ram",
+     "url": "https://www.gamerpower.com/open/battle-ram-pc-giveaway",
+     "summary": "Become the battle lamb you were born to be! Battle Ram is free this week on IndieGala, download it now! Battle Ram is a 2d action-packed game with lambs and battling robots.",
+     "price": "$29.99",
+     "published_at": "2026-09-02T17:51:31+08:00",
+     "expires_at": null,
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3553",
+     "source": "freebie-radar",
+     "title": "Sleep Demon",
+     "url": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway",
+     "summary": "Download Sleep Demon for free on Itch.io, a indie single player walking simulator game about sleep paralysis.",
+     "price": "$1.99",
+     "published_at": "2026-07-02T04:24:19+08:00",
+     "expires_at": "2027-01-02T07:59:00+08:00",
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:3446",
+     "source": "freebie-radar",
+     "title": "GigaBash",
+     "url": "https://www.gamerpower.com/open/gigabash-pc-giveaway",
+     "summary": "Score GigaBash for free via Stove and claim your place as king among Titans! GigaBash is a multiplayer arena brawler with gigantic film-inspired kaiju and fully destructible environments.",
+     "price": "$24.99",
+     "published_at": "2026-01-01T16:53:18+08:00",
+     "expires_at": null,
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
+    {
+     "uid": "freebie:gamerpower:2204",
+     "source": "freebie-radar",
+     "title": "Dual Chroma: Academy Carols",
+     "url": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway",
+     "summary": "Grab Dual Chroma: Academy Carols for free on itch.io! Dual Chroma: Academy Carols is a slice-of-life Visual Novel. Check it out, If you are a fan of this type of game!",
+     "price": "$2.00",
+     "published_at": "2023-01-18T04:26:51+08:00",
+     "expires_at": null,
+     "tags": [
+      "GamerPower",
+      "PC"
+     ],
+     "notify": true,
+     "reason": "GamerPower 限时免费",
+     "confidence": "high",
+     "first_seen": "2026-12-27T11:29:33+08:00",
+     "is_new": false
+    },
     {
      "uid": "freebie:v2ex:1263410",
      "source": "freebie-radar",
@@ -12462,7 +13001,8 @@
    "meta": {
     "subs": {
      "gamerpower": {
-      "error": "curl rc=28 curl: (28) Operation timed out after 35002 milliseconds with 0 bytes received"
+      "count": 28,
+      "kept": 28
      },
      "v2ex_free": {
       "count": 10,
@@ -12478,8 +13018,8 @@
      }
     }
    },
-   "fetched_at": "2027-01-01T20:08:46+08:00",
-   "count": 6
+   "fetched_at": "2027-01-01T20:38:25+08:00",
+   "count": 33
   },
   {
    "id": "openrouter",
@@ -12768,7 +13308,7 @@
     "removed": [],
     "baseline": false
    },
-   "fetched_at": "2027-01-01T20:08:46+08:00",
+   "fetched_at": "2027-01-01T20:38:26+08:00",
    "count": 15
   },
   {
@@ -12828,7 +13368,7 @@
     "new": 0,
     "baseline": false
    },
-   "fetched_at": "2027-01-01T20:08:46+08:00",
+   "fetched_at": "2027-01-01T20:38:26+08:00",
    "count": 0
   },
   {
@@ -12846,7 +13386,7 @@
     "published_at": "2026-12-22T16:03:38Z",
     "html_url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.5"
    },
-   "fetched_at": "2027-01-01T20:08:46+08:00",
+   "fetched_at": "2027-01-01T20:38:26+08:00",
    "count": 0
   },
   {
@@ -12864,7 +13404,7 @@
     "note": "no release",
     "html_url": "https://github.com/Kumagt/price-monitor"
    },
-   "fetched_at": "2027-01-01T20:08:46+08:00",
+   "fetched_at": "2027-01-01T20:38:26+08:00",
    "count": 0
   },
   {
@@ -12882,7 +13422,7 @@
     "note": "no release",
     "html_url": "https://github.com/biheto/ValuSee"
    },
-   "fetched_at": "2027-01-01T20:08:46+08:00",
+   "fetched_at": "2027-01-01T20:38:26+08:00",
    "count": 0
   }
  ],
@@ -12907,108 +13447,13 @@
    "is_new": false
   },
   {
-   "uid": "xianbao:7952300",
+   "uid": "xianbao:7952592",
    "source": "xianbao",
-   "title": "比比赞原味拌饭海苔500元/罐 20元",
-   "url": "https://new.xianbao.fun/haodan/7952300.html",
-   "summary": "比比赞 原味拌饭海苔 500/罐元自营包邮 返4元超.市卡富含膳食纤维 高铁高钙高蛋白",
-   "price": 500,
-   "published_at": "2027-01-01T20:07:17+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-食品饮料|生活服务-京东"
-   ],
-   "notify": true,
-   "reason": "线报酷最新",
-   "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7952298",
-   "source": "xianbao",
-   "title": "顾家家居KUKA电动单人沙发A092 2744元",
-   "url": "https://new.xianbao.fun/haodan/7952298.html",
-   "summary": "【8折】顾家家居（KUKA）智能家居电动单椅多功能单人沙发客厅懒人沙发A092 咖电动带摆转普遍有货 | 下1件最优到手单价：3175.08 -> 【2744】",
-   "price": 2744,
-   "published_at": "2027-01-01T20:07:15+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-家居日用-京东"
-   ],
-   "notify": true,
-   "reason": "线报酷最新",
-   "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7952301",
-   "source": "xianbao",
-   "title": "南方黑芝麻谷物膳食芝养礼盒1440g 46.9元",
-   "url": "https://new.xianbao.fun/haodan/7952301.html",
-   "summary": "南方黑芝麻礼盒好物车🚗46.9💰谷物膳食芝养礼 1440g拍 *芝麻糊+核桃黑豆粉+玉米糊组合*食养健康礼 大克重 礼赠很体面🎁",
-   "price": 46.9,
-   "published_at": "2027-01-01T20:07:07+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-食品饮料-京东"
-   ],
-   "notify": true,
-   "reason": "线报酷最新",
-   "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7952304",
-   "source": "xianbao",
-   "title": "达利园糕点团圆礼遇礼盒1999g 18.6元",
-   "url": "https://new.xianbao.fun/haodan/7952304.html",
-   "summary": "速‼️达利园糕点团圆礼遇礼盒❶天🐱超市搜🔍999/发发发/百里挑一 领猫卡❷1999g如图叠金币拍💰18.6‼️下单:",
-   "price": 18.6,
-   "published_at": "2027-01-01T20:07:00+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-食品饮料-天猫超市|淘宝"
-   ],
-   "notify": true,
-   "reason": "线报酷最新",
-   "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7952294",
-   "source": "xianbao",
-   "title": "顾家家居KUKA床头柜深胡桃木色8052 453.6元",
-   "url": "https://new.xianbao.fun/haodan/7952294.html",
-   "summary": "【8折】顾家家居（KUKA）中古风大气床头柜自营卧室床头柜复古床头柜【深胡桃木色】8052普遍有货 | 下1件最优到手单价：536 -> 【453.6】",
-   "price": 453.6,
-   "published_at": "2027-01-01T20:06:57+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-家居日用-京东"
-   ],
-   "notify": true,
-   "reason": "线报酷最新",
-   "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7952292",
-   "source": "xianbao",
-   "title": "卫龙魔芋爽拍2件 16.9元",
-   "url": "https://new.xianbao.fun/haodan/7952292.html",
+   "title": "怡口莲太妃糖132g4袋 8.82元",
+   "url": "https://new.xianbao.fun/haodan/7952592.html",
    "summary": "",
-   "price": 16.9,
-   "published_at": "2027-01-01T20:06:49+08:00",
+   "price": 8.82,
+   "published_at": "2027-01-01T20:37:25+08:00",
    "expires_at": null,
    "tags": [
     "最新",
@@ -13017,150 +13462,74 @@
    "notify": true,
    "reason": "线报酷最新线报",
    "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
+   "first_seen": "2027-01-01T20:37:58+08:00",
    "is_new": true
   },
   {
-   "uid": "xianbao:7952293",
+   "uid": "xianbao:7952591",
    "source": "xianbao",
-   "title": "宜婴水果裤拉拉裤拍4包 131.4元",
-   "url": "https://new.xianbao.fun/haodan/7952293.html",
-   "summary": "⭕️自'营宜婴水果裤系列💰折32.8/包‼️好价🔹需拍4包，plus符131.4🔹叠plus荟员+7首单澧金🔹领黑五200-20券领纸拉",
-   "price": 131.4,
-   "published_at": "2027-01-01T20:06:37+08:00",
+   "title": "麦养友椰咖麦饮小麦糊粉层谷物280ml 6元",
+   "url": "https://new.xianbao.fun/haodan/7952591.html",
+   "summary": "返2元红包！麦养友椰咖麦饮小麦糊粉层谷物到手价：6元下单：（用户下单，系统返2元红包，下单补贴礼金4-14%）椰咖麦饮/小麦饮品早餐饮品280ml。生椰拿铁风味+70%谷物含量，轻卡饱腹提神！咖啡香×椰香×麦香三重融合，顺滑不腻",
+   "price": 6,
+   "published_at": "2027-01-01T20:37:00+08:00",
    "expires_at": null,
    "tags": [
     "最新",
-    "好单线报-母婴玩具-京东"
+    "好单线报-食品饮料-淘宝"
    ],
    "notify": true,
    "reason": "线报酷最新",
    "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
+   "first_seen": "2027-01-01T20:37:58+08:00",
    "is_new": true
   },
   {
-   "uid": "xianbao:7952290",
+   "uid": "xianbao:7952590",
    "source": "xianbao",
-   "title": "智米智能马桶泡沫盾2PRO手动翻盖400mm 1180元",
-   "url": "https://new.xianbao.fun/haodan/7952290.html",
-   "summary": "",
-   "price": 1180,
-   "published_at": "2027-01-01T20:06:27+08:00",
+   "title": "Orijen原始猎食渴望六种鱼猫粮5.4kg 518元",
+   "url": "https://new.xianbao.fun/haodan/7952590.html",
+   "summary": "Orijen原始猎食渴望六种鱼猫粮5.4kg到手价：518元下单：叠加淘金币，88会员到手518！原始猎食渴望进口天然无谷成猫干粮，源自美版六种鱼配方，适合所有成长阶段。",
+   "price": 518,
+   "published_at": "2027-01-01T20:37:00+08:00",
    "expires_at": null,
    "tags": [
     "最新",
-    "好单线报-家用电器-京东"
-   ],
-   "notify": true,
-   "reason": "线报酷最新线报",
-   "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7952289",
-   "source": "xianbao",
-   "title": "顾家家居餐桌椅组合DS7307Y-S实木鹿鹿棕椅2把 849.6元",
-   "url": "https://new.xianbao.fun/haodan/7952289.html",
-   "summary": "",
-   "price": 849.6,
-   "published_at": "2027-01-01T20:06:14+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-家居日用-京东"
-   ],
-   "notify": true,
-   "reason": "线报酷最新线报",
-   "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7952288",
-   "source": "xianbao",
-   "title": "得力中性笔 25.03元",
-   "url": "https://new.xianbao.fun/haodan/7952288.html",
-   "summary": "",
-   "price": 25.03,
-   "published_at": "2027-01-01T20:06:10+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-图书办公-京东"
-   ],
-   "notify": true,
-   "reason": "线报酷最新线报",
-   "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7952296",
-   "source": "xianbao",
-   "title": "斑马牌中性笔5支装红色 8.8元",
-   "url": "https://new.xianbao.fun/haodan/7952296.html",
-   "summary": "京东此款目前活动售价15.9元，下单满10减7元优惠券.实付低至8.8元。刚需可入 领券： 加购： 下单：实付8.9元 去购买：",
-   "price": 8.8,
-   "published_at": "2027-01-01T20:06:08+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-图书办公-京东"
+    "好单线报-宠物用品-淘宝"
    ],
    "notify": true,
    "reason": "线报酷最新",
    "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
+   "first_seen": "2027-01-01T20:37:58+08:00",
    "is_new": true
   },
   {
-   "uid": "xianbao:7952295",
+   "uid": "xianbao:7952588",
    "source": "xianbao",
-   "title": "伊利金典纯牛奶200ml×24盒 49.9元",
-   "url": "https://new.xianbao.fun/haodan/7952295.html",
-   "summary": "京东此款目前活动售价60.9元，下单领取满59减11元优惠券，下单1件，实付低至49.9元。 领券： 加购： 下单：实付49.9元 去购买：",
-   "price": 49.9,
-   "published_at": "2027-01-01T20:06:08+08:00",
+   "title": "大家瓜分了多少超市卡 京东 跨年对暗号抽超市卡试试 第一轮 羊 第二轮 广州",
+   "url": "https://new.xianbao.fun/weibo/7952588.html",
+   "summary": "大家瓜分了多少超市卡[锦鲤附体] 京东 跨年对暗号抽超市卡试试第一轮：羊 第二轮：广州 第三轮：轮船 第四轮：王楚然 第五轮：直升机 第六轮：黄景瑜",
+   "price": null,
+   "published_at": "2027-01-01T20:36:38+08:00",
    "expires_at": null,
    "tags": [
     "最新",
-    "好单线报-食品饮料-京东"
+    "微博线报-线报活动-京东"
    ],
    "notify": true,
    "reason": "线报酷最新",
    "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
+   "first_seen": "2027-01-01T20:37:58+08:00",
    "is_new": true
   },
   {
-   "uid": "xianbao:7952299",
+   "uid": "xianbao:7952585",
    "source": "xianbao",
-   "title": "匡威长袖T恤 62元",
-   "url": "https://new.xianbao.fun/haodan/7952299.html",
-   "summary": "5折‼️匡威童装合集好'价领⃣️长袖T恤💰62⃣️加绒卫裤💰72⃣️轻薄羽绒服💰199⃣️泡芙羽绒服💰226⃣️长款羽绒服💰326",
-   "price": 62,
-   "published_at": "2027-01-01T20:06:00+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-服饰鞋包-京东"
-   ],
-   "notify": true,
-   "reason": "线报酷最新",
-   "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7952297",
-   "source": "xianbao",
-   "title": "十月稻田金银水果玉米段2斤 10.5元",
-   "url": "https://new.xianbao.fun/weibo/7952297.html",
-   "summary": "JD【18.50/返8】十月稻田.金银水果玉米段2斤，返8元超市卡后到手10.5元，非Plus不包邮",
-   "price": 10.5,
-   "published_at": "2027-01-01T20:05:59+08:00",
+   "title": "鄱阳湖丝苗软香大米4斤 7.9元",
+   "url": "https://new.xianbao.fun/weibo/7952585.html",
+   "summary": "京东 消灭超市卡摇优惠10-2全品券微博正文 鄱阳湖丝苗软香大米4斤，1首单【7.9】 鄱阳湖丝苗软香大米2kg 南方长粒籼米新米4斤 南方猫牙米小包装非真空",
+   "price": 7.9,
+   "published_at": "2027-01-01T20:36:38+08:00",
    "expires_at": null,
    "tags": [
     "最新",
@@ -13169,93 +13538,93 @@
    "notify": true,
    "reason": "线报酷最新",
    "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
+   "first_seen": "2027-01-01T20:37:58+08:00",
    "is_new": true
   },
   {
-   "uid": "xianbao:7952284",
+   "uid": "xianbao:7952589",
    "source": "xianbao",
-   "title": "智米智能马桶座圈加热即热水洗自动冲水坐便器 1319.3元",
-   "url": "https://new.xianbao.fun/haodan/7952284.html",
-   "summary": "",
-   "price": 1319.3,
-   "published_at": "2027-01-01T20:05:56+08:00",
+   "title": "水卫士植物除菌洗衣液5斤 17.9元",
+   "url": "https://new.xianbao.fun/weibo/7952589.html",
+   "summary": "JD【17.9】水卫士 植物除菌洗衣液5斤，折3.5/斤，母婴可用，有效除菌除螨[点赞]",
+   "price": 17.9,
+   "published_at": "2027-01-01T20:36:07+08:00",
    "expires_at": null,
    "tags": [
     "最新",
-    "好单线报-家用电器-京东"
+    "微博线报-家居日用-京东"
+   ],
+   "notify": true,
+   "reason": "线报酷最新",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952583",
+   "source": "xianbao",
+   "title": "雪中飞女士90绒短款羽绒服 399元",
+   "url": "https://new.xianbao.fun/haodan/7952583.html",
+   "summary": "399元 雪中飞 女士90绒短款羽绒服领 拍",
+   "price": 399,
+   "published_at": "2027-01-01T20:36:07+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-服饰鞋包-京东"
+   ],
+   "notify": true,
+   "reason": "线报酷最新",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952587",
+   "source": "xianbao",
+   "title": "几个月前错过 107 25se 的朋友别错过最后几波了",
+   "url": "https://new.xianbao.fun/kuan/7952587.html",
+   "summary": "几个月前错过 107 的 25se 的朋友别错过最后几波了，算是我最近刷到的不看脸不看号的普惠好价了，黑号估计也能有",
+   "price": null,
+   "published_at": "2027-01-01T20:36:03+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "酷安"
+   ],
+   "notify": true,
+   "reason": "线报酷最新",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952579",
+   "source": "xianbao",
+   "title": "乐事薯片休闲零食任选15件 29.9元",
+   "url": "https://new.xianbao.fun/haodan/7952579.html",
+   "summary": "",
+   "price": 29.9,
+   "published_at": "2027-01-01T20:35:56+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-食品饮料-淘宝"
    ],
    "notify": true,
    "reason": "线报酷最新线报",
    "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
+   "first_seen": "2027-01-01T20:37:58+08:00",
    "is_new": true
   },
   {
-   "uid": "xianbao:7952285",
+   "uid": "xianbao:7952575",
    "source": "xianbao",
-   "title": "厨邦蘸酱底料任选3件 11.9元",
-   "url": "https://new.xianbao.fun/weibo/7952285.html",
-   "summary": "",
-   "price": 11.9,
-   "published_at": "2027-01-01T20:05:54+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "微博线报-更多-其他活动"
-   ],
-   "notify": true,
-   "reason": "线报酷最新线报",
-   "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7952283",
-   "source": "xianbao",
-   "title": "顾家家居电动升降桌胡桃色1M 626.9元",
-   "url": "https://new.xianbao.fun/haodan/7952283.html",
-   "summary": "",
-   "price": 626.9,
-   "published_at": "2027-01-01T20:05:36+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-图书办公-京东"
-   ],
-   "notify": true,
-   "reason": "线报酷最新线报",
-   "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7952279",
-   "source": "xianbao",
-   "title": "好事来三口味香脆礼盒1002g 35.9元",
-   "url": "https://new.xianbao.fun/haodan/7952279.html",
-   "summary": "",
-   "price": 35.9,
-   "published_at": "2027-01-01T20:05:19+08:00",
-   "expires_at": null,
-   "tags": [
-    "最新",
-    "好单线报-更多-京东"
-   ],
-   "notify": true,
-   "reason": "线报酷最新线报",
-   "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7952277",
-   "source": "xianbao",
-   "title": "有反馈6.18今天还可以瓜分了",
-   "url": "https://new.xianbao.fun/weibo/7952277.html",
+   "title": "昨天参与答题的去瓜分 概率中27卡",
+   "url": "https://new.xianbao.fun/weibo/7952575.html",
    "summary": "",
    "price": null,
-   "published_at": "2027-01-01T20:05:12+08:00",
+   "published_at": "2027-01-01T20:35:41+08:00",
    "expires_at": null,
    "tags": [
     "最新",
@@ -13264,17 +13633,17 @@
    "notify": true,
    "reason": "线报酷最新线报",
    "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
+   "first_seen": "2027-01-01T20:37:58+08:00",
    "is_new": true
   },
   {
-   "uid": "xianbao:7952275",
+   "uid": "xianbao:7952576",
    "source": "xianbao",
-   "title": "诚实一口小金袋烘焙粮1.8kg*3 419元",
-   "url": "https://new.xianbao.fun/haodan/7952275.html",
+   "title": "雨森孕婴抽纸100抽拍1发18包 24.9元",
+   "url": "https://new.xianbao.fun/haodan/7952576.html",
    "summary": "",
-   "price": 419,
-   "published_at": "2027-01-01T20:05:02+08:00",
+   "price": 24.9,
+   "published_at": "2027-01-01T20:35:38+08:00",
    "expires_at": null,
    "tags": [
     "最新",
@@ -13283,45 +13652,368 @@
    "notify": true,
    "reason": "线报酷最新线报",
    "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
+   "first_seen": "2027-01-01T20:37:58+08:00",
    "is_new": true
   },
   {
-   "uid": "xianbao:7952303",
+   "uid": "xianbao:7952584",
    "source": "xianbao",
-   "title": "皇家成猫通用粮F32 1-7岁4.5KG 225.04元",
-   "url": "https://new.xianbao.fun/haodan/7952303.html",
-   "summary": "“理想体态”个性化营养配方，L.I.P.高易消化蛋白+左旋肉碱，有效控制猫咪体重 京东此款目前活动售价289.99元，下单领取满200减20元优惠券，参与plus立减44.95优惠活动，下单1件，实付低至225.04元。 领券： 活动：PLUS会员立减44.95元 加购： 下单：实付225.04元 订单截图（点击放大）： 去购买：",
-   "price": 225.04,
-   "published_at": "2027-01-01T20:04:12+08:00",
+   "title": "旺旺大礼包 6元",
+   "url": "https://new.xianbao.fun/haodan/7952584.html",
+   "summary": "🔸小Bug‼️‼️旺旺大礼'包💰6😱😱囤年货的抓紧上🚗‼️手慢不叠🎀𝑩𝒖𝒈‼️这是10条💰2.9一条🔸黛尔佳人10A无菌纯棉内'裤",
+   "price": 6,
+   "published_at": "2027-01-01T20:35:25+08:00",
    "expires_at": null,
    "tags": [
     "最新",
-    "好单线报-宠物用品-京东"
+    "好单线报-服饰鞋包-淘宝"
    ],
    "notify": true,
    "reason": "线报酷最新",
    "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
+   "first_seen": "2027-01-01T20:37:58+08:00",
    "is_new": true
   },
   {
-   "uid": "xianbao:7952302",
+   "uid": "xianbao:7952573",
    "source": "xianbao",
-   "title": "皇家室内成猫粮I27通用粮4.5KG 251.08元",
-   "url": "https://new.xianbao.fun/haodan/7952302.html",
-   "summary": "LIP高易消蛋白+低脂，减少粪便及异味，有效维持猫咪健康体态，适用1-7岁龄猫。 京东此款目前活动售价321.19元，下单领取满200减20元优惠券，参与plus立减50.11优惠活动，下单1件，实付低至251.08元。 领券： 活动：PLUS会员立减50.11元 加购： 下单：实付251.08元 订单截图（点击放大）： 去购买：",
-   "price": 251.08,
-   "published_at": "2027-01-01T20:04:12+08:00",
+   "title": "认养一头牛低温益生菌A2酸牛奶原味90g*21杯 44.1元",
+   "url": "https://new.xianbao.fun/haodan/7952573.html",
+   "summary": "",
+   "price": 44.1,
+   "published_at": "2027-01-01T20:35:18+08:00",
    "expires_at": null,
    "tags": [
     "最新",
-    "好单线报-宠物用品-京东"
+    "好单线报-食品饮料-京东"
+   ],
+   "notify": true,
+   "reason": "线报酷最新线报",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952586",
+   "source": "xianbao",
+   "title": "爱他美卓傲3段幼儿配方奶粉800克 214元",
+   "url": "https://new.xianbao.fun/haodan/7952586.html",
+   "summary": "京东此款目前活动售价272.63元，加购专属价256.84，下单领取新客优惠券30元优惠券，参与满1件打9.5折优惠活动，下单1件，实付低至214元。 30元新客优惠券领取如图，下拉详情页也可以看到，按图示领取 领券：新客优惠券30（下拉详情页按提示领取） 活动：加购专属价256.84元，满1件打9.5折 加购： 下单：实付214元 订单截图（点击放大）： 去购买：",
+   "price": 214,
+   "published_at": "2027-01-01T20:35:03+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-母婴玩具-京东"
    ],
    "notify": true,
    "reason": "线报酷最新",
    "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952572",
+   "source": "xianbao",
+   "title": "苏泊尔辅食锅奶锅20cm 90.3元",
+   "url": "https://new.xianbao.fun/haodan/7952572.html",
+   "summary": "",
+   "price": 90.3,
+   "published_at": "2027-01-01T20:35:02+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-家居日用-京东"
+   ],
+   "notify": true,
+   "reason": "线报酷最新线报",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952568",
+   "source": "xianbao",
+   "title": "鲜京采三文鱼扒1kg 87.2元",
+   "url": "https://new.xianbao.fun/weibo/7952568.html",
+   "summary": "",
+   "price": 87.2,
+   "published_at": "2027-01-01T20:34:35+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "微博线报-食品饮料-京东"
+   ],
+   "notify": true,
+   "reason": "线报酷最新线报",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952564",
+   "source": "xianbao",
+   "title": "江小白果立方果酒168ml*4拍4件 25元",
+   "url": "https://new.xianbao.fun/haodan/7952564.html",
+   "summary": "",
+   "price": 25,
+   "published_at": "2027-01-01T20:34:34+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-食品饮料-淘宝"
+   ],
+   "notify": true,
+   "reason": "线报酷最新线报",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952562",
+   "source": "xianbao",
+   "title": "泸州老窖纪念大熊猫白酒拍1得2瓶 151.2元",
+   "url": "https://new.xianbao.fun/haodan/7952562.html",
+   "summary": "",
+   "price": 151.2,
+   "published_at": "2027-01-01T20:33:56+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-食品饮料-京东"
+   ],
+   "notify": true,
+   "reason": "线报酷最新线报",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952574",
+   "source": "xianbao",
+   "title": "云南白药牙膏任选4件赠2支45g 46元",
+   "url": "https://new.xianbao.fun/haodan/7952574.html",
+   "summary": "",
+   "price": 46,
+   "published_at": "2027-01-01T20:33:43+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-美妆个护-淘宝"
+   ],
+   "notify": true,
+   "reason": "线报酷最新线报",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952565",
+   "source": "xianbao",
+   "title": "法丽兹曲奇礼盒合集 59.9元",
+   "url": "https://new.xianbao.fun/weibo/7952565.html",
+   "summary": "",
+   "price": 59.9,
+   "published_at": "2027-01-01T20:33:30+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "微博线报-食品饮料-京东"
+   ],
+   "notify": true,
+   "reason": "线报酷最新线报",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952511",
+   "source": "xianbao",
+   "title": "旺旺零食大礼包298g 6元",
+   "url": "https://new.xianbao.fun/weibo/7952511.html",
+   "summary": "",
+   "price": 6,
+   "published_at": "2027-01-01T20:27:57+08:00",
+   "expires_at": null,
+   "tags": [
+    "低位",
+    "best"
+   ],
+   "notify": true,
+   "reason": "线报酷低位(best)",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952582",
+   "source": "xianbao",
+   "title": "卫龙魔芋爽辣条混合口味100包 25.9元",
+   "url": "https://new.xianbao.fun/haodan/7952582.html",
+   "summary": "淘宝卫龙官方旗舰店卫龙魔芋爽辣条混合口味100包，约2斤，实付25.9元。下单：魔芋爽折一包才两毛多！！！速度‼️贝德美儿童沐浴油🚗100ml/瓶➕赠护手霜💰29一瓶油=沐浴露+润肤露✅给宝宝洗澡，直接实现“洗个澡就把身体护肤做了”‼✅以油养肤！洗的干净又温和~新生儿！大人都可用啊👍",
+   "price": 25.9,
+   "published_at": "2027-01-01T20:27:45+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-食品饮料-淘宝"
+   ],
+   "notify": true,
+   "reason": "线报酷最新",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952581",
+   "source": "xianbao",
+   "title": "贝肽斯婴儿床围栏可升降床护栏200cm 146.9元",
+   "url": "https://new.xianbao.fun/haodan/7952581.html",
+   "summary": "⭕贝肽斯婴儿围栏合集🚗领⃣免打孔安装💰146.9领拍⃣床围栏1.5m+2m💰204.9领拍⃣床挡板 1.5米（1片装）💰84.9领拍️⃣游戏围栏+篮球框+大礼'包💰229.9领拍宝宝会翻身之前就赶紧安排床围栏，防坠不晃、安装省心，给宝宝满满安全感‼",
+   "price": 146.9,
+   "published_at": "2027-01-01T20:27:43+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-母婴玩具-京东"
+   ],
+   "notify": true,
+   "reason": "线报酷最新",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952580",
+   "source": "xianbao",
+   "title": "宝派保暖内衣男士无痕套装含羊绒桑蚕丝加绒情侣 44.9元",
+   "url": "https://new.xianbao.fun/haodan/7952580.html",
+   "summary": "京东Bopie宝派官方旗舰店宝派保暖内衣男士无痕套装含羊绒桑蚕丝发热情侣加绒女式秋衣秋裤秋冬，男款黑灰L码，羊绒暖护贴设计，男女同款。下单：实付44.9元/套。",
+   "price": 44.9,
+   "published_at": "2027-01-01T20:27:42+08:00",
+   "expires_at": null,
+   "tags": [
+    "最新",
+    "好单线报-服饰鞋包-京东"
+   ],
+   "notify": true,
+   "reason": "线报酷最新",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952484",
+   "source": "xianbao",
+   "title": "白象汤好喝老母鸡汤面116g*12桶 34.9元",
+   "url": "https://new.xianbao.fun/haodan/7952484.html",
+   "summary": "",
+   "price": 34.9,
+   "published_at": "2027-01-01T20:25:26+08:00",
+   "expires_at": null,
+   "tags": [
+    "低位",
+    "good"
+   ],
+   "notify": true,
+   "reason": "线报酷低位(good)",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952444",
+   "source": "xianbao",
+   "title": "脱骨侠无骨鸡爪330g*2罐 22.7元",
+   "url": "https://new.xianbao.fun/haodan/7952444.html",
+   "summary": "",
+   "price": 22.7,
+   "published_at": "2027-01-01T20:21:44+08:00",
+   "expires_at": null,
+   "tags": [
+    "低位",
+    "good"
+   ],
+   "notify": true,
+   "reason": "线报酷低位(good)",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952349",
+   "source": "xianbao",
+   "title": "盼盼云朵沙琪玛原味500g 7.9元",
+   "url": "https://new.xianbao.fun/haodan/7952349.html",
+   "summary": "",
+   "price": 7.9,
+   "published_at": "2027-01-01T20:12:11+08:00",
+   "expires_at": null,
+   "tags": [
+    "低位",
+    "best"
+   ],
+   "notify": true,
+   "reason": "线报酷低位(best)",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952341",
+   "source": "xianbao",
+   "title": "金龙鱼臻选软香稻大米5kg 19.44元",
+   "url": "https://new.xianbao.fun/haodan/7952341.html",
+   "summary": "",
+   "price": 19.44,
+   "published_at": "2027-01-01T20:11:09+08:00",
+   "expires_at": null,
+   "tags": [
+    "低位",
+    "good"
+   ],
+   "notify": true,
+   "reason": "线报酷低位(good)",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952240",
+   "source": "xianbao",
+   "title": "养生堂天然维生素C200片 75元",
+   "url": "https://new.xianbao.fun/haodan/7952240.html",
+   "summary": "",
+   "price": 75,
+   "published_at": "2027-01-01T20:02:06+08:00",
+   "expires_at": null,
+   "tags": [
+    "低位",
+    "good"
+   ],
+   "notify": true,
+   "reason": "线报酷低位(good)",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
+   "is_new": true
+  },
+  {
+   "uid": "xianbao:7952223",
+   "source": "xianbao",
+   "title": "冷酸灵贝乐乐儿童牙膏60g*1支 2元",
+   "url": "https://new.xianbao.fun/haodan/7952223.html",
+   "summary": "",
+   "price": 2,
+   "published_at": "2027-01-01T20:00:00+08:00",
+   "expires_at": null,
+   "tags": [
+    "低位",
+    "good"
+   ],
+   "notify": true,
+   "reason": "线报酷低位(good)",
+   "confidence": "high",
+   "first_seen": "2027-01-01T20:37:58+08:00",
    "is_new": true
   },
   {
@@ -13341,7 +14033,7 @@
    "reason": "线报酷低位(best)",
    "confidence": "high",
    "first_seen": "2027-01-01T20:07:58+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "xianbao:7952174",
@@ -13360,7 +14052,7 @@
    "reason": "线报酷低位(near)",
    "confidence": "high",
    "first_seen": "2027-01-01T20:07:58+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "xianbao:7952125",
@@ -13379,7 +14071,7 @@
    "reason": "线报酷低位(near)",
    "confidence": "high",
    "first_seen": "2027-01-01T20:07:58+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "uid": "xianbao:7952065",
@@ -13398,63 +14090,6 @@
    "reason": "线报酷低位(good)",
    "confidence": "high",
    "first_seen": "2027-01-01T20:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7952111",
-   "source": "xianbao",
-   "title": "护舒宝液体卫生巾270mm*16片*3盒 69.71元",
-   "url": "https://new.xianbao.fun/haodan/7952111.html",
-   "summary": "",
-   "price": 69.71,
-   "published_at": "2027-01-01T19:41:26+08:00",
-   "expires_at": null,
-   "tags": [
-    "低位",
-    "good"
-   ],
-   "notify": true,
-   "reason": "线报酷低位(good)",
-   "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7952061",
-   "source": "xianbao",
-   "title": "高洁丝阳光烘烘纯棉卫生巾64片 28元",
-   "url": "https://new.xianbao.fun/haodan/7952061.html",
-   "summary": "",
-   "price": 28,
-   "published_at": "2027-01-01T19:39:23+08:00",
-   "expires_at": null,
-   "tags": [
-    "低位",
-    "good"
-   ],
-   "notify": true,
-   "reason": "线报酷低位(good)",
-   "confidence": "high",
-   "first_seen": "2027-01-01T20:07:58+08:00",
-   "is_new": true
-  },
-  {
-   "uid": "xianbao:7951927",
-   "source": "xianbao",
-   "title": "水卫士浴室清洁剂480g*3瓶 18.9元",
-   "url": "https://new.xianbao.fun/weibo/7951927.html",
-   "summary": "",
-   "price": 18.9,
-   "published_at": "2027-01-01T19:22:34+08:00",
-   "expires_at": null,
-   "tags": [
-    "低位",
-    "good"
-   ],
-   "notify": true,
-   "reason": "线报酷低位(good)",
-   "confidence": "high",
-   "first_seen": "2027-01-01T19:37:58+08:00",
    "is_new": false
   },
   {
@@ -13474,82 +14109,6 @@
    "reason": "线报酷低位(near)",
    "confidence": "high",
    "first_seen": "2027-01-01T19:37:58+08:00",
-   "is_new": false
-  },
-  {
-   "uid": "xianbao:7951737",
-   "source": "xianbao",
-   "title": "君乐宝简醇酸奶组合22袋 22.8元",
-   "url": "https://new.xianbao.fun/haodan/7951737.html",
-   "summary": "",
-   "price": 22.8,
-   "published_at": "2027-01-01T18:59:54+08:00",
-   "expires_at": null,
-   "tags": [
-    "低位",
-    "good"
-   ],
-   "notify": true,
-   "reason": "线报酷低位(good)",
-   "confidence": "high",
-   "first_seen": "2027-01-01T19:37:58+08:00",
-   "is_new": false
-  },
-  {
-   "uid": "xianbao:7951726",
-   "source": "xianbao",
-   "title": "剑南春水晶剑52度浓香型白酒558ml×2瓶 716元",
-   "url": "https://new.xianbao.fun/haodan/7951726.html",
-   "summary": "",
-   "price": 716,
-   "published_at": "2027-01-01T18:56:12+08:00",
-   "expires_at": null,
-   "tags": [
-    "低位",
-    "best"
-   ],
-   "notify": true,
-   "reason": "线报酷低位(best)",
-   "confidence": "high",
-   "first_seen": "2027-01-01T19:07:59+08:00",
-   "is_new": false
-  },
-  {
-   "uid": "xianbao:7951671",
-   "source": "xianbao",
-   "title": "宛禾麻酱米线 拍5件 19.9元",
-   "url": "https://new.xianbao.fun/haodan/7951671.html",
-   "summary": "",
-   "price": 19.9,
-   "published_at": "2027-01-01T18:51:02+08:00",
-   "expires_at": null,
-   "tags": [
-    "低位",
-    "near"
-   ],
-   "notify": true,
-   "reason": "线报酷低位(near)",
-   "confidence": "high",
-   "first_seen": "2027-01-01T19:07:59+08:00",
-   "is_new": false
-  },
-  {
-   "uid": "xianbao:7951614",
-   "source": "xianbao",
-   "title": "京觅四川大凉山草莓300g×2盒 19.9元",
-   "url": "https://new.xianbao.fun/haodan/7951614.html",
-   "summary": "",
-   "price": 19.9,
-   "published_at": "2027-01-01T18:44:16+08:00",
-   "expires_at": null,
-   "tags": [
-    "低位",
-    "best"
-   ],
-   "notify": true,
-   "reason": "线报酷低位(best)",
-   "confidence": "high",
-   "first_seen": "2027-01-01T19:07:59+08:00",
    "is_new": false
   },
   {
@@ -13652,7 +14211,7 @@
    "source": "xianbao",
    "title": "美宜佳15买70可囤年货",
    "url": "https://new.xianbao.fun/douban-fazu/7945206.html",
-   "summary": "评论 1",
+   "summary": "评论 3",
    "price": null,
    "published_at": "2027-01-01T08:14:19+08:00",
    "expires_at": null,
@@ -14374,6 +14933,25 @@
    "is_new": false
   },
   {
+   "uid": "freebie:gamerpower:3921",
+   "source": "freebie-radar",
+   "title": "Anna's Quest",
+   "url": "https://www.gamerpower.com/open/annas-quest-gog-giveaway",
+   "summary": "Anna's Quest is a hand-drawn point-and-click adventure, and it's free on GOG right now. Anna has a long journey home through a dark fairytale world full of puzzles. Claim it before January 2, 2027 and it's yours to keep, DRM-free.",
+   "price": "$19.99",
+   "published_at": "2026-12-30T17:12:17+08:00",
+   "expires_at": "2027-01-03T07:59:00+08:00",
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-30T23:08:13+08:00",
+   "is_new": false
+  },
+  {
    "uid": "freebie:fuliba:ed2cce43b224",
    "source": "freebie-radar",
    "title": "2026年福利汇总第182期 ：你曾为她而回眸",
@@ -14389,6 +14967,25 @@
    "reason": "福利吧优惠",
    "confidence": "high",
    "first_seen": "2026-12-29T08:08:03+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:3919",
+   "source": "freebie-radar",
+   "title": "Two Skateboards Driving Simulator",
+   "url": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway",
+   "summary": "Two Skateboards Driving Simulator is free on the Epic Games Store right now. Yes, you drive two skateboards at once — a small little driving sim that's exactly as chaotic as it sounds. Claim it before January 10, 2027 and it's yours to keep",
+   "price": "$1.79",
+   "published_at": "2026-12-28T02:24:52+08:00",
+   "expires_at": "2027-01-11T07:59:00+08:00",
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-28T08:08:03+08:00",
    "is_new": false
   },
   {
@@ -14410,6 +15007,234 @@
    "is_new": false
   },
   {
+   "uid": "freebie:gamerpower:3555",
+   "source": "freebie-radar",
+   "title": "Together After Dark",
+   "url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
+   "summary": "Who does not like to dive deep into a dark and dangerous forest? Together After Dark is free on Epic Games Store until January 2! Together After Dark is a co-op survival game for 1-4 players. Try it out!",
+   "price": "$2.99",
+   "published_at": "2026-12-26T05:16:39+08:00",
+   "expires_at": "2027-01-03T07:59:00+08:00",
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:3913",
+   "source": "freebie-radar",
+   "title": "Hotdog Killer",
+   "url": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
+   "summary": "Hotdog Killer is exactly as silly as it sounds. It's free on itch.io right now, so grab the full game while the sale lasts. A weird little indie to add to the pile.",
+   "price": "$3.50",
+   "published_at": "2026-12-25T17:37:18+08:00",
+   "expires_at": "2027-01-02T07:59:00+08:00",
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:3914",
+   "source": "freebie-radar",
+   "title": "Labyrinthine Dreams",
+   "url": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway",
+   "summary": "Labyrinthine Dreams is a puzzle adventure through Beth's dreams and nightmares. It's free on itch.io during the winter sale. Work through the mazes and figure out what's haunting her.",
+   "price": "$5.00",
+   "published_at": "2026-12-25T17:37:18+08:00",
+   "expires_at": "2027-01-06T07:59:00+08:00",
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:3912",
+   "source": "freebie-radar",
+   "title": "What Happened to Squad 7",
+   "url": "https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway",
+   "summary": "What Happened to Squad 7 is a short indie horror mystery about a squad that vanished. It's free on itch.io during the winter sale. Dig into what happened to them — if you dare.",
+   "price": "$1.99",
+   "published_at": "2026-12-25T16:37:00+08:00",
+   "expires_at": "2027-01-06T07:59:00+08:00",
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:819",
+   "source": "freebie-radar",
+   "title": "Exit Limbo: Opening",
+   "url": "https://www.gamerpower.com/open/exit-limbo-opening-pc",
+   "summary": "Score Exit Limbo: Opening for free via IndieGala! Exit Limbo: Opening is a retro side-scrolling beat ’em up with great graphics! Check it out!",
+   "price": "$6.99",
+   "published_at": "2026-12-25T16:36:43+08:00",
+   "expires_at": null,
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:3628",
+   "source": "freebie-radar",
+   "title": "Liminal Lane",
+   "url": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
+   "summary": "Ready for a short walk? Grab Liminal Lane for free on itch.io until January 1st. Liminal Lane is a very short 3d first person walking simulator.",
+   "price": "$1.99",
+   "published_at": "2026-12-23T22:20:40+08:00",
+   "expires_at": "2027-01-02T07:59:00+08:00",
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:3911",
+   "source": "freebie-radar",
+   "title": "Easy as Pi",
+   "url": "https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway",
+   "summary": "Easy as Pi is a tiny puzzle game about... pi, obviously. It's free on itch.io during the winter sale, down from $3.14 because of course it is. A short, silly one to add to the library.",
+   "price": "$3.14",
+   "published_at": "2026-12-23T17:42:34+08:00",
+   "expires_at": "2027-01-06T07:59:00+08:00",
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:1669",
+   "source": "freebie-radar",
+   "title": "Assassin at Crimson Keep",
+   "url": "https://www.gamerpower.com/open/assassin-at-crimson-keep",
+   "summary": "Download Assassin at Crimson Keep for free via itch.io! Assassin at Crimson Keep is a short visual novel set in a dark world! Check it out!",
+   "price": "$4.99",
+   "published_at": "2026-12-23T17:20:43+08:00",
+   "expires_at": "2027-01-06T07:59:59+08:00",
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:3771",
+   "source": "freebie-radar",
+   "title": "Liminal Space Holiday",
+   "url": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway",
+   "summary": "Enjoy a Liminal Space Holiday! Score Liminal Space Holiday for free via Itch.io! Liminal Space Holiday is a retro nostalgic adventure game with 3d graphics.",
+   "price": "$3.00",
+   "published_at": "2026-12-23T17:13:46+08:00",
+   "expires_at": "2027-01-02T07:59:00+08:00",
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:3096",
+   "source": "freebie-radar",
+   "title": "Madness Inside",
+   "url": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
+   "summary": "Download Madness Inside for free on Itch.io! Madness Inside is an indie psychological walking simulator where you explore a psychiatric hospital.",
+   "price": "$6.99",
+   "published_at": "2026-12-23T17:03:43+08:00",
+   "expires_at": "2028-01-01T07:59:59+08:00",
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:3595",
+   "source": "freebie-radar",
+   "title": "The Lost Painter",
+   "url": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
+   "summary": "Are you into liminal spaces? You can grab The Lost Painter for free on itch.io, it’s a single-player, first-person atmospheric walking sim.",
+   "price": "$2.99",
+   "published_at": "2026-12-23T16:07:10+08:00",
+   "expires_at": "2027-01-02T07:59:00+08:00",
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:3386",
+   "source": "freebie-radar",
+   "title": "Maze Burrow",
+   "url": "https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway",
+   "summary": "It’s time to fight back against the moles! Grab Maze Burrow for free on itch.io. Maze Burrow is a indie Sokoban-inspired puzzle game that involves pushing and pulling blocks.",
+   "price": "$2.99",
+   "published_at": "2026-12-23T16:01:47+08:00",
+   "expires_at": "2027-01-06T07:59:00+08:00",
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
    "uid": "openrouter:prime-intellect/intellect-4:free",
    "source": "openrouter",
    "title": "Prime Intellect: INTELLECT-4 (free)",
@@ -14425,6 +15250,82 @@
    "reason": "OpenRouter 新增免费模型",
    "confidence": "high",
    "first_seen": "2026-12-27T08:01:12+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:3887",
+   "source": "freebie-radar",
+   "title": "Courier of the Dead",
+   "url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway",
+   "summary": "Some deliveries are heavier than others. Courier of the Dead is a slow-burn psychological adventure game where you carry messages from the dead so their souls can finally rest. It is free to keep on the Epic Games Store for a limited time, ",
+   "price": "$6.99",
+   "published_at": "2026-12-16T02:42:05+08:00",
+   "expires_at": "2027-01-04T07:59:00+08:00",
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:1482",
+   "source": "freebie-radar",
+   "title": "Will Glow the Wisp",
+   "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
+   "summary": "Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.",
+   "price": "$2.99",
+   "published_at": "2026-12-11T18:38:44+08:00",
+   "expires_at": "2027-01-06T07:59:59+08:00",
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:3877",
+   "source": "freebie-radar",
+   "title": "PInlody Midnight Gold",
+   "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
+   "summary": "Claim PInlody Midnight Gold for free on Epic Games Store! PInlody Midnight Gold is a 2d pinball game.",
+   "price": "$4.99",
+   "published_at": "2026-12-10T04:59:19+08:00",
+   "expires_at": "2027-01-10T07:59:00+08:00",
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:3876",
+   "source": "freebie-radar",
+   "title": "Wondering Heart",
+   "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
+   "summary": "Download Wondering Heart for free via Epic Games Store! Wondering Heart is a 2d casual picture puzzle game with 21 illustrated scenes, Check it out!",
+   "price": "$4.99",
+   "published_at": "2026-12-10T04:50:37+08:00",
+   "expires_at": "2027-01-10T07:59:00+08:00",
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
    "is_new": false
   },
   {
@@ -14501,6 +15402,25 @@
    "is_new": false
   },
   {
+   "uid": "freebie:gamerpower:3334",
+   "source": "freebie-radar",
+   "title": "Mysterious House",
+   "url": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway",
+   "summary": "Mysterious House is free this week on Indiegala! Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles.",
+   "price": "$0.99",
+   "published_at": "2026-11-27T16:53:52+08:00",
+   "expires_at": null,
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
    "uid": "openrouter:liquid/lfm-3-1.7b:free",
    "source": "openrouter",
    "title": "LiquidAI: LFM3-1.7B (free)",
@@ -14516,6 +15436,25 @@
    "reason": "OpenRouter 新增免费模型",
    "confidence": "high",
    "first_seen": "2026-12-27T08:01:12+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:3346",
+   "source": "freebie-radar",
+   "title": "My Darkest Witch",
+   "url": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
+   "summary": "Score My Darkest Witch for free on IndieGala! My Darkest Witch is a 2d survival arena game with endless waves of enemies.",
+   "price": "$4.99",
+   "published_at": "2026-10-30T21:33:46+08:00",
+   "expires_at": null,
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
    "is_new": false
   },
   {
@@ -14537,6 +15476,44 @@
    "is_new": false
   },
   {
+   "uid": "freebie:gamerpower:3340",
+   "source": "freebie-radar",
+   "title": "ANCIENT EVIL",
+   "url": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway",
+   "summary": "Download ANCIENT EVIL for free via IndieGala! Ancient Evil is a 2d tactical RPG with puzzle elements. Don´t miss it!",
+   "price": "$4.99",
+   "published_at": "2026-10-26T19:04:23+08:00",
+   "expires_at": null,
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:3331",
+   "source": "freebie-radar",
+   "title": "Last Room",
+   "url": "https://www.gamerpower.com/open/last-room-pc-giveaway",
+   "summary": "Dive into a world of puzzles today! Download Last Room for free on IndieGala! Last Room is a 3d puzzle game with interactive environments, medieval mysteries and secret levels.",
+   "price": "$29.99",
+   "published_at": "2026-10-19T19:58:10+08:00",
+   "expires_at": null,
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
    "uid": "openrouter:nvidia/nemotron-3.5-super-vl:free",
    "source": "openrouter",
    "title": "NVIDIA: Nemotron 3.5 Super VL (free)",
@@ -14552,6 +15529,44 @@
    "reason": "OpenRouter 新增免费模型",
    "confidence": "high",
    "first_seen": "2026-12-27T08:01:12+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:3328",
+   "source": "freebie-radar",
+   "title": "Best Plumber",
+   "url": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
+   "summary": "Ever dreamed of being a plumber? Probably not... but now’s your chance! Grab Best Plumber for free on IndieGala and step into the boots of a young plumber!",
+   "price": "$29.99",
+   "published_at": "2026-09-25T21:41:01+08:00",
+   "expires_at": null,
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:3324",
+   "source": "freebie-radar",
+   "title": "Battle Ram",
+   "url": "https://www.gamerpower.com/open/battle-ram-pc-giveaway",
+   "summary": "Become the battle lamb you were born to be! Battle Ram is free this week on IndieGala, download it now! Battle Ram is a 2d action-packed game with lambs and battling robots.",
+   "price": "$29.99",
+   "published_at": "2026-09-02T17:51:31+08:00",
+   "expires_at": null,
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
    "is_new": false
   },
   {
@@ -14606,6 +15621,25 @@
    "reason": "OpenRouter 新增免费模型",
    "confidence": "high",
    "first_seen": "2026-12-27T08:01:12+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:3553",
+   "source": "freebie-radar",
+   "title": "Sleep Demon",
+   "url": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway",
+   "summary": "Download Sleep Demon for free on Itch.io, a indie single player walking simulator game about sleep paralysis.",
+   "price": "$1.99",
+   "published_at": "2026-07-02T04:24:19+08:00",
+   "expires_at": "2027-01-02T07:59:00+08:00",
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
    "is_new": false
   },
   {
@@ -14697,20 +15731,58 @@
    "confidence": "high",
    "first_seen": "2026-12-27T08:01:12+08:00",
    "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:3446",
+   "source": "freebie-radar",
+   "title": "GigaBash",
+   "url": "https://www.gamerpower.com/open/gigabash-pc-giveaway",
+   "summary": "Score GigaBash for free via Stove and claim your place as king among Titans! GigaBash is a multiplayer arena brawler with gigantic film-inspired kaiju and fully destructible environments.",
+   "price": "$24.99",
+   "published_at": "2026-01-01T16:53:18+08:00",
+   "expires_at": null,
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
+  },
+  {
+   "uid": "freebie:gamerpower:2204",
+   "source": "freebie-radar",
+   "title": "Dual Chroma: Academy Carols",
+   "url": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway",
+   "summary": "Grab Dual Chroma: Academy Carols for free on itch.io! Dual Chroma: Academy Carols is a slice-of-life Visual Novel. Check it out, If you are a fan of this type of game!",
+   "price": "$2.00",
+   "published_at": "2023-01-18T04:26:51+08:00",
+   "expires_at": null,
+   "tags": [
+    "GamerPower",
+    "PC"
+   ],
+   "notify": true,
+   "reason": "GamerPower 限时免费",
+   "confidence": "high",
+   "first_seen": "2026-12-27T11:29:33+08:00",
+   "is_new": false
   }
  ],
  "stats": {
-  "total": 95,
-  "new": 28,
+  "total": 123,
+  "new": 30,
   "alerts": 8,
   "ok_sources": 9,
   "sources": 10,
   "by_source": {
    "epic": 1,
-   "xianbao": 46,
+   "xianbao": 47,
    "zhao-yang-mao": 27,
    "linuxdo": 0,
-   "freebie-radar": 6,
+   "freebie-radar": 33,
    "openrouter": 15,
    "free-for-dev": 0,
    "changedetection": 0,
